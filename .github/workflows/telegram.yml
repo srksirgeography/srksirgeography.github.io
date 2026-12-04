@@ -1,0 +1,18 @@
+name: Telegram करेंट अफेयर्स अपडेट
+on:
+  schedule:
+    - cron: "17 * * * *"   # हर घंटे
+  workflow_dispatch:        # Actions टैब से हाथ से भी चला सकते हैं
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/telegram_sync.py
+      - run: |
+          git config user.name "srk-portal-bot"
+          git config user.email "srk-portal-bot@users.noreply.github.com"
+          git add ca.json
+          git diff --cached --quiet || (git commit -m "करेंट अफेयर्स अपडेट" && git push)
