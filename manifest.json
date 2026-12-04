@@ -1,0 +1,11 @@
+{
+  "name": "SRK Sir सिविल सेवा पोर्टल",
+  "short_name": "SRK Sir",
+  "description": "UPSC व राज्य लोक सेवा आयोग की निःशुल्क तैयारी",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1422",
+  "theme_color": "#0d1422",
+  "lang": "hi",
+  "icons": [{"src": "logo.jpg", "sizes": "240x240", "type": "image/jpeg", "purpose": "any"}]
+}

@@ -1,0 +1,89 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signed() { return request.auth != null; }
+    function admin() { return signed() && request.auth.uid == 'ADMIN_UID_YAHAN'; }
+    function ok() { return signed() && !exists(/databases/$(db)/documents/blocked/$(request.auth.uid)); }
+
+    match /users/{uid} {
+      allow read: if true;
+      allow write: if ok() && request.auth.uid == uid;
+    }
+    match /private/{uid} {               // मोबाइल नंबर — केवल वही विद्यार्थी और SRK Sir
+      allow read: if admin() || (signed() && request.auth.uid == uid);
+      allow create, update: if ok() && request.auth.uid == uid
+        && request.resource.data.mobile.matches('^[6-9][0-9]{9}$');
+      allow delete: if admin();
+    }
+    match /blocked/{uid} {
+      allow read: if admin() || (signed() && request.auth.uid == uid);
+      allow write: if admin();
+    }
+    match /results/{id} {
+      allow read: if true;
+      allow create: if ok() && request.resource.data.uid == request.auth.uid
+        && request.resource.data.total >= 25 && request.resource.data.total <= 200
+        && request.resource.data.score <= request.resource.data.total * 3;
+      allow delete: if admin();
+    }
+    match /answers/{id} {
+      allow read: if true;
+      allow create: if ok() && request.resource.data.uid == request.auth.uid
+        && request.resource.data.likes == 0 && request.resource.data.pick == false
+        && request.resource.data.text.size() <= 5000;
+      allow update: if admin() || (ok()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['likes','likedBy'])
+        && !(request.auth.uid in resource.data.likedBy)
+        && request.resource.data.likes == resource.data.likes + 1
+        && request.resource.data.likedBy.size() == resource.data.likedBy.size() + 1);
+      allow delete: if admin() || (signed() && request.auth.uid == resource.data.uid);
+    }
+    match /qbank/{id} {                  // प्रश्न बैंक — लॉगिन विद्यार्थी नए प्रश्न जोड़ सकते हैं; हटाना केवल SRK Sir
+      allow read: if true;
+      allow create: if admin() || (ok() && request.resource.data.o.size() == 4
+        && request.resource.data.h.size() <= 600 && request.resource.data.rep == 0
+        && request.resource.data.by == request.auth.uid);
+      allow delete: if admin();
+      allow update: if admin() || (ok()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['rep'])
+        && request.resource.data.rep == resource.data.rep + 1);
+    }
+    match /qpending/{id} {               // विद्यार्थियों के बनाए प्रश्न — स्वीकृति के बाद ही बैंक में
+      allow create: if ok() && request.resource.data.o.size() == 4 && request.resource.data.h.size() <= 600;
+      allow read, delete: if admin();
+    }
+    match /usage/{id} {                  // कॉपी जाँच की गिनती — प्रति विद्यार्थी प्रतिदिन 1 कॉपी
+      allow read: if admin() || (signed() && resource.data.uid == request.auth.uid);
+      allow create: if ok() && id == request.auth.uid + '_' + request.resource.data.date
+        && request.resource.data.uid == request.auth.uid && request.resource.data.n == 1;
+      allow update: if ok() && resource.data.uid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['n'])
+        && request.resource.data.n == resource.data.n + 1 && request.resource.data.n <= 1;
+    }
+    match /meta/{d} {
+      allow read: if true;
+      allow create: if admin() || (ok() && request.resource.data.qbank <= 100);
+      allow update: if admin() || (ok()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['qbank'])
+        && request.resource.data.qbank > resource.data.qbank
+        && request.resource.data.qbank <= resource.data.qbank + 100);
+    }
+    match /model/{q} {                   // आदर्श उत्तर — पहली बार स्वचालित बनता है, फिर केवल SRK Sir बदल सकते हैं
+      allow read: if true;
+      allow create: if admin() || (ok() && request.resource.data.by == 'auto' && request.resource.data.text.size() <= 12000);
+      allow update, delete: if admin();
+    }
+    match /suggest/{id} {                // SRK Sir का सुझाव — एक बार बना उत्तर सबके लिए स्थायी
+      allow read: if true;
+      allow create: if admin() || (ok() && request.resource.data.by == 'auto'
+        && request.resource.data.uid == request.auth.uid && request.resource.data.a.size() <= 6000);
+      allow update, delete: if admin();
+    }
+    match /notices/{n} { allow read: if true; allow write: if admin(); }
+    match /reviews/{uid} {
+      allow read: if true;
+      allow write: if ok() && request.auth.uid == uid;
+      allow delete: if admin();
+    }
+  }
+}

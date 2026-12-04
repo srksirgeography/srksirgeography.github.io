@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SRK Sir सिविल सेवा पोर्टल</title>
+<meta name="description" content="UPSC व राज्य लोक सेवा आयोग की तैयारी के लिए निःशुल्क पोर्टल — NCERT, PYQ, MCQ टेस्ट, आज के टॉपर, सर्वश्रेष्ठ उत्तर। SRK Sir Geography.">
+<link rel="icon" href="logo.jpg">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d1422">
+<link rel="apple-touch-icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Overpass:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: serious, warm study hall run by a teacher students trust — Hindi first.
+   IDEA: SRK Sir's own brand plate — black-and-gold emblem, a globe, books — as the portal's frame.
+   PICTURE: SRK Sir's portrait framed in gold in the hero; logo + small portrait always in the sticky header.
+   COLOUR and TYPE: deep navy-black #0d1422, brand gold #c9a24a, ivory #faf7ef, accent sea #2f7fa8; Mukta + Overpass.
+   LAYOUT: sticky brand bar, scrolling pill nav, each view a full band; stacks on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#faf7ef,#0d1422);--ink:light-dark(#141a26,#ece6d6);--gold:light-dark(#9a7424,#d8b25a);--deep:#0d1422;--card:light-dark(#ffffff,#151f33);--line:light-dark(#e6dcc4,#28344d);--mute:light-dark(#545a66,#a9b1c2);--sea:light-dark(#2f7fa8,#7cc3e6);--ok:light-dark(#1f7a47,#5fd394);--bad:light-dark(#c0185f,#ff7ab0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}h3{font-size:20px;font-weight:600}
+a{color:var(--sea)}
+.band{padding:clamp(26px,4vw,60px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+header{position:sticky;top:0;z-index:10;background:var(--deep);color:#f3ead2;border-bottom:3px solid #c9a24a}
+.top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,12px)}
+.logo{width:46px;height:46px;border-radius:50%;flex:none;border:2px solid #c9a24a}
+.brand{font-weight:800;font-size:19px;line-height:1.1;color:#f3ead2;text-decoration:none;margin-inline-end:auto}
+.brand small{display:block;font-weight:400;font-size:13px;color:#d8b25a}
+.live{display:flex;align-items:center;gap:6px;font-size:14px;white-space:nowrap;padding:4px 10px;border:1px solid #3a4763;border-radius:999px}
+.live i{width:9px;height:9px;border-radius:50%;background:#45d483;box-shadow:0 0 0 0 #45d48388;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px #45d48300}}
+.me{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #c9a24a;flex:none}
+.hbtn{font:600 15px Mukta,sans-serif;min-height:40px;padding:6px 12px;border-radius:999px;border:1.5px solid #c9a24a;background:transparent;color:#f3ead2;cursor:pointer;white-space:nowrap}
+nav.scroll{display:flex;gap:6px;padding:0 max(4vw,12px) 10px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;color:#f3ead2;padding:7px 14px;border-radius:999px;border:1px solid #3a4763;min-height:42px;display:flex;align-items:center;font-weight:600}
+nav a.on{background:#c9a24a;color:#0d1422;border-color:#c9a24a}
+html{scroll-padding-top:130px}
+.demo{background:#c9a24a;color:#0d1422;font-size:14px;padding:6px max(4vw,12px);text-align:center}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero p{color:var(--mute);max-width:60ch}
+.frame{position:relative;border-radius:22px;overflow:hidden;background:var(--deep);border:3px solid #c9a24a;box-shadow:0 18px 40px #0003;aspect-ratio:517/620;max-height:560px;margin-inline:auto;width:100%}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame figcaption{position:absolute;inset:auto 0 0 0;padding:28px 16px 14px;background:linear-gradient(transparent,#0d1422ee);color:#f3ead2}
+.frame figcaption b{display:block;font-size:22px;color:#d8b25a}
+.btn{font:600 16px Mukta,sans-serif;min-height:44px;padding:9px 18px;border-radius:10px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.alt{background:transparent;color:var(--ink)}.btn.gold{background:#c9a24a;border-color:#c9a24a;color:#0d1422}
+.btn:focus-visible,nav a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,.hbtn:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:18px}
+.note,.card small{color:var(--mute);font-size:14px}
+.tag{display:inline-block;font-size:13px;padding:1px 10px;border-radius:999px;border:1px solid var(--line);margin:0 6px 6px 0}
+.tag.g{background:#c9a24a;color:#0d1422;border-color:#c9a24a;font-weight:600}
+.view{display:none}.view.on{display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.stat b{display:block;font:800 clamp(24px,4vw,34px) Overpass,sans-serif;color:var(--gold)}
+table{width:100%;border-collapse:collapse;background:var(--card)}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}td.n{text-align:right;white-space:nowrap}
+.opt{display:block;width:100%;text-align:start;font:16px Mukta,sans-serif;padding:12px 14px;margin:8px 0;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer;min-height:44px}
+.opt.ok{border-color:var(--ok);font-weight:600}.opt.bad{border-color:var(--bad);text-decoration:line-through}
+input[type=text],input[type=email],input[type=password],select,textarea{width:100%;font:16px Mukta,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+textarea{min-height:220px}
+label.f{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+.pick{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}.pick input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:#c9a24a}
+.big{font:800 clamp(40px,8vw,68px)/1 Overpass,sans-serif;color:var(--gold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.rank{font:800 22px Overpass,sans-serif;color:var(--gold);width:2.2em}
+.ans{border-inline-start:4px solid var(--line)}.ans.best{border-inline-start-color:#c9a24a}
+.ans p{white-space:pre-wrap;margin:.4em 0}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(440px,94vw);background:var(--card);color:var(--ink)}dialog::backdrop{background:#0009}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:#c9a24a}
+footer{background:var(--deep);color:#f3ead2}footer a{color:#d8b25a}
+.fl{display:flex;gap:14px;align-items:center}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}.frame{max-width:380px}}
+@media(max-width:600px){.brand{font-size:16px}.brand small{display:none}.live span{display:none}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:600}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#viewer{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;flex-direction:column}#viewer.on{display:flex}
+#viewer .vbar{display:flex;gap:8px;align-items:center;padding:8px 12px;background:var(--deep);color:#f3ead2;border-bottom:3px solid #c9a24a;flex-wrap:wrap}
+#viewer .vbar b{margin-inline-end:auto;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}
+#viewer iframe{flex:1;border:0;width:100%;background:#fff}
+#viewer .vnote{font-size:13px;padding:4px 12px;background:#c9a24a;color:#0d1422}
+.chat{display:flex;flex-direction:column;gap:10px;max-height:60vh;overflow-y:auto;padding:4px}
+.msg{padding:12px 14px;border-radius:14px;max-width:92%;line-height:1.6}.msg.u{align-self:flex-end;background:#c9a24a;color:#0d1422}.msg.b{align-self:flex-start;background:var(--card);border:1.5px solid var(--line)}
+.msg.b .who{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--gold);margin-bottom:4px}.msg.b .who img{width:26px;height:26px;border-radius:50%}
+.ai-out{white-space:normal}.ai-out b{color:var(--gold)}
+.stars{color:#c9a24a;letter-spacing:2px;white-space:nowrap}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:12px;margin-bottom:18px}
+.scroll{overflow-x:auto}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script src="config.js"></script>
+<script>
+  // Initialize Firebase from config.js
+  firebase.initializeApp(PORTAL_CONFIG.FIREBASE_CONFIG);
+
+  // Use GEMINI_API_KEY in your Gemini fetch() URL
+  const GEMINI_API_KEY = PORTAL_CONFIG.GEMINI_API_KEY;
+</script>
+</head>
+<body>
+<header>
+  <div class="top">
+    <img class="logo" src="logo.jpg" alt="SRK Sir Geography लोगो">
+    <a class="brand" href="#home">SRK Sir सिविल सेवा पोर्टल<small>Learning Today, A Better Tomorrow</small></a>
+    <div class="live" title="अभी पोर्टल पर"><i></i><b id="liveN">1</b><span>&nbsp;अभी ऑनलाइन</span></div>
+    <button class="hbtn" id="langBtn" title="भाषा / Language">English</button>
+    <button class="hbtn" id="authBtn">लॉगिन</button>
+    <img class="me" src="photo.jpg" alt="SRK Sir">
+  </div>
+  <nav class="scroll" id="nav"></nav>
+  <div class="demo" id="demoBar" hidden>डेमो मोड: अभी लॉगिन, टॉपर, उत्तर और प्रश्न बैंक सिर्फ़ इसी फ़ोन में सेव हो रहे हैं। Firebase जुड़ते ही सबके लिए लाइव हो जाएँगे।</div>
+</header>
+
+<main>
+<section class="view band" id="v-home"><div id="notices" class="wrap"></div><div class="wrap hero">
+  <div>
+    <h1>UPSC व राज्य सेवा की तैयारी — एक जगह, जीवनभर निःशुल्क</h1>
+    <p>NCERT, पिछले वर्षों के प्रश्नपत्र, हर विषय का बढ़ता प्रश्न बैंक, SRK सहायक, हस्तलिखित कॉपी की जाँच, आज के टॉपर और सबसे अच्छे उत्तर — सब कुछ हिंदी में, बिना किसी शुल्क के।</p>
+    <div class="row"><a class="btn gold" href="#mcq">आज का टेस्ट दें</a><a class="btn alt" href="#sahayak">SRK सहायक से पूछें</a><a class="btn alt" href="#toppers">आज के टॉपर</a></div>
+    <div class="stats">
+      <div class="card stat"><b id="sTop">–</b><small>आज का सर्वोच्च स्कोर (%)</small></div>
+      <div class="card stat"><b id="sCount">0</b><small>आज दिए गए टेस्ट</small></div>
+      <div class="card stat"><b id="sBank">0</b><small>प्रश्न बैंक में प्रश्न</small></div>
+    </div>
+  </div>
+  <figure class="frame" style="margin:0"><img src="photo.jpg" alt="SRK Sir"><figcaption><b>SRK Sir</b>Geography · Policy · People · Possibilities</figcaption></figure>
+</div></section>
+
+<section class="view band" id="v-library"><div class="wrap">
+  <h2>NCERT व निःशुल्क अध्ययन सामग्री</h2>
+  <p class="note">हर लिंक पोर्टल के अंदर ही खुलता है। NCERT पर कक्षा → विषय → पुस्तक चुनें; पूरी किताब या अध्याय मुफ़्त डाउनलोड करें।</p>
+  <div class="row" id="libTabs" style="margin:14px 0"></div>
+  <div id="libBody"></div>
+</div></section>
+
+<section class="view band" id="v-mcq"><div class="wrap">
+  <h2>MCQ टेस्ट — प्रारंभिक परीक्षा</h2>
+  <p class="note">सही +2, गलत −0.66 (UPSC जैसा)। प्रश्न बैंक हर दिन बढ़ता है — SRK Sir द्वारा स्वीकृत नए प्रश्न सबके लिए जुड़ते रहते हैं। हर टेस्ट कम से कम 25 प्रश्नों का।</p>
+  <div class="row"><span class="big" id="mTimer">--:--</span><span id="mProg" class="note"></span></div>
+  <div class="card" id="mBox" style="margin-top:14px"></div>
+</div></section>
+
+<section class="view band" id="v-toppers"><div class="wrap">
+  <h2>आज के टॉपर</h2>
+  <p class="note" id="tDate"></p>
+  <div class="row" id="tTabs" style="margin:10px 0"></div>
+  <table class="stack"><thead><tr><th>रैंक</th><th>नाम</th><th>तैयारी</th><th>स्कोर</th><th>सही/कुल</th><th>समय</th></tr></thead><tbody id="tBody"></tbody></table>
+</div></section>
+
+<section class="view band" id="v-answer"><div class="wrap">
+  <h2>उत्तर लेखन (मुख्य परीक्षा)</h2>
+  <div class="card"><span class="tag g" id="aTag"></span><h3 id="aQ"></h3>
+    <div class="row"><button class="btn alt" id="aPrev">← पिछला</button><button class="btn alt" id="aNext">अगला प्रश्न →</button><button class="btn" id="aTimeBtn">टाइमर</button><span class="big" id="aTimer" style="font-size:32px">07:00</span></div></div>
+  <div class="two" style="margin-top:16px">
+    <div>
+      <div class="card"><h3>आपका उत्तर</h3>
+        <textarea id="aText" placeholder="भूमिका → मुख्य भाग (बिंदु, उदाहरण, आरेख) → निष्कर्ष"></textarea>
+        <div class="row" style="justify-content:space-between;margin-top:8px"><span id="aCount" class="note">0 शब्द</span>
+        <span class="row"><button class="btn alt" id="aEval">स्वचालित जाँच</button><button class="btn gold" id="aSubmit">सबके लिए जमा करें</button></span></div>
+        <p class="note" id="aMsg"></p></div>
+      <div class="card" id="aEvalBox" style="margin-top:14px" hidden><h3>स्वचालित जाँच</h3><div class="ai-out" id="aEvalOut"></div><p class="note">यह स्वचालित जाँच मार्गदर्शन के लिए है — अंतिम मानक SRK Sir का आदर्श उत्तर है।</p></div>
+      <div class="card" style="margin-top:14px"><h3>आदर्श उत्तर</h3><div class="ai-out" id="aModel"><p class="note">अभी आदर्श उत्तर नहीं जोड़ा गया।</p></div>
+        <div id="aModelEdit" hidden><textarea id="aModelText" placeholder="यहाँ आदर्श उत्तर लिखें (केवल एडमिन)"></textarea><button class="btn gold" id="aModelSave" style="margin-top:8px">आदर्श उत्तर सेव करें</button></div></div>
+    </div>
+    <div><h3>विद्यार्थियों के सबसे अच्छे उत्तर</h3><p class="note">सबसे ज़्यादा पसंद किए गए ऊपर; ⭐ वाले SRK Sir द्वारा चुने गए।</p><div id="aList"></div></div>
+  </div>
+</div></section>
+
+<section class="view band" id="v-sahayak"><div class="wrap">
+  <h2>SRK Sir सहायक</h2>
+  <p class="note">सिलेबस का कोई भी प्रश्न, अवधारणा, तुलना या उत्तर-ढाँचा पूछें — उत्तर यहीं मिलेगा। स्वचालित उत्तरों में गलती संभव है; ज़रूरी तथ्य NCERT/आधिकारिक स्रोत से मिला लें।</p>
+  <div class="card"><div class="chat" id="chat"></div>
+    <form id="chatForm" class="row" style="margin-top:12px"><input type="text" id="chatIn" placeholder="जैसे: मानसून की उत्पत्ति के सिद्धांत समझाइए" style="flex:1"><button class="btn gold">पूछें</button></form>
+    <div class="row" id="chatSug" style="margin-top:10px"></div></div>
+</div></section>
+
+<section class="view band" id="v-progress"><div class="wrap">
+  <h2>मेरी प्रगति</h2>
+  <div id="pId"></div>
+  <div id="pBody"></div>
+  <h3 style="margin-top:28px">GS सिलेबस ट्रैकर</h3>
+  <div class="grid" id="sylGrid"></div>
+</div></section>
+
+<section class="view band" id="v-syllabus"><div class="wrap">
+  <h2>पूरा सिलेबस व परीक्षा पैटर्न</h2>
+  <div class="row" id="exTabs" style="margin-bottom:14px"></div>
+  <div id="exBody"></div>
+  <p class="note">स्रोत: UPSC व MPPSC की आधिकारिक अधिसूचनाएँ (सार रूप)। परीक्षा से पहले हर वर्ष की नई अधिसूचना <a href="https://upsc.gov.in">upsc.gov.in</a> व <a href="https://mppsc.mp.gov.in">mppsc.mp.gov.in</a> से अवश्य मिलाएँ।</p>
+</div></section>
+
+<section class="view band" id="v-pyq"><div class="wrap">
+  <h2>पिछले वर्षों के प्रश्न (PYQ)</h2>
+  <p class="note">केवल आधिकारिक प्रश्नपत्र — पोर्टल के अंदर ही खुलते हैं।</p>
+  <div class="grid" id="pySrc" style="margin:12px 0 22px"></div>
+  <div class="row" id="pyF" style="margin-bottom:10px"></div><div id="pyAct" style="margin-bottom:12px"></div>
+  <div id="pyList"></div>
+</div></section>
+
+<section class="view band" id="v-suggest"><div class="wrap">
+  <h2>SRK Sir का सुझाव</h2>
+  <p class="note">तैयारी, रणनीति, समय-सारिणी, किताबें, वैकल्पिक विषय, मनोबल — कुछ भी पूछें। एक बार बना उत्तर स्थायी रूप से सहेजा जाता है और आगे वही प्रश्न पूछने वाले हर विद्यार्थी को वही संतुलित उत्तर मिलता है। SRK Sir द्वारा जाँचे उत्तरों पर "स्वीकृत" लिखा होता है।</p>
+  <form id="sgForm" class="row" style="margin:12px 0"><input type="text" id="sgIn" maxlength="300" placeholder="जैसे: 6 महीने में MPPSC प्रारंभिक की तैयारी कैसे करूँ?" style="flex:1"><button class="btn gold">सुझाव लें</button></form>
+  <div id="sgOut" style="margin-bottom:18px"></div>
+  <div class="card" id="sgEdit" hidden style="margin-bottom:18px;border-color:#c9a24a"><h3>संपादित करें व स्वीकृत करें (केवल SRK Sir)</h3><input type="text" id="sgEq"><textarea id="sgEa" style="margin-top:8px"></textarea><button class="btn gold" id="sgSave" style="margin-top:8px">स्वीकृत करें व सहेजें</button></div>
+  <h3>अक्सर पूछे जाने वाले प्रश्न</h3><div id="sgList"></div>
+</div></section>
+
+<section class="view band" id="v-current"><div class="wrap">
+  <h2>करेंट अफेयर्स — SRK Sir Geography Telegram से</h2>
+  <p class="note">Telegram चैनल पर डाली गई हर पोस्ट और PDF यहाँ अपने-आप आ जाती है (हर घंटे अपडेट)। <a href="https://t.me/Srksirgeography" target="_blank" rel="noopener">चैनल जॉइन करें</a></p>
+  <input type="search" id="caQ" placeholder="खोजें: तारीख, विषय, शब्द…" style="width:100%;font:16px Mukta,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin:10px 0">
+  <div id="caList" class="grid" data-nt></div>
+  <div class="two" style="margin-top:22px">
+    <div class="card"><h3>भरोसेमंद सरकारी स्रोत</h3><div id="caSrc"></div></div>
+    <div class="card"><h3>मेरा आज का नोट</h3><textarea id="caNote" placeholder="आज की 5 मुख्य खबरें और उनका सिलेबस से संबंध…"></textarea><p class="note">इसी फ़ोन में सेव होता है।</p></div>
+  </div>
+</div></section>
+
+<section class="view band" id="v-copy"><div class="wrap">
+  <h2>हस्तलिखित कॉपी की जाँच</h2>
+  <p class="note">अपनी हाथ से लिखी उत्तर-पुस्तिका की PDF या फ़ोटो डालें। आपकी असली कॉपी पर ही लाल निशान, हाशिये में सुधार और अंत में अंक-पत्र के साथ जाँची हुई PDF मिलेगी। कॉपी कहीं सेव नहीं होती।</p>
+  <div class="two">
+    <div class="card">
+      <label class="f" for="cQsel">प्रश्न</label><select id="cQsel"></select>
+      <div id="cOwnWrap" hidden><label class="f" for="cOwn">अपना प्रश्न लिखें</label><input type="text" id="cOwn" maxlength="400"></div>
+      <label class="f" for="cLim">शब्द सीमा</label><select id="cLim"><option>150</option><option>250</option><option>200</option><option>1000</option></select>
+      <label class="f" for="cFile">PDF या फ़ोटो (अधिकतम 35 पन्ने, 50 MB · प्रतिदिन 1 कॉपी)</label><input type="file" id="cFile" accept="application/pdf,image/*" multiple style="font:16px Mukta,sans-serif">
+      <div class="row" style="margin-top:12px"><button class="btn gold" id="cGo">कॉपी जाँचें</button></div>
+      <p class="note" id="cMsg"></p>
+    </div>
+    <div class="card" id="cSum"><h3>अंक-पत्र</h3><p class="note">जाँच के बाद यहाँ अंक और मुख्य सुझाव दिखेंगे।</p></div>
+  </div>
+  <div class="row" style="margin:16px 0" id="cDlRow" hidden><button class="btn gold" id="cDl">जाँची हुई PDF डाउनलोड करें</button></div>
+  <div id="cPages" style="display:grid;gap:16px"></div>
+</div></section>
+
+<section class="view band" id="v-reviews"><div class="wrap two">
+  <div class="card"><h3>अपना अनुभव बताइए</h3>
+    <form id="rForm"><label class="f" for="rStar">रेटिंग</label><select id="rStar"><option value="5">★★★★★ बहुत अच्छा</option><option value="4">★★★★ अच्छा</option><option value="3">★★★ ठीक</option><option value="2">★★ सुधार चाहिए</option><option value="1">★ खराब</option></select>
+    <label class="f" for="rText">आपकी राय / सुझाव</label><textarea id="rText" style="min-height:120px" maxlength="1000"></textarea>
+    <button class="btn gold" style="margin-top:10px">समीक्षा भेजें</button><p class="note" id="rMsg"></p></form></div>
+  <div><h3>विद्यार्थियों की समीक्षाएँ</h3><div id="rList"></div></div>
+</div></section>
+
+<section class="view band" id="v-admin"><div class="wrap">
+  <h2>एडमिन — विद्यार्थी डेटाबेस</h2>
+  <div id="adBody"><p class="note">यह पेज केवल SRK Sir के खाते से खुलता है।</p></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap fl">
+  <img src="logo.jpg" alt="" style="width:72px;height:72px;border-radius:50%;flex:none">
+  <div><b>SRK Sir Geography</b><br>रोज़ की PDF व क्लास अपडेट: <a href="https://t.me/Srksirgeography">Telegram — Srksirgeography</a><br><small style="opacity:.75">यह पोर्टल विद्यार्थियों के लिए जीवनभर निःशुल्क है। आपका मोबाइल नंबर केवल SRK Sir देख सकते हैं, किसी और को नहीं दिया जाता।</small></div>
+</div></footer>
+
+<div id="toast" role="status" style="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0d1422;color:#f3ead2;border:2px solid #c9a24a;padding:10px 16px;border-radius:12px;z-index:60;display:none;max-width:90vw"></div>
+<div id="viewer" role="dialog" aria-label="पोर्टल के अंदर पेज">
+  <div class="vbar"><img src="logo.jpg" alt="" style="width:32px;height:32px;border-radius:50%"><b id="vTitle"></b><a class="hbtn" id="vOut" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:flex;align-items:center">नए टैब में</a><button class="hbtn" id="vClose">✕ बंद करें</button></div>
+  <div class="vnote">पेज खाली दिखे तो वह सरकारी साइट अपने पेज दूसरी वेबसाइट के अंदर खुलने नहीं देती — "नए टैब में" दबाएँ।</div>
+  <iframe id="vFrame" title="पेज" referrerpolicy="no-referrer"></iframe>
+</div>
+
+<dialog id="dlg"><form method="dialog" id="authForm" style="padding:22px">
+  <div class="fl" style="margin-bottom:8px"><img src="logo.jpg" alt="" style="width:48px;height:48px;border-radius:50%"><h3 id="dTitle" style="margin:0">लॉगिन करें</h3></div>
+  <div id="dNameWrap"><label class="f" for="dName">आपका नाम (टॉपर सूची में दिखेगा)</label><input type="text" id="dName" maxlength="40">
+  <label class="f" for="dMobile">मोबाइल नंबर</label><input type="text" id="dMobile" inputmode="numeric" maxlength="10" placeholder="10 अंक">
+  <label class="f" for="dCity">ज़िला / शहर</label><input type="text" id="dCity" maxlength="40">
+  <label class="f" for="dExam">आप किसकी तैयारी कर रहे हैं?</label><select id="dExam"></select>
+  <label class="pick" style="font-size:14px"><input type="checkbox" id="dOk"><span>मैं सहमत हूँ कि SRK Sir पढ़ाई से जुड़ी सूचना के लिए मेरा मोबाइल नंबर देख सकते हैं। यह किसी और को नहीं दिया जाएगा।</span></label></div>
+  <label class="f" for="dEmail">ईमेल</label><input type="email" id="dEmail" autocomplete="email" required>
+  <label class="f" for="dPass">पासवर्ड (कम से कम 6 अक्षर)</label><input type="password" id="dPass" autocomplete="current-password" minlength="6" required>
+  <p class="note" id="dMsg" role="status"></p>
+  <div class="row"><button class="btn gold" id="dGo" value="go">लॉगिन</button><button class="btn alt" type="button" id="dSwitch">नया खाता बनाएँ</button></div>
+  <div class="row" style="margin-top:8px"><button class="btn alt" type="button" id="dReset" style="font-size:14px">पासवर्ड भूल गए?</button><button class="btn alt" type="button" id="dClose" style="font-size:14px">बंद करें</button></div>
+</form></dialog>
+
+<script>
+{
+/* ====== सामग्री (यहाँ नई चीज़ें जोड़ें) ====== */
+const EXAMS=['UPSC सिविल सेवा','MPPSC','UPPSC','BPSC','RPSC','CGPSC','HPSC','UKPSC','JPSC','अन्य राज्य PSC'];
+const NC='https://ncert.nic.in/textbook.php';
+const NCERT=[
+ ['भूगोल',[['6','पृथ्वी: हमारा आवास / The Earth Our Habitat'],['7','हमारा पर्यावरण / Our Environment'],['8','संसाधन एवं विकास / Resources and Development'],['9','समकालीन भारत-1 / Contemporary India-I'],['10','समकालीन भारत-2 / Contemporary India-II'],['11','भौतिक भूगोल के मूल सिद्धांत / Fundamentals of Physical Geography'],['11','भारत: भौतिक पर्यावरण / India: Physical Environment'],['11','भूगोल में प्रयोगात्मक कार्य / Practical Work in Geography'],['12','मानव भूगोल के मूल सिद्धांत / Fundamentals of Human Geography'],['12','भारत: लोग और अर्थव्यवस्था / India: People and Economy']]],
+ ['इतिहास',[['6–8','हमारे अतीत I–III (व नई पुस्तकें) / Our Pasts I–III (and new books)'],['9–10','भारत और समकालीन विश्व / India and the Contemporary World'],['11','विश्व इतिहास के कुछ विषय / Themes in World History'],['12','भारतीय इतिहास के कुछ विषय I–III / Themes in Indian History'],['11','भारतीय कला का परिचय / An Introduction to Indian Art']]],
+ ['राजव्यवस्था',[['9–10','लोकतांत्रिक राजनीति / Democratic Politics'],['11','भारत का संविधान: सिद्धांत और व्यवहार / Indian Constitution at Work'],['11','राजनीतिक सिद्धांत / Political Theory'],['12','स्वतंत्र भारत में राजनीति / Politics in India since Independence'],['12','समकालीन विश्व राजनीति / Contemporary World Politics']]],
+ ['अर्थव्यवस्था',[['9','अर्थशास्त्र / Economics'],['10','आर्थिक विकास की समझ / Understanding Economic Development'],['11','भारतीय अर्थव्यवस्था का विकास / Indian Economic Development'],['12','समष्टि अर्थशास्त्र / Introductory Macroeconomics']]],
+ ['विज्ञान व पर्यावरण',[['6–10','विज्ञान / Science'],['12','जीव विज्ञान (पर्यावरण, पारिस्थितिकी अध्याय) / Biology']]],
+ ['समाजशास्त्र',[['11','समाजशास्त्र परिचय / Introducing Sociology'],['12','भारतीय समाज / Indian Society'],['12','भारत में सामाजिक परिवर्तन और विकास / Social Change and Development in India']]]
+];
+const FREE=[
+ ['पिछले वर्ष के प्रश्नपत्र',[['UPSC प्रारंभिक व मुख्य परीक्षा के प्रश्नपत्र','https://upsc.gov.in/examinations/previous-question-papers'],['MPPSC प्रश्नपत्र व अधिसूचनाएँ','https://mppsc.mp.gov.in'],['UPPSC','https://uppsc.up.nic.in'],['BPSC','https://www.bpsc.bih.nic.in'],['RPSC','https://rpsc.rajasthan.gov.in'],['CGPSC','https://psc.cg.gov.in']]],
+ ['सरकारी रिपोर्ट व दस्तावेज़',[['भारत का संविधान (हिंदी/अंग्रेज़ी)','https://legislative.gov.in/constitution-of-india/'],['आर्थिक समीक्षा व केंद्रीय बजट','https://www.indiabudget.gov.in'],['नीति आयोग रिपोर्ट','https://www.niti.gov.in'],['भारतीय रिज़र्व बैंक प्रकाशन','https://www.rbi.org.in'],['भारत वन स्थिति रिपोर्ट (FSI)','https://fsi.nic.in'],['जनगणना भारत','https://censusindia.gov.in']]],
+ ['मानचित्र',[['Survey of India — आधिकारिक मानचित्र','https://surveyofindia.gov.in'],['भुवन (ISRO) उपग्रह मानचित्र','https://bhuvan.nrsc.gov.in']]],
+ ['संसद, कानून व शासन',[['संसद (लोकसभा व राज्यसभा)','https://sansad.in'],['PRS — विधेयक व बजट विश्लेषण','https://prsindia.org'],['इंडिया कोड — सभी केंद्रीय कानून','https://www.indiacode.nic.in'],['PIB — सरकारी प्रेस विज्ञप्तियाँ','https://pib.gov.in'],['भारत का राजपत्र','https://egazette.gov.in'],['मध्यप्रदेश शासन','https://www.mp.gov.in']]],
+ ['भूगोल व पर्यावरण डेटा',[['भारतीय मौसम विज्ञान विभाग (IMD)','https://mausam.imd.gov.in'],['NATMO — राष्ट्रीय एटलस','https://natmo.gov.in'],['India-WRIS — जल संसाधन','https://indiawris.gov.in'],['केंद्रीय भूजल बोर्ड','https://cgwb.gov.in'],['पर्यावरण मंत्रालय','https://moef.gov.in'],['ISRO','https://www.isro.gov.in']]],
+ ['पुस्तकालय व शोध',[['राष्ट्रीय डिजिटल पुस्तकालय (NDLI)','https://ndl.iitkgp.ac.in'],['शोधगंगा — भारतीय शोध-प्रबंध','https://shodhganga.inflibnet.ac.in'],['विकासपीडिया (हिंदी)','https://vikaspedia.in'],['प्रकाशन विभाग (योजना, कुरुक्षेत्र)','https://www.publicationsdivision.nic.in']]],
+ ['मुफ़्त पाठ्यक्रम व किताबें',[['NIOS अध्ययन सामग्री (हिंदी/अंग्रेज़ी)','https://www.nios.ac.in'],['IGNOU eGyanKosh — स्नातक/परास्नातक सामग्री','https://egyankosh.ac.in'],['SWAYAM ऑनलाइन कोर्स','https://swayam.gov.in'],['NPTEL','https://nptel.ac.in'],['ई-पाठशाला (NCERT ई-पुस्तकें)','https://epathshala.nic.in']]]
+];
+const MCQ=[
+ {t:'भूगोल',h:'प्रायद्वीपीय भारत की सबसे लंबी नदी कौन-सी है?',e:'Longest river of peninsular India?',o:['कृष्णा / Krishna','गोदावरी / Godavari','महानदी / Mahanadi','कावेरी / Kaveri'],a:1,x:'गोदावरी (~1465 किमी) को "दक्षिण गंगा" भी कहते हैं।'},
+ {t:'भूगोल',h:'कर्क रेखा किस राज्य से नहीं गुज़रती?',e:'Tropic of Cancer does NOT pass through:',o:['राजस्थान','गुजरात','ओडिशा / Odisha','मध्यप्रदेश'],a:2,x:'कर्क रेखा 8 राज्यों से गुज़रती है; ओडिशा उनमें नहीं है।'},
+ {t:'भूगोल',h:'नर्मदा नदी किसमें गिरती है?',e:'Narmada drains into:',o:['बंगाल की खाड़ी','खंभात की खाड़ी / Gulf of Khambhat','कच्छ की खाड़ी','मन्नार की खाड़ी'],a:1,x:'नर्मदा पश्चिम की ओर बहकर खंभात की खाड़ी (अरब सागर) में ज्वारनदमुख बनाती है।'},
+ {t:'भूगोल',h:'सतपुड़ा श्रेणी की सर्वोच्च चोटी कौन-सी है?',e:'Highest peak of the Satpura range:',o:['अमरकंटक','धूपगढ़ / Dhupgarh','गुरुशिखर','महेंद्रगिरि'],a:1,x:'धूपगढ़ (~1350 मी) पचमढ़ी क्षेत्र में है।'},
+ {t:'भूगोल',h:'काली मृदा का अन्य नाम क्या है?',e:'Black soil is also known as:',o:['रेगुर / Regur','लैटेराइट','जलोढ़','पीट'],a:0,x:'रेगुर कपास के लिए उपयुक्त; दक्कन ट्रैप के बेसाल्ट से बनी।'},
+ {t:'भूगोल',h:'ओज़ोन परत मुख्यतः किस मंडल में है?',e:'Ozone layer lies mainly in the:',o:['क्षोभमंडल','समतापमंडल / Stratosphere','मध्यमंडल','आयनमंडल'],a:1,x:'समतापमंडल में ~15–35 किमी ऊँचाई पर ओज़ोन सर्वाधिक है।'},
+ {t:'भूगोल',h:'निम्न में से ठंडी महासागरीय धारा कौन-सी है?',e:'Which is a cold ocean current?',o:['गल्फ स्ट्रीम','क्यूरोशियो','लैब्राडोर / Labrador','ब्राज़ील धारा'],a:2,x:'लैब्राडोर धारा गल्फ स्ट्रीम से मिलकर न्यूफ़ाउंडलैंड के पास कोहरा व मत्स्य क्षेत्र बनाती है।'},
+ {t:'भूगोल',h:'कान्हा राष्ट्रीय उद्यान किन ज़िलों में है?',e:'Kanha National Park lies in:',o:['मंडला–बालाघाट','सिवनी–छिंदवाड़ा','उमरिया–शहडोल','पन्ना–छतरपुर'],a:0,x:'कान्हा मंडला व बालाघाट में; बारहसिंगा के लिए प्रसिद्ध।'},
+ {t:'भूगोल',h:'कौन-सी भूकंपीय तरंगें तरल से नहीं गुज़रतीं?',e:'Seismic waves that cannot pass through liquids:',o:['P तरंगें','S तरंगें / S-waves','L तरंगें','सभी गुज़र सकती हैं'],a:1,x:'S तरंगों का छाया क्षेत्र बाह्य कोर के तरल होने का प्रमाण है।'},
+ {t:'भूगोल',h:'भारत-पाकिस्तान के बीच की सीमा रेखा कहलाती है:',e:'Boundary line between India and Pakistan:',o:['मैकमोहन रेखा','डूरंड रेखा','रेडक्लिफ़ रेखा / Radcliffe','पाक जलडमरूमध्य'],a:2,x:'1947 में सिरिल रेडक्लिफ़ द्वारा निर्धारित।'},
+ {t:'भूगोल',h:'भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु कौन-सा है?',e:'Southernmost point of mainland India?',o:['इंदिरा पॉइंट','कन्याकुमारी / Kanyakumari','रामेश्वरम','धनुषकोडी'],a:1,x:'मुख्य भूमि का दक्षिणी छोर कन्याकुमारी है; पूरे भारत का दक्षिणी छोर इंदिरा पॉइंट (ग्रेट निकोबार) है।'},
+ {t:'भूगोल',h:'"चिनूक" स्थानीय पवन किस पर्वत क्षेत्र से संबंधित है?',e:'Chinook local wind is associated with:',o:['आल्प्स','रॉकीज़ / Rockies','एंडीज़','हिमालय'],a:1,x:'चिनूक उत्तरी अमेरिका में रॉकीज़ के पूर्वी ढाल पर चलने वाली गर्म-शुष्क पवन है, जो बर्फ़ पिघलाती है।'},
+ {t:'भूगोल',h:'"लू" उत्तर भारत में किस ऋतु में चलती है?',e:'"Loo" blows in north India during:',o:['शीत ऋतु','ग्रीष्म ऋतु / Summer','वर्षा ऋतु','शरद ऋतु'],a:1,x:'लू मई-जून में उत्तर-पश्चिम से आने वाली गर्म, शुष्क पवन है।'},
+ {t:'भूगोल',h:'हीराकुंड बाँध किस नदी पर है?',e:'Hirakud dam is built on:',o:['गोदावरी','महानदी / Mahanadi','सोन','ब्राह्मणी'],a:1,x:'हीराकुंड (ओडिशा) महानदी पर बना विश्व के सबसे लंबे बाँधों में से एक है।'},
+ {t:'भूगोल',h:'मौसिनराम किस राज्य में स्थित है?',e:'Mawsynram is located in:',o:['असम','मेघालय / Meghalaya','मिज़ोरम','सिक्किम'],a:1,x:'मौसिनराम (मेघालय, खासी पहाड़ियाँ) विश्व के सर्वाधिक वर्षा वाले स्थानों में गिना जाता है।'},
+ {t:'इतिहास',h:'"इंडिका" पुस्तक के लेखक कौन थे?',e:'Who wrote "Indica"?',o:['फाह्यान','मेगस्थनीज़ / Megasthenes','ह्वेनसांग','अल-बरूनी'],a:1,x:'मेगस्थनीज़ चंद्रगुप्त मौर्य के दरबार में सेल्यूकस का राजदूत था।'},
+ {t:'इतिहास',h:'भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष कौन थे?',e:'First President of the Indian National Congress:',o:['दादाभाई नौरोजी','व्योमेश चंद्र बनर्जी / W.C. Bonnerjee','ए.ओ. ह्यूम','सुरेंद्रनाथ बनर्जी'],a:1,x:'1885 के बंबई अधिवेशन की अध्यक्षता व्योमेश चंद्र बनर्जी ने की; ह्यूम संस्थापक थे।'},
+ {t:'इतिहास',h:'दांडी मार्च किस वर्ष हुआ?',e:'The Dandi March took place in:',o:['1920','1930','1942','1919'],a:1,x:'12 मार्च 1930 को साबरमती से शुरू होकर 6 अप्रैल 1930 को दांडी में नमक कानून तोड़ा गया।'},
+ {t:'इतिहास',h:'सांची स्तूप मध्यप्रदेश के किस ज़िले में है?',e:'Sanchi Stupa is in which district of MP?',o:['विदिशा','रायसेन / Raisen','भोपाल','सागर'],a:1,x:'सांची रायसेन ज़िले में है; मूल स्तूप अशोक ने बनवाया था।'},
+ {t:'कला-संस्कृति',h:'खजुराहो के मंदिर किस राजवंश ने बनवाए?',e:'Khajuraho temples were built by:',o:['परमार','चंदेल / Chandela','कलचुरि','प्रतिहार'],a:1,x:'चंदेल शासकों ने लगभग 950–1050 ई. में नागर शैली के ये मंदिर बनवाए; यूनेस्को विश्व धरोहर।'},
+ {t:'कला-संस्कृति',h:'भीमबेटका शैलाश्रय किस ज़िले में हैं?',e:'Bhimbetka rock shelters are in:',o:['रायसेन / Raisen','नर्मदापुरम','सीहोर','मंडला'],a:0,x:'भीमबेटका (रायसेन) प्रागैतिहासिक शैलचित्रों के लिए यूनेस्को विश्व धरोहर है।'},
+ {t:'राजव्यवस्था',h:'मौलिक कर्तव्य किस संविधान संशोधन से जोड़े गए?',e:'Fundamental Duties were added by which amendment?',o:['24वाँ','42वाँ / 42nd','44वाँ','52वाँ'],a:1,x:'42वें संशोधन (1976) से भाग IV-क व अनुच्छेद 51-क जोड़ा गया (स्वर्ण सिंह समिति)।'},
+ {t:'राजव्यवस्था',h:'राज्यसभा का पदेन सभापति कौन होता है?',e:'Ex-officio Chairman of the Rajya Sabha:',o:['राष्ट्रपति','उपराष्ट्रपति / Vice-President','लोकसभा अध्यक्ष','प्रधानमंत्री'],a:1,x:'अनुच्छेद 64 व 89 के अनुसार उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।'},
+ {t:'राजव्यवस्था',h:'संवैधानिक उपचारों का अधिकार किस अनुच्छेद में है?',e:'Right to Constitutional Remedies is in Article:',o:['14','21','32','226'],a:2,x:'अनुच्छेद 32 — डॉ. आंबेडकर ने इसे संविधान का "हृदय और आत्मा" कहा।'},
+ {t:'राजव्यवस्था',h:'पंचायती राज संस्थाओं को संवैधानिक दर्जा किस संशोधन से मिला?',e:'Panchayati Raj got constitutional status by:',o:['73वाँ / 73rd','74वाँ','61वाँ','86वाँ'],a:0,x:'73वाँ संशोधन (1992), 24 अप्रैल 1993 से लागू; भाग IX व ग्यारहवीं अनुसूची।'},
+ {t:'अर्थव्यवस्था',h:'भारत में नीतिगत रेपो दर कौन तय करता है?',e:'Who decides the policy repo rate in India?',o:['वित्त मंत्रालय','RBI की मौद्रिक नीति समिति / MPC','नीति आयोग','SEBI'],a:1,x:'RBI अधिनियम के तहत छह सदस्यीय मौद्रिक नीति समिति रेपो दर तय करती है।'},
+ {t:'अर्थव्यवस्था',h:'रेपो दर किसे कहते हैं?',e:'Repo rate is the rate at which:',o:['बैंक जनता को ऋण देते हैं','RBI बैंकों को अल्पकालिक ऋण देता है / RBI lends short-term to banks','बैंक RBI के पास धन जमा करते हैं','सरकार RBI से ऋण लेती है'],a:1,x:'रेपो दर पर RBI सरकारी प्रतिभूतियों के बदले बैंकों को अल्पकालिक ऋण देता है।'},
+ {t:'अर्थव्यवस्था',h:'भारत में GST कब लागू हुआ?',e:'GST was implemented in India on:',o:['1 अप्रैल 2017','1 जुलाई 2017 / 1 July 2017','1 जनवरी 2018','1 अप्रैल 2016'],a:1,x:'101वें संविधान संशोधन (2016) के बाद GST 1 जुलाई 2017 से लागू हुआ।'},
+ {t:'पर्यावरण',h:'रामसर कन्वेंशन किससे संबंधित है?',e:'The Ramsar Convention relates to:',o:['ओज़ोन परत','आर्द्रभूमि / Wetlands','प्रवासी पक्षी','जलवायु परिवर्तन'],a:1,x:'1971 में ईरान के रामसर में आर्द्रभूमियों के संरक्षण हेतु यह समझौता हुआ।'},
+ {t:'पर्यावरण',h:'"प्रोजेक्ट टाइगर" किस वर्ष शुरू हुआ?',e:'Project Tiger was launched in:',o:['1972','1973','1980','1992'],a:1,x:'1 अप्रैल 1973 को जिम कॉर्बेट से प्रोजेक्ट टाइगर शुरू हुआ।'},
+ {t:'पर्यावरण',h:'पन्ना राष्ट्रीय उद्यान से कौन-सी नदी बहती है?',e:'Which river flows through Panna National Park?',o:['बेतवा','केन / Ken','सोन','चंबल'],a:1,x:'केन नदी पन्ना टाइगर रिज़र्व के बीच से बहती है।'},
+ {t:'विज्ञान-प्रौद्योगिकी',h:'विटामिन C की कमी से कौन-सा रोग होता है?',e:'Deficiency of Vitamin C causes:',o:['रिकेट्स','स्कर्वी / Scurvy','बेरी-बेरी','रतौंधी'],a:1,x:'विटामिन C (एस्कॉर्बिक अम्ल) की कमी से मसूड़ों से खून आना — स्कर्वी।'},
+ {t:'विज्ञान-प्रौद्योगिकी',h:'चंद्रयान-3 ने चंद्रमा पर सॉफ्ट लैंडिंग कब की?',e:'Chandrayaan-3 soft-landed on the Moon in:',o:['2019','2021','2023','2024'],a:2,x:'23 अगस्त 2023 को विक्रम लैंडर चंद्रमा के दक्षिणी ध्रुव क्षेत्र के पास उतरा।'},
+ {t:'विज्ञान-प्रौद्योगिकी',h:'मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?',e:'Largest gland of the human body:',o:['अग्न्याशय','यकृत / Liver','थायरॉइड','पीयूष'],a:1,x:'यकृत (लिवर) शरीर की सबसे बड़ी ग्रंथि है; पित्त बनाती है।'},
+ {t:'MP विशेष',h:'मध्यप्रदेश का गठन कब हुआ?',e:'Madhya Pradesh was formed on:',o:['26 जनवरी 1950','1 नवंबर 1956','1 नवंबर 2000','15 अगस्त 1947'],a:1,x:'राज्य पुनर्गठन अधिनियम 1956 के तहत 1 नवंबर 1956 को मध्यप्रदेश बना।'},
+ {t:'MP विशेष',h:'नर्मदा नदी का उद्गम कहाँ है?',e:'Source of the Narmada river:',o:['मुलताई','अमरकंटक / Amarkantak','जानापाव','महू'],a:1,x:'नर्मदा अमरकंटक (अनूपपुर ज़िला, मैकल श्रेणी) से निकलती है।'},
+ {t:'MP विशेष',h:'ताप्ती नदी का उद्गम कहाँ से है?',e:'The Tapi river originates at:',o:['अमरकंटक','मुलताई / Multai','पचमढ़ी','धूपगढ़'],a:1,x:'ताप्ती बैतूल ज़िले के मुलताई से निकलकर पश्चिम की ओर खंभात की खाड़ी में गिरती है।'},
+ {t:'MP विशेष',h:'"मध्यप्रदेश की जीवन रेखा" किस नदी को कहते हैं?',e:'"Lifeline of Madhya Pradesh" is:',o:['चंबल','नर्मदा / Narmada','बेतवा','सोन'],a:1,x:'नर्मदा राज्य के बड़े भाग में सिंचाई, पेयजल व बिजली का आधार है।'},
+ {t:'CSAT',h:'श्रृंखला पूरी करें: 2, 6, 12, 20, 30, ?',e:'Complete the series: 2, 6, 12, 20, 30, ?',o:['40','42','44','36'],a:1,x:'n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42।'},
+ {t:'CSAT',h:'A, B से 20% अधिक है। B, A से कितने प्रतिशत कम है?',e:'A is 20% more than B. By what % is B less than A?',o:['20%','16.67%','25%','18%'],a:1,x:'B=100 तो A=120; अंतर 20, जो A का 20/120 = 16.67% है।'},
+ {t:'CSAT',h:'घड़ी में ठीक 3:00 बजे सुइयों के बीच कोण कितना होता है?',e:'Angle between clock hands at exactly 3:00:',o:['60°','90°','120°','75°'],a:1,x:'हर घंटा 30°; 3 घंटे = 90°।'},
+ {t:'CSAT',h:'किसी संख्या का 25% = 40 है। संख्या क्या है?',e:'25% of a number is 40. The number is:',o:['100','160','120','200'],a:1,x:'40 × 4 = 160।'}
+];
+const ANS=[
+ ['a1','GS-1 · 150 शब्द','भारत में मानसून की अनिश्चितता कृषि को कैसे प्रभावित करती है? उदाहरण सहित समझाइए।'],
+ ['a2','GS-1 · 250 शब्द','उद्योगों की अवस्थिति के कारक बताइए। मध्यप्रदेश के संदर्भ में विवेचना कीजिए।'],
+ ['a3','GS-3 · 150 शब्द','शहरी बाढ़ के कारण और प्रबंधन के उपाय लिखिए।'],
+ ['a4','GS-1 · 250 शब्द','हिमालयी नदियों और प्रायद्वीपीय नदियों की तुलना कीजिए।'],
+ ['a5','GS-3 · 150 शब्द','भू-जल संकट के लिए उत्तरदायी कारक व समाधान बताइए।'],
+ ['a6','GS-1 · 150 शब्द','प्लेट विवर्तनिकी सिद्धांत भारत में भूकंपों के वितरण की व्याख्या कैसे करता है?'],
+ ['a7','GS-1 · 250 शब्द','भारत में नगरीकरण की प्रमुख समस्याएँ क्या हैं? सतत शहरी विकास के उपाय सुझाइए।'],
+ ['a8','GS-1 · 150 शब्द','चक्रवातों की उत्पत्ति के लिए आवश्यक दशाएँ बताइए। बंगाल की खाड़ी अरब सागर की तुलना में अधिक चक्रवात क्यों उत्पन्न करती है?'],
+ ['a9','GS-1 · 250 शब्द','भारतीय समाज पर वैश्वीकरण के सकारात्मक व नकारात्मक प्रभावों का परीक्षण कीजिए।'],
+ ['a10','GS-1 · 150 शब्द','भक्ति आंदोलन ने मध्यकालीन भारतीय समाज व साहित्य को किस प्रकार प्रभावित किया?'],
+ ['a11','GS-2 · 150 शब्द','सहकारी संघवाद की अवधारणा स्पष्ट कीजिए। भारत में इसके समक्ष चुनौतियाँ बताइए।'],
+ ['a12','GS-2 · 250 शब्द','73वें संविधान संशोधन के तीन दशक बाद भी पंचायती राज संस्थाएँ अपेक्षित परिणाम क्यों नहीं दे पाईं? सुधार सुझाइए।'],
+ ['a13','GS-2 · 150 शब्द','ई-गवर्नेंस पारदर्शिता और जवाबदेही को कैसे बढ़ाता है? उदाहरण सहित लिखिए।'],
+ ['a14','GS-2 · 250 शब्द','भारत की "पड़ोसी प्रथम" नीति की उपलब्धियों और चुनौतियों का मूल्यांकन कीजिए।'],
+ ['a15','GS-3 · 250 शब्द','न्यूनतम समर्थन मूल्य (MSP) व्यवस्था के गुण-दोष बताइए। फ़सल विविधीकरण पर इसके प्रभाव की चर्चा कीजिए।'],
+ ['a16','GS-3 · 150 शब्द','जलवायु परिवर्तन भारतीय कृषि को कैसे प्रभावित कर रहा है? अनुकूलन के उपाय बताइए।'],
+ ['a17','GS-3 · 150 शब्द','भारत में आपदा प्रबंधन के "प्रतिक्रिया-केंद्रित" से "तैयारी-केंद्रित" दृष्टिकोण की ओर बदलाव की चर्चा कीजिए।'],
+ ['a18','GS-3 · 250 शब्द','साइबर सुरक्षा भारत की आंतरिक सुरक्षा के लिए क्यों महत्वपूर्ण है? प्रमुख चुनौतियाँ व उपाय बताइए।'],
+ ['a19','GS-4 · 150 शब्द','"सत्यनिष्ठा के बिना दक्षता खतरनाक है।" लोक सेवा के संदर्भ में स्पष्ट कीजिए।'],
+ ['a20','GS-4 · 150 शब्द','भावनात्मक बुद्धिमत्ता एक प्रशासक को कठिन परिस्थितियों में बेहतर निर्णय लेने में कैसे सहायता करती है? उदाहरण दीजिए।']
+];
+const SYL={'GS-1: इतिहास, भूगोल, समाज':['प्राचीन व मध्यकालीन भारत, कला-संस्कृति','आधुनिक भारत व स्वतंत्रता संग्राम','विश्व इतिहास','भौतिक भूगोल','संसाधन व उद्योग अवस्थिति','भारतीय समाज'],'GS-2: संविधान, शासन, IR':['संविधान व संघवाद','संसद व विधानमंडल','न्यायपालिका व संवैधानिक निकाय','शासन व कल्याणकारी योजनाएँ','अंतरराष्ट्रीय संबंध'],'GS-3: अर्थव्यवस्था, पर्यावरण, S&T':['आर्थिक विकास व बजट','कृषि व खाद्य सुरक्षा','अवसंरचना','विज्ञान-प्रौद्योगिकी','पर्यावरण व आपदा प्रबंधन','आंतरिक सुरक्षा'],'GS-4: नीतिशास्त्र':['नीतिशास्त्र व मूल्य','अभिवृत्ति व भावनात्मक बुद्धिमत्ता','लोक प्रशासन में सत्यनिष्ठा','केस स्टडी']};
+const EXINFO={'UPSC':['प्रारंभिक: GS-I (200 अंक, 100 प्रश्न) + CSAT (200 अंक, केवल क्वालिफ़ाइंग 33%); गलत उत्तर पर 1/3 कटौती।','मुख्य: निबंध + GS 1–4 + वैकल्पिक (2 पेपर) = 1750 अंक; भारतीय भाषा व अंग्रेज़ी 300-300 क्वालिफ़ाइंग।','साक्षात्कार 275 अंक; अंतिम योग 2025।','https://upsc.gov.in'],'MPPSC':['पैटर्न व तिथियाँ हर वर्ष की अधिसूचना से जाँचें। मध्यप्रदेश विशेष (इतिहास, भूगोल, अर्थव्यवस्था, जनजातियाँ, योजनाएँ) पर विशेष ध्यान दें।','https://mppsc.mp.gov.in'],'UPPSC':['पैटर्न व तिथियाँ आधिकारिक अधिसूचना से जाँचें; उत्तर प्रदेश विशेष पेपर पर ध्यान दें।','https://uppsc.up.nic.in'],'BPSC':['पैटर्न व तिथियाँ आधिकारिक अधिसूचना से जाँचें।','https://www.bpsc.bih.nic.in'],'RPSC':['RAS पैटर्न व तिथियाँ आधिकारिक अधिसूचना से जाँचें।','https://rpsc.rajasthan.gov.in'],'CGPSC':['पैटर्न व तिथियाँ आधिकारिक अधिसूचना से जाँचें।','https://psc.cg.gov.in']};
+const CASRC=[['PIB — सरकारी प्रेस विज्ञप्तियाँ','https://pib.gov.in'],['PRS — संसद के विधेयक','https://prsindia.org'],['ऑल इंडिया रेडियो समाचार','https://newsonair.gov.in'],['संसद टीवी','https://sansadtv.nic.in']];
+/* ====== पूरा सिलेबस (आधिकारिक अधिसूचना के अनुसार, सार रूप में) ====== */
+const SYLLABI={
+'UPSC प्रारंभिक':[
+ ['सामान्य अध्ययन प्रश्नपत्र-I (200 अंक, 100 प्रश्न, 2 घंटे)',['राष्ट्रीय और अंतरराष्ट्रीय महत्व की सामयिक घटनाएँ','भारत का इतिहास और भारतीय राष्ट्रीय आंदोलन','भारत एवं विश्व का भूगोल — भारत एवं विश्व का प्राकृतिक, सामाजिक, आर्थिक भूगोल','भारतीय राज्यतंत्र और शासन — संविधान, राजनीतिक प्रणाली, पंचायती राज, लोकनीति, अधिकार संबंधी मुद्दे आदि','आर्थिक और सामाजिक विकास — सतत विकास, गरीबी, समावेशन, जनसांख्यिकी, सामाजिक क्षेत्र की पहल आदि','पर्यावरणीय पारिस्थितिकी, जैव-विविधता और जलवायु परिवर्तन संबंधी सामान्य मुद्दे (विषय-विशेषज्ञता आवश्यक नहीं)','सामान्य विज्ञान']],
+ ['सामान्य अध्ययन प्रश्नपत्र-II / CSAT (200 अंक, 80 प्रश्न, केवल क्वालिफ़ाइंग 33%)',['बोधगम्यता (Comprehension)','संचार कौशल सहित अंतर-वैयक्तिक कौशल','तार्किक कौशल एवं विश्लेषणात्मक क्षमता','निर्णय लेना और समस्या समाधान','सामान्य मानसिक योग्यता','आधारभूत संख्यनन (दसवीं कक्षा का स्तर) — संख्याएँ, उनके संबंध, विस्तार-क्रम आदि','आँकड़ों का निर्वचन — चार्ट, ग्राफ़, तालिका, आँकड़ों की पर्याप्तता (दसवीं कक्षा का स्तर)']]],
+'UPSC मुख्य':[
+ ['निबंध (250 अंक)',['दो खंडों से एक-एक, कुल दो निबंध; विषय से जुड़े रहना, विचारों का क्रमबद्ध संयोजन और संक्षिप्त, सटीक लेखन अपेक्षित']],
+ ['GS-1: भारतीय विरासत और संस्कृति, विश्व का इतिहास एवं भूगोल और समाज (250)',['भारतीय संस्कृति — प्राचीन से आधुनिक काल तक कला-रूप, साहित्य और वास्तुकला के मुख्य पहलू','18वीं सदी के मध्य से वर्तमान तक का आधुनिक भारतीय इतिहास — महत्वपूर्ण घटनाएँ, व्यक्तित्व, विषय','स्वतंत्रता संग्राम — विभिन्न चरण, देश के विभिन्न भागों से योगदानकर्ता','स्वतंत्रता के बाद देश के भीतर एकीकरण और पुनर्गठन','विश्व इतिहास — 18वीं सदी से: औद्योगिक क्रांति, विश्व युद्ध, सीमाओं का पुनर्निर्धारण, उपनिवेशवाद, उपनिवेशवाद की समाप्ति, साम्यवाद, पूँजीवाद, समाजवाद आदि राजनीतिक दर्शन','भारतीय समाज की मुख्य विशेषताएँ, भारत की विविधता','महिलाओं की भूमिका और महिला संगठन, जनसंख्या एवं संबद्ध मुद्दे, गरीबी और विकासात्मक विषय, शहरीकरण — समस्याएँ और उपाय','भारतीय समाज पर भूमंडलीकरण के प्रभाव','सामाजिक सशक्तीकरण, सांप्रदायिकता, क्षेत्रवाद व धर्मनिरपेक्षता','विश्व के भौतिक भूगोल की मुख्य विशेषताएँ','विश्वभर के मुख्य प्राकृतिक संसाधनों का वितरण (दक्षिण एशिया और भारतीय उपमहाद्वीप सहित); विश्व (भारत सहित) में उद्योगों की अवस्थिति के कारक','भूकंप, सुनामी, ज्वालामुखी, चक्रवात जैसी भू-भौतिकीय घटनाएँ; भौगोलिक विशेषताएँ व उनकी अवस्थिति — अति महत्वपूर्ण भौगोलिक विशेषताओं (जल-स्रोत, हिमावरण सहित) और वनस्पति एवं प्राणी-जगत में परिवर्तन व उनके प्रभाव']],
+ ['GS-2: शासन व्यवस्था, संविधान, राज्यतंत्र, सामाजिक न्याय, अंतरराष्ट्रीय संबंध (250)',['भारतीय संविधान — ऐतिहासिक आधार, विकास, विशेषताएँ, संशोधन, महत्वपूर्ण प्रावधान, बुनियादी संरचना','संघ एवं राज्यों के कार्य व उत्तरदायित्व, संघीय ढाँचे से जुड़े मुद्दे व चुनौतियाँ, स्थानीय स्तर तक शक्तियों और वित्त का हस्तांतरण','विभिन्न अंगों में शक्तियों का पृथक्करण, विवाद निवारण तंत्र व संस्थान','भारतीय संवैधानिक योजना की अन्य देशों से तुलना','संसद और राज्य विधायिका — संरचना, कार्य, कार्य-संचालन, शक्तियाँ व विशेषाधिकार','कार्यपालिका और न्यायपालिका की संरचना, संगठन और कार्य; मंत्रालय और विभाग; दबाव समूह और औपचारिक/अनौपचारिक संघ','जन प्रतिनिधित्व अधिनियम की मुख्य विशेषताएँ','विभिन्न संवैधानिक पदों पर नियुक्ति, संवैधानिक निकायों की शक्तियाँ, कार्य और उत्तरदायित्व','सांविधिक, विनियामक और विभिन्न अर्ध-न्यायिक निकाय','सरकारी नीतियाँ और हस्तक्षेप, उनके डिज़ाइन व कार्यान्वयन से उत्पन्न विषय','विकास प्रक्रिया और विकास उद्योग — NGO, SHG, विभिन्न समूहों व संघों, दानकर्ताओं, धर्मार्थ संस्थाओं की भूमिका','केंद्र एवं राज्यों द्वारा कमज़ोर वर्गों के लिए कल्याणकारी योजनाएँ और उनका कार्य-निष्पादन; इनके संरक्षण हेतु तंत्र, कानून, संस्थान व निकाय','स्वास्थ्य, शिक्षा, मानव संसाधन से संबंधित सामाजिक क्षेत्र/सेवाओं के विकास और प्रबंधन से जुड़े विषय','गरीबी और भूख से संबंधित विषय','शासन व्यवस्था, पारदर्शिता और जवाबदेही के महत्वपूर्ण पक्ष, ई-गवर्नेंस, नागरिक चार्टर, पारदर्शिता व जवाबदेही','लोकतंत्र में सिविल सेवाओं की भूमिका','भारत एवं इसके पड़ोसी देशों से संबंध','द्विपक्षीय, क्षेत्रीय और वैश्विक समूह तथा भारत से जुड़े करार','भारत के हितों पर विकसित तथा विकासशील देशों की नीतियों व राजनीति का प्रभाव; प्रवासी भारतीय','महत्वपूर्ण अंतरराष्ट्रीय संस्थान, संस्थाएँ और मंच — उनकी संरचना, अधिदेश']],
+ ['GS-3: प्रौद्योगिकी, आर्थिक विकास, जैव-विविधता, पर्यावरण, सुरक्षा व आपदा प्रबंधन (250)',['भारतीय अर्थव्यवस्था तथा योजना, संसाधनों को जुटाने, प्रगति, विकास व रोज़गार से संबंधित विषय','समावेशी विकास और इससे उत्पन्न विषय','सरकारी बजट','मुख्य फ़सलें, फ़सल प्रणाली, सिंचाई के विभिन्न प्रकार, कृषि उत्पाद का भंडारण, परिवहन, विपणन; किसानों की सहायता के लिए ई-प्रौद्योगिकी','प्रत्यक्ष व अप्रत्यक्ष कृषि सहायता, न्यूनतम समर्थन मूल्य, जन वितरण प्रणाली, बफ़र स्टॉक, खाद्य सुरक्षा; प्रौद्योगिकी मिशन; पशुपालन संबंधी अर्थशास्त्र','भारत में खाद्य प्रसंस्करण और संबंधित उद्योग — कार्यक्षेत्र, महत्व, स्थान, आपूर्ति शृंखला प्रबंधन','भारत में भूमि सुधार','उदारीकरण का अर्थव्यवस्था पर प्रभाव, औद्योगिक नीति में परिवर्तन व औद्योगिक विकास पर इनका प्रभाव','बुनियादी ढाँचा — ऊर्जा, बंदरगाह, सड़क, विमानपत्तन, रेलवे आदि','निवेश मॉडल','विज्ञान एवं प्रौद्योगिकी — विकास, अनुप्रयोग और दैनिक जीवन पर प्रभाव; भारतीयों की उपलब्धियाँ; देशज प्रौद्योगिकी का विकास','सूचना प्रौद्योगिकी, अंतरिक्ष, कंप्यूटर, रोबोटिक्स, नैनो-टेक्नोलॉजी, बायो-टेक्नोलॉजी और बौद्धिक संपदा अधिकार से जुड़े विषयों में जागरूकता','संरक्षण, पर्यावरण प्रदूषण और क्षरण, पर्यावरण प्रभाव का आकलन','आपदा और आपदा प्रबंधन','विकास और फैलते उग्रवाद के बीच संबंध','आंतरिक सुरक्षा के लिए चुनौती उत्पन्न करने वाले शासन-विरोधी तत्वों की भूमिका','संचार नेटवर्क, मीडिया व सामाजिक नेटवर्किंग साइटों की भूमिका, साइबर सुरक्षा की बुनियादी बातें, धन-शोधन और इसे रोकना','सीमावर्ती क्षेत्रों में सुरक्षा चुनौतियाँ एवं उनका प्रबंधन; संगठित अपराध और आतंकवाद के बीच संबंध','विभिन्न सुरक्षा बल और संस्थाएँ तथा उनके अधिदेश']],
+ ['GS-4: नीतिशास्त्र, सत्यनिष्ठा और अभिरुचि (250)',['नीतिशास्त्र तथा मानवीय सह-संबंध — मानवीय क्रियाकलापों में नीतिशास्त्र का सार, इसके निर्धारक और परिणाम; नीतिशास्त्र के आयाम; निजी और सार्वजनिक संबंधों में नीतिशास्त्र','मानवीय मूल्य — महान नेताओं, सुधारकों और प्रशासकों के जीवन तथा उनके उपदेशों से शिक्षा; मूल्य विकसित करने में परिवार, समाज और शैक्षणिक संस्थाओं की भूमिका','अभिवृत्ति — सारांश (कंटेंट), संरचना, वृत्ति; विचार तथा आचरण के परिप्रेक्ष्य में इसका प्रभाव और संबंध; नैतिक और राजनीतिक अभिरुचि; सामाजिक प्रभाव और धारणा','सिविल सेवा के लिए अभिरुचि तथा बुनियादी मूल्य — सत्यनिष्ठा, भेदभाव रहित तथा गैर-तरफ़दारी, निष्पक्षता, सार्वजनिक सेवा के प्रति समर्पण भाव, कमज़ोर वर्गों के प्रति सहानुभूति, सहिष्णुता तथा संवेदना','भावनात्मक समझ — अवधारणाएँ, प्रशासन और शासन व्यवस्था में उनके उपयोग और प्रयोग','भारत तथा विश्व के नैतिक विचारकों तथा दार्शनिकों के योगदान','लोक प्रशासन में लोक/सिविल सेवा मूल्य तथा नीतिशास्त्र — स्थिति तथा समस्याएँ; सरकारी व निजी संस्थानों में नैतिक चिंताएँ; नैतिक मार्गदर्शन के स्रोत के रूप में कानून, नियम, विनियम तथा अंतरात्मा; उत्तरदायित्व तथा नैतिक शासन; अंतरराष्ट्रीय संबंधों तथा निधि व्यवस्था में नैतिक मुद्दे; कॉर्पोरेट शासन व्यवस्था','शासन व्यवस्था में ईमानदारी — लोक सेवा की अवधारणा; शासन व्यवस्था और ईमानदारी का दार्शनिक आधार; सरकार में सूचना का आदान-प्रदान और पारदर्शिता, सूचना का अधिकार, नीतिपरक आचार संहिता, आचरण संहिता, नागरिक चार्टर, कार्य संस्कृति, सेवा प्रदान करने की गुणवत्ता, लोक निधि का उपयोग, भ्रष्टाचार की चुनौतियाँ','उपर्युक्त विषयों पर केस स्टडी']],
+ ['वैकल्पिक विषय: भूगोल — प्रश्नपत्र-I (भूगोल के सिद्धांत, 250)',['भू-आकृति विज्ञान — भू-आकृतिक विकास के नियंत्रक कारक; पृथ्वी का उद्भव व विकास; भू-चुंबकत्व; भूसंनति, महाद्वीपीय विस्थापन, समस्थिति, प्लेट विवर्तनिकी; पर्वत निर्माण, ज्वालामुखीयता, भूकंप, सुनामी; भू-आकृतिक चक्र व अपरदन चक्र; ढाल विकास; अनुप्रयुक्त भू-आकृति विज्ञान','जलवायु विज्ञान — तापमान व दाब कटिबंध; ऊष्मा बजट; वायुमंडलीय परिसंचरण; स्थिरता-अस्थिरता; भूमंडलीय व स्थानीय पवनें; मानसून व जेट प्रवाह; वायुराशियाँ व वाताग्र; शीतोष्ण व उष्णकटिबंधीय चक्रवात; वर्षण; कोपेन, थॉर्नथ्वेट, त्रेवार्था का जलवायु वर्गीकरण; जलीय चक्र; वैश्विक जलवायु परिवर्तन','समुद्र विज्ञान — अटलांटिक, हिंद व प्रशांत महासागरों की तलीय स्थलाकृति; तापमान व लवणता; ऊष्मा व लवण बजट; महासागरीय निक्षेप; तरंगें, धाराएँ, ज्वार-भाटा; समुद्री संसाधन; प्रवाल भित्ति, प्रवाल विरंजन; समुद्र-स्तर परिवर्तन; समुद्री नियम व प्रदूषण','जीव भूगोल — मृदाओं की उत्पत्ति, वर्गीकरण, वितरण; मृदा अपरदन, निम्नीकरण, संरक्षण; पादप व जंतुओं के वैश्विक वितरण के कारक; वन-अपरोपण की समस्याएँ; सामाजिक वानिकी, कृषि-वानिकी; वन्य जीवन; प्रमुख जीन पूल केंद्र','पर्यावरण भूगोल — पारिस्थितिकी के सिद्धांत; मानव पारिस्थितिक अनुकूलन; पारिस्थितिक तंत्र पर मानव प्रभाव; जैव-विविधता व सतत विकास; पर्यावरण शिक्षा व विधान','मानव भूगोल के परिप्रेक्ष्य — क्षेत्रीय विभेदन, प्रादेशिक संश्लेषण, द्विभाजन, द्वैतवाद; पर्यावरणवाद; मात्रात्मक क्रांति, स्थानिक विश्लेषण; उग्र, व्यवहारवादी, मानवीय व कल्याण उपागम; भाषाएँ, धर्म, धर्मनिरपेक्षता; विश्व के सांस्कृतिक प्रदेश; मानव विकास सूचकांक','आर्थिक भूगोल — विश्व आर्थिक विकास: माप व समस्याएँ; विश्व संसाधन व वितरण; ऊर्जा संकट; संवृद्धि की सीमाएँ; विश्व कृषि — कृषि प्रदेशों की प्रारूपता; कृषि निवेश व उत्पादकता; खाद्य व पोषण समस्याएँ; खाद्य सुरक्षा; दुर्भिक्ष; विश्व उद्योग — अवस्थितिक प्रतिरूप व समस्याएँ; विश्व व्यापार के प्रतिमान','जनसंख्या एवं बस्ती भूगोल — विश्व जनसंख्या की वृद्धि व वितरण; जनांकिकी गुण; प्रवासन के कारण व परिणाम; अतिरेक, अल्प व अनुकूलतम जनसंख्या की संकल्पनाएँ; जनसंख्या सिद्धांत; ग्रामीण बस्तियों की प्रकृति; नगरीय बस्तियों का पदानुक्रम; नगरीय आकारिकी; प्रमुख शहर की संकल्पना; श्रेणी-आकार प्रणाली; नगरों का प्रकार्यात्मक वर्गीकरण; नगरीय प्रभाव क्षेत्र; ग्राम-नगर उपांत; अनुषंगी नगर; नगरीकरण की समस्याएँ व समाधान; नगरों का संपोषणीय विकास','प्रादेशिक आयोजन — प्रदेश की संकल्पना; प्रदेशों के प्रकार व प्रादेशीकरण की विधियाँ; वृद्धि केंद्र व वृद्धि ध्रुव; प्रादेशिक असंतुलन; प्रादेशिक विकास कार्यनीतियाँ; प्रादेशिक आयोजन में पर्यावरणीय मुद्दे; संपोषणीय विकास हेतु आयोजन','मानव भूगोल में मॉडल, सिद्धांत एवं नियम — मानव भूगोल में तंत्र विश्लेषण; माल्थस, मार्क्स व जनांकिकीय संक्रमण मॉडल; क्रिस्टॉलर व लॉश के केंद्रीय स्थान सिद्धांत; पेरू एवं बूदेविल; वॉन थ्यूनेन का कृषि अवस्थिति मॉडल; वेबर का औद्योगिक अवस्थिति मॉडल; ओस्तोव का वृद्धि अवस्था मॉडल; अंतःभूमि एवं बहिःभूमि सिद्धांत; अंतरराष्ट्रीय सीमाएँ व सीमांत क्षेत्र के नियम']],
+ ['वैकल्पिक विषय: भूगोल — प्रश्नपत्र-II (भारत का भूगोल, 250)',['भौतिक विन्यास — पड़ोसी देशों के साथ भारत का अंतरिक्ष संबंध; संरचना व उच्चावच; अपवाह तंत्र व जल-विभाजक; भू-आकृतिक प्रदेश; भारतीय मानसून की उत्पत्ति व क्रियाविधि; उष्णकटिबंधीय चक्रवात व पश्चिमी विक्षोभ; बाढ़ व अनावृष्टि; जलवायु प्रदेश; प्राकृतिक वनस्पति; मृदा प्रकार व वितरण','संसाधन — भूमि, तल व भौम जल, ऊर्जा, खनिज, जैविक व समुद्री संसाधन; वन व वन्य जीवन संसाधन व संरक्षण; ऊर्जा संकट','कृषि — अवसंरचना (सिंचाई, बीज, उर्वरक, बिजली); संस्थागत कारक (जोत, भू-धारण, भूमि सुधार); शस्यन प्रतिरूप, कृषि उत्पादकता, कृषि प्रकर्ष, फ़सल संयोजन; हरित, श्वेत व नीली क्रांतियाँ; जल कृषि; रेशम कीटपालन, मधुमक्खी पालन, कुक्कुट पालन; कृषि प्रादेशीकरण; कृषि-जलवायवी क्षेत्र; कृषि-पारिस्थितिक प्रदेश','उद्योग — उद्योगों का विकास; कपास, जूट, वस्त्र, लोहा-इस्पात, एल्यूमिनियम, उर्वरक, कागज़, रसायन व फ़ार्मास्युटिकल, ऑटोमोबाइल, कुटीर व कृषि आधारित उद्योगों के अवस्थिति कारक; सार्वजनिक क्षेत्र उपक्रमों सहित औद्योगिक घराने व संकुल; औद्योगिक प्रादेशीकरण; नई औद्योगिक नीति; बहुराष्ट्रीय कंपनियाँ व उदारीकरण; विशेष आर्थिक क्षेत्र; पारिस्थितिक-पर्यटन सहित पर्यटन','परिवहन, संचार एवं व्यापार — सड़क, रेल, जलमार्ग, हवाई मार्ग व पाइपलाइन नेटवर्क; पत्तन व अंतरराष्ट्रीय व्यापार; व्यापार संतुलन; व्यापार नीति; निर्यात प्रक्रमण क्षेत्र; संचार व सूचना प्रौद्योगिकी का अर्थव्यवस्था पर प्रभाव; भारतीय अंतरिक्ष कार्यक्रम','सांस्कृतिक विन्यास — भारतीय समाज का ऐतिहासिक परिप्रेक्ष्य; प्रजातीय, भाषिक व नृजातीय विविधताएँ; धार्मिक अल्पसंख्यक; प्रमुख जनजातियाँ, जनजातीय क्षेत्र व उनकी समस्याएँ; सांस्कृतिक प्रदेश; जनसंख्या की संवृद्धि, वितरण व घनत्व; जनांकिकीय गुण; प्रवासन; जनसंख्या समस्याएँ व नीतियाँ; स्वास्थ्य सूचक','बस्ती — ग्रामीण बस्ती के प्रकार, प्रतिरूप व आकारिकी; नगरीय विकास; भारतीय शहरों की आकारिकी; भारतीय शहरों का प्रकार्यात्मक वर्गीकरण; सन्नगर व महानगरीय प्रदेश; नगर स्वप्रसार; गंदी बस्ती; नगर आयोजन; नगरीकरण की समस्याएँ व उपचार','प्रादेशिक विकास एवं आयोजन — भारत में प्रादेशिक आयोजन का अनुभव; पंचवर्षीय योजनाएँ; समन्वित ग्रामीण विकास कार्यक्रम; पंचायती राज व विकेंद्रीकृत आयोजन; कमान क्षेत्र विकास; जल-विभाजक प्रबंधन; पिछड़ा क्षेत्र, मरुस्थल, अनावृष्टि प्रवण, पहाड़ी, जनजातीय क्षेत्र विकास हेतु आयोजन; बहुस्तरीय योजना; द्वीप क्षेत्रों का विकास','राजनीतिक परिप्रेक्ष्य — भारतीय संघवाद का भौगोलिक आधार; राज्य पुनर्गठन; नए राज्यों का आविर्भाव; प्रादेशिक चेतना व अंतर्राज्यीय मुद्दे; भारत की अंतरराष्ट्रीय सीमा व संबंधित मुद्दे; सीमापार आतंकवाद; वैश्विक मामलों में भारत की भूमिका; दक्षिण एशिया व हिंद महासागर परिमंडल की भू-राजनीति','समकालीन मुद्दे — पारिस्थितिक मुद्दे (पर्यावरणीय संकट, भूस्खलन, भूकंप, सुनामी, बाढ़, अनावृष्टि, महामारी); पर्यावरणीय प्रदूषण से संबंधित मुद्दे; भूमि उपयोग के प्रतिरूप में बदलाव; पर्यावरणीय प्रभाव आकलन व पर्यावरण प्रबंधन; जनसंख्या विस्फोट व खाद्य सुरक्षा; पर्यावरणीय निम्नीकरण; वनोन्मूलन, मरुस्थलीकरण व मृदा अपरदन; कृषि व औद्योगिक अशांति; आर्थिक विकास में प्रादेशिक असमानताएँ; संपोषणीय वृद्धि व विकास; पर्यावरणीय संचेतना; नदियों का सहवर्धन; भूमंडलीकरण व भारतीय अर्थव्यवस्था']]],
+'MPPSC प्रारंभिक':[
+ ['प्रश्नपत्र-I सामान्य अध्ययन (2026 से: 100 प्रश्न, 300 अंक; सही +3, गलत −1)',['भारत का इतिहास — प्राचीन, मध्यकालीन, आधुनिक; प्रमुख राजवंश, सामाजिक-धार्मिक आंदोलन, स्वतंत्रता संग्राम, स्वतंत्रता के बाद एकीकरण','मध्यप्रदेश का इतिहास, संस्कृति एवं साहित्य — प्रमुख राजवंश, स्वतंत्रता आंदोलन में मध्यप्रदेश का योगदान, कला-स्थापत्य, लोक नृत्य-संगीत, साहित्यकार, धार्मिक व पुरातात्विक स्थल','भारत का भूगोल — भौतिक विभाग, जलवायु, नदियाँ, मृदा, वनस्पति, खनिज, कृषि, उद्योग, जनसंख्या, परिवहन','मध्यप्रदेश का भूगोल — भौतिक विभाग, नदियाँ, जलवायु, वन, खनिज, कृषि, सिंचाई, उद्योग, ऊर्जा, जनसंख्या, परिवहन, पर्यटन','भारत व मध्यप्रदेश की संवैधानिक व्यवस्था — संविधान, संसद, राज्य विधानसभा, न्यायपालिका, पंचायती राज व नगरीय निकाय, निर्वाचन, संवैधानिक निकाय','भारत व मध्यप्रदेश की अर्थव्यवस्था — राष्ट्रीय आय, कृषि, उद्योग, बजट, बैंकिंग, कर प्रणाली, राज्य की आर्थिक नीतियाँ व योजनाएँ','विज्ञान, पर्यावरण एवं स्वास्थ्य — दैनिक विज्ञान, जैव-विविधता, प्रदूषण, जलवायु परिवर्तन, रोग व पोषण, स्वास्थ्य योजनाएँ','राष्ट्रीय व अंतरराष्ट्रीय सामयिक घटनाएँ — खेल, पुरस्कार, नियुक्तियाँ, महत्वपूर्ण आयोजन; मध्यप्रदेश की सामयिक घटनाएँ','सूचना एवं संचार प्रौद्योगिकी — कंप्यूटर, इंटरनेट, ई-गवर्नेंस, साइबर सुरक्षा, नई तकनीकें','मध्यप्रदेश की जनजातियाँ — विरासत, संस्कृति, बोलियाँ, लोक साहित्य, प्रमुख जनजातीय व्यक्तित्व, कल्याणकारी योजनाएँ व संवैधानिक प्रावधान']],
+ ['प्रश्नपत्र-II सामान्य अभिरुचि परीक्षण (100 प्रश्न, 300 अंक; केवल क्वालिफ़ाइंग)',['बोधगम्यता','संचार कौशल सहित अंतर-वैयक्तिक कौशल','तार्किक कौशल एवं विश्लेषणात्मक क्षमता','निर्णय लेना और समस्या समाधान','सामान्य मानसिक योग्यता','आधारभूत संख्यनन व आँकड़ों का निर्वचन (दसवीं कक्षा का स्तर)','हिंदी भाषा में बोधगम्यता कौशल (दसवीं कक्षा का स्तर)']]],
+'MPPSC मुख्य':[
+ ['सामान्य अध्ययन-I (300) — भाग A: इतिहास, भाग B: भूगोल',['भारतीय इतिहास, संस्कृति व स्वतंत्रता आंदोलन; मध्यप्रदेश का इतिहास, संस्कृति, जनजातियाँ','विश्व, भारत व मध्यप्रदेश का भूगोल; आपदा प्रबंधन; भू-आकृति, जलवायु, संसाधन']],
+ ['सामान्य अध्ययन-II (300) — भाग A: राजव्यवस्था, भाग B: समाजशास्त्र',['भारतीय संविधान, शासन, लोक प्रशासन, अंतरराष्ट्रीय संबंध','भारतीय समाज, सामाजिक मुद्दे, मानव संसाधन विकास, कल्याणकारी योजनाएँ']],
+ ['सामान्य अध्ययन-III (300) — भाग A: अर्थशास्त्र, भाग B: विज्ञान-प्रौद्योगिकी व स्वास्थ्य',['भारत व मध्यप्रदेश की अर्थव्यवस्था, कृषि, उद्योग, बजट, योजनाएँ','विज्ञान-प्रौद्योगिकी, ऊर्जा, पर्यावरण, स्वास्थ्य व पोषण']],
+ ['सामान्य अध्ययन-IV (300) — भाग A: नीतिशास्त्र, भाग B: प्रबंधन',['दर्शन, मनोविज्ञान, लोक प्रशासन, नीतिशास्त्र, केस स्टडी','प्रबंधन के सिद्धांत, संगठन, नेतृत्व']],
+ ['सामान्य हिंदी एवं व्याकरण (200)',['अपठित गद्यांश, संक्षेपण, पल्लवन, पत्र-लेखन, व्याकरण, अनुवाद']],
+ ['हिंदी निबंध एवं प्रारूप लेखन (100)',['निबंध, प्रारूप/मसौदा लेखन']],
+ ['साक्षात्कार (185) — अंतिम मेरिट: मुख्य परीक्षा 1500 + साक्षात्कार 185 = 1685',['व्यक्तित्व परीक्षण; प्रारंभिक परीक्षा के अंक अंतिम मेरिट में नहीं जुड़ते']]]
+};
+const SYL_NOTE={'MPPSC प्रारंभिक':'2026 अधिसूचना के अनुसार नया पैटर्न: प्रति प्रश्न 3 अंक, गलत उत्तर पर 1 अंक कटौती; दोनों प्रश्नपत्रों में न्यूनतम 40% (आरक्षित वर्ग 30%)। आधिकारिक अधिसूचना mppsc.mp.gov.in से अवश्य मिलाएँ।','MPPSC मुख्य':'2026 अधिसूचना के अनुसार; हर GS प्रश्नपत्र के दोनों भाग करना अनिवार्य। विस्तृत इकाइयाँ आधिकारिक सिलेबस PDF से मिलाएँ।','UPSC प्रारंभिक':'प्रारंभिक में गलत उत्तर पर उस प्रश्न के अंकों का 1/3 कटता है।','UPSC मुख्य':'मुख्य परीक्षा: निबंध + GS 1–4 + वैकल्पिक (2) = 1750 अंक; भारतीय भाषा व अंग्रेज़ी (300-300) केवल क्वालिफ़ाइंग; साक्षात्कार 275; कुल 2025।'};
+/* ====== पिछले वर्षों के प्रश्नपत्र — आधिकारिक स्रोत ====== */
+const PYQ_SRC=[
+ ['UPSC सिविल सेवा — प्रारंभिक व मुख्य (2021–2025)','https://upsc.gov.in/examinations/previous-question-papers','हर वर्ष के GS-I, CSAT, निबंध, GS 1–4 व वैकल्पिक प्रश्नपत्र'],
+ ['UPSC — उत्तर कुंजी (प्रारंभिक)','https://upsc.gov.in/examinations/answer-keys','अंतिम परिणाम के बाद जारी आधिकारिक उत्तर कुंजी'],
+ ['MPPSC — प्रश्नपत्र व उत्तर कुंजी','https://mppsc.mp.gov.in','राज्य सेवा परीक्षा के प्रश्नपत्र व मॉडल उत्तर'],
+ ['UPPSC','https://uppsc.up.nic.in','PCS प्रश्नपत्र'],['BPSC','https://www.bpsc.bih.nic.in','CCE प्रश्नपत्र'],['RPSC','https://rpsc.rajasthan.gov.in','RAS प्रश्नपत्र'],['CGPSC','https://psc.cg.gov.in','राज्य सेवा प्रश्नपत्र']];
+/* ====== SRK Sir का सुझाव — सामान्य मार्गदर्शन (SRK Sir स्वीकृत/संपादित कर सकते हैं) ====== */
+const SUGGEST_DEF=[
+ ['तैयारी शुरू कैसे करें?','**पहले 30 दिन:** UPSC और अपने राज्य PSC का पूरा सिलेबस प्रिंट करके दीवार पर लगाएँ; पिछले 5 वर्षों के प्रश्नपत्र पढ़ें ताकि पता चले क्या पूछा जाता है।\n**आधार:** कक्षा 6–12 की NCERT (इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र, विज्ञान) क्रम से पढ़ें — पहले पढ़ें, फिर छोटे नोट्स।\n**रोज़ की आदत:** 1 घंटा करेंट अफेयर्स, 25 MCQ, और हफ़्ते में 3 उत्तर लिखना शुरू से ही।\n**संतुलन:** एक साथ बहुत सारी किताबें न लें; एक विषय — एक मुख्य स्रोत — कई बार दोहराव।\n**ध्यान रखें:** तैयारी लंबी होती है; नींद, व्यायाम और परिवार के लिए समय रखें — थकान से पढ़ाई की गुणवत्ता गिरती है।'],
+ ['नौकरी के साथ तैयारी कैसे करें?','**समय:** सुबह 2 घंटे (नए विषय) + शाम 1.5 घंटा (दोहराव/MCQ) + छुट्टी के दिन 6–8 घंटे (टेस्ट व उत्तर लेखन)।\n**प्राथमिकता:** पहले प्रारंभिक का सिलेबस, साथ-साथ GS मुख्य के समान हिस्से।\n**यात्रा का समय:** करेंट अफेयर्स, पॉडकास्ट या रिवीज़न नोट्स के लिए।\n**यथार्थ:** नौकरी के साथ 1.5–2 वर्ष की योजना रखें; जल्दबाज़ी में नौकरी न छोड़ें — आर्थिक सुरक्षा मन को स्थिर रखती है।'],
+ ['UPSC और MPPSC साथ में कैसे तैयार करें?','**साझा हिस्सा (~70%):** इतिहास, भूगोल, राजव्यवस्था, अर्थव्यवस्था, विज्ञान — एक ही तैयारी दोनों में काम आती है।\n**MPPSC विशेष:** मध्यप्रदेश का इतिहास-संस्कृति, भूगोल, जनजातियाँ, अर्थव्यवस्था व योजनाएँ — इसके लिए अलग 1 घंटा रोज़।\n**पैटर्न का अंतर:** MPPSC 2026 से +3/−1 अंकन है — अनुमान से उत्तर देना कम करें; UPSC में −1/3।\n**परीक्षा तिथि अनुसार:** जिस परीक्षा की तिथि पास हो, अंतिम 2–3 महीने उसी के पैटर्न पर टेस्ट दें।'],
+ ['करेंट अफेयर्स कैसे पढ़ें?','**स्रोत सीमित रखें:** एक अख़बार/दैनिक PDF (जैसे SRK Sir Geography Telegram की दैनिक PDF) + PIB।\n**सिलेबस से जोड़ें:** हर खबर के आगे GS पेपर/विषय लिखें — केवल वही नोट करें जो सिलेबस से जुड़ी हो।\n**मासिक दोहराव:** हर महीने के अंत में उस महीने के नोट्स दोहराएँ और 50 MCQ हल करें।\n**मुख्य परीक्षा हेतु:** मुद्दे का कारण, प्रभाव, सरकारी पहल, आगे की राह — इन चार भागों में नोट बनाएँ।'],
+ ['उत्तर लेखन का अभ्यास कब और कैसे शुरू करें?','**कब:** किसी विषय का पहला अध्याय पढ़ते ही — इंतज़ार न करें।\n**कैसे:** भूमिका (1–2 पंक्ति) → मुख्य भाग (बिंदु, उदाहरण, आँकड़े, आरेख/मानचित्र) → निष्कर्ष (समाधान/आगे की राह)।\n**समय:** 150 शब्द में 7 मिनट, 250 शब्द में 11 मिनट।\n**सुधार:** पोर्टल की "कॉपी जाँच" से कॉपी जँचवाएँ, गलतियाँ एक रजिस्टर में लिखें और अगले उत्तर में सुधारें।\n**भूगोल का लाभ:** हर भूगोल उत्तर में भारत का मानचित्र (आधिकारिक सीमा सहित) या आरेख बनाएँ।'],
+ ['रिवीज़न कैसे करें कि याद रहे?','**1-7-30 नियम:** पढ़ने के अगले दिन, 7 दिन बाद और 30 दिन बाद दोहराएँ।\n**सक्रिय दोहराव:** किताब बंद करके लिखें/बोलें कि क्या याद है; फिर मिलाएँ।\n**MCQ से दोहराव:** पोर्टल का "गलत प्रश्नों का रिवीज़न" रोज़ 15 मिनट।\n**नोट्स:** हर विषय के 10–15 पन्नों के सार नोट्स — परीक्षा से पहले केवल यही।'],
+ ['भूगोल वैकल्पिक विषय लेना चाहिए या नहीं?','**लाभ:** GS-1 व प्रारंभिक से बड़ा साझा हिस्सा; मानचित्र व आरेख से अंक बढ़ते हैं; हिंदी माध्यम में अच्छी सामग्री उपलब्ध।\n**चुनौतियाँ:** सिलेबस लंबा है; मॉडल व सिद्धांत (क्रिस्टॉलर, वेबर आदि) गहराई से समझने पड़ते हैं; अंकन कभी-कभी कड़ा रहता है।\n**निर्णय:** अगर स्नातक में भूगोल पढ़ा है या मानचित्र-आरेख में रुचि है तो अच्छा विकल्प; वरना पहले दोनों प्रश्नपत्रों के पिछले 5 वर्षों के प्रश्न पढ़कर तय करें।\n**अंतिम सलाह:** विषय वही चुनें जिसमें 1.5–2 वर्ष रोज़ पढ़ने का मन लगे।'],
+ ['असफलता या तनाव से कैसे निपटें?','**सामान्य बात:** अधिकांश सफल अभ्यर्थी पहले प्रयास में सफल नहीं होते — असफलता अंत नहीं, जानकारी है।\n**विश्लेषण:** कहाँ अंक कटे — प्रारंभिक में सटीकता, मुख्य में उत्तर-लेखन, या साक्षात्कार — उसी हिस्से पर काम करें।\n**संतुलन:** रोज़ 7 घंटे नींद, 30 मिनट टहलना/व्यायाम, परिवार-मित्रों से बात।\n**योजना B:** साथ में राज्य PSC/अन्य परीक्षाएँ रखें — इससे दबाव कम होता है।\n**मदद लें:** तनाव लंबे समय तक रहे, नींद या भूख बिगड़ने लगे तो परिवार से बात करें और डॉक्टर/परामर्शदाता से मिलें।']];
+/* ====== सामग्री समाप्त ====== */
+/* ====== English भाषा के लिए सामग्री ====== */
+const MCQ_EN=[
+[['Krishna','Godavari','Mahanadi','Kaveri'],'Godavari (~1465 km) is also called the "Dakshin Ganga".'],
+[['Rajasthan','Gujarat','Odisha','Madhya Pradesh'],'The Tropic of Cancer passes through 8 states; Odisha is not one of them.'],
+[['Bay of Bengal','Gulf of Khambhat','Gulf of Kutch','Gulf of Mannar'],'The west-flowing Narmada forms an estuary in the Gulf of Khambhat (Arabian Sea).'],
+[['Amarkantak','Dhupgarh','Guru Shikhar','Mahendragiri'],'Dhupgarh (~1350 m) lies in the Pachmarhi area.'],
+[['Regur','Laterite','Alluvial','Peat'],'Regur soil suits cotton; it is formed from the basalt of the Deccan Traps.'],
+[['Troposphere','Stratosphere','Mesosphere','Ionosphere'],'Ozone is most concentrated in the stratosphere at about 15–35 km.'],
+[['Gulf Stream','Kuroshio','Labrador','Brazil Current'],'The cold Labrador Current meets the Gulf Stream near Newfoundland, creating fog and rich fishing grounds.'],
+[['Mandla–Balaghat','Seoni–Chhindwara','Umaria–Shahdol','Panna–Chhatarpur'],'Kanha lies in Mandla and Balaghat; famous for the hard-ground barasingha.'],
+[['P-waves','S-waves','L-waves','All can pass'],'The S-wave shadow zone is evidence that the outer core is liquid.'],
+[['McMahon Line','Durand Line','Radcliffe Line','Palk Strait'],'Drawn by Cyril Radcliffe in 1947.'],
+[['Indira Point','Kanyakumari','Rameswaram','Dhanushkodi'],'Kanyakumari is the southern tip of the mainland; Indira Point (Great Nicobar) is the southernmost point of India.'],
+[['Alps','Rockies','Andes','Himalayas'],'The Chinook is a warm, dry wind on the eastern slopes of the Rockies that melts snow.'],
+[['Winter','Summer','Rainy season','Autumn'],'The Loo is a hot, dry north-westerly wind of May–June.'],
+[['Godavari','Mahanadi','Son','Brahmani'],'Hirakud (Odisha) on the Mahanadi is among the longest dams in the world.'],
+[['Assam','Meghalaya','Mizoram','Sikkim'],'Mawsynram (Khasi Hills, Meghalaya) is among the wettest places on Earth.'],
+[['Fa-Hien','Megasthenes','Hiuen Tsang','Al-Biruni'],'Megasthenes was Seleucus\'s ambassador at the court of Chandragupta Maurya.'],
+[['Dadabhai Naoroji','W.C. Bonnerjee','A.O. Hume','Surendranath Banerjee'],'W.C. Bonnerjee presided over the 1885 Bombay session; Hume was the founder.'],
+[['1920','1930','1942','1919'],'Began at Sabarmati on 12 March 1930; the salt law was broken at Dandi on 6 April 1930.'],
+[['Vidisha','Raisen','Bhopal','Sagar'],'Sanchi is in Raisen district; the original stupa was built by Ashoka.'],
+[['Paramara','Chandela','Kalachuri','Pratihara'],'The Chandelas built these Nagara-style temples around 950–1050 CE; a UNESCO World Heritage Site.'],
+[['Raisen','Narmadapuram','Sehore','Mandla'],'Bhimbetka (Raisen) is a UNESCO World Heritage Site known for prehistoric rock paintings.'],
+[['24th','42nd','44th','52nd'],'The 42nd Amendment (1976) added Part IV-A and Article 51A (Swaran Singh Committee).'],
+[['President','Vice-President','Speaker of Lok Sabha','Prime Minister'],'Under Articles 64 and 89 the Vice-President is the ex-officio Chairman of the Rajya Sabha.'],
+[['14','21','32','226'],'Article 32 — Dr. Ambedkar called it the "heart and soul" of the Constitution.'],
+[['73rd','74th','61st','86th'],'73rd Amendment (1992), in force from 24 April 1993; Part IX and the Eleventh Schedule.'],
+[['Finance Ministry','RBI\'s Monetary Policy Committee (MPC)','NITI Aayog','SEBI'],'Under the RBI Act, the six-member Monetary Policy Committee fixes the repo rate.'],
+[['Banks lend to the public','RBI lends short-term to banks','Banks deposit money with RBI','Government borrows from RBI'],'At the repo rate the RBI lends short-term funds to banks against government securities.'],
+[['1 April 2017','1 July 2017','1 January 2018','1 April 2016'],'After the 101st Constitutional Amendment (2016), GST came into force on 1 July 2017.'],
+[['Ozone layer','Wetlands','Migratory birds','Climate change'],'Signed at Ramsar, Iran in 1971 for the conservation of wetlands.'],
+[['1972','1973','1980','1992'],'Project Tiger was launched on 1 April 1973 at Jim Corbett.'],
+[['Betwa','Ken','Son','Chambal'],'The Ken river flows through Panna Tiger Reserve.'],
+[['Rickets','Scurvy','Beri-beri','Night blindness'],'Lack of Vitamin C (ascorbic acid) causes bleeding gums — scurvy.'],
+[['2019','2021','2023','2024'],'The Vikram lander touched down near the lunar south pole on 23 August 2023.'],
+[['Pancreas','Liver','Thyroid','Pituitary'],'The liver is the largest gland of the body; it produces bile.'],
+[['26 January 1950','1 November 1956','1 November 2000','15 August 1947'],'Madhya Pradesh was formed on 1 November 1956 under the States Reorganisation Act, 1956.'],
+[['Multai','Amarkantak','Janapav','Mhow'],'The Narmada rises at Amarkantak (Anuppur district, Maikal range).'],
+[['Amarkantak','Multai','Pachmarhi','Dhupgarh'],'The Tapi rises at Multai (Betul) and flows west into the Gulf of Khambhat.'],
+[['Chambal','Narmada','Betwa','Son'],'The Narmada supports irrigation, drinking water and power across much of the state.'],
+[['40','42','44','36'],'n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42.'],
+[['20%','16.67%','25%','18%'],'If B = 100 then A = 120; the difference 20 is 20/120 = 16.67% of A.'],
+[['60°','90°','120°','75°'],'Each hour mark is 30°; 3 hours = 90°.'],
+[['100','160','120','200'],'40 × 4 = 160.']];
+const ANS_EN={a1:'How does the uncertainty of the monsoon affect agriculture in India? Explain with examples.',a2:'State the factors of industrial location. Discuss with reference to Madhya Pradesh.',a3:'Write the causes of urban flooding and measures for its management.',a4:'Compare Himalayan rivers with Peninsular rivers.',a5:'State the factors responsible for the groundwater crisis and suggest solutions.',a6:'How does plate tectonics explain the distribution of earthquakes in India?',a7:'What are the major problems of urbanisation in India? Suggest measures for sustainable urban development.',a8:'State the conditions necessary for cyclone formation. Why does the Bay of Bengal generate more cyclones than the Arabian Sea?',a9:'Examine the positive and negative impacts of globalisation on Indian society.',a10:'How did the Bhakti movement influence medieval Indian society and literature?',a11:'Explain the concept of cooperative federalism. State the challenges it faces in India.',a12:'Why have Panchayati Raj institutions not delivered the expected results even three decades after the 73rd Amendment? Suggest reforms.',a13:'How does e-governance enhance transparency and accountability? Illustrate with examples.',a14:'Evaluate the achievements and challenges of India\'s "Neighbourhood First" policy.',a15:'State the merits and demerits of the Minimum Support Price (MSP) system. Discuss its effect on crop diversification.',a16:'How is climate change affecting Indian agriculture? Suggest adaptation measures.',a17:'Discuss the shift in disaster management in India from a "response-centric" to a "preparedness-centric" approach.',a18:'Why is cyber security important for India\'s internal security? State the major challenges and measures.',a19:'"Efficiency without integrity is dangerous." Explain in the context of public service.',a20:'How does emotional intelligence help an administrator take better decisions in difficult situations? Give examples.'};
+const SYLLABI_EN={
+'UPSC Prelims':[
+ ['General Studies Paper-I (200 marks, 100 questions, 2 hours)',['Current events of national and international importance','History of India and Indian National Movement','Indian and World Geography — Physical, Social, Economic Geography of India and the World','Indian Polity and Governance — Constitution, Political System, Panchayati Raj, Public Policy, Rights Issues, etc.','Economic and Social Development — Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives, etc.','General issues on Environmental Ecology, Bio-diversity and Climate Change — that do not require subject specialisation','General Science']],
+ ['General Studies Paper-II / CSAT (200 marks, 80 questions, qualifying 33%)',['Comprehension','Interpersonal skills including communication skills','Logical reasoning and analytical ability','Decision making and problem solving','General mental ability','Basic numeracy (numbers and their relations, orders of magnitude, etc.) (Class X level)','Data interpretation (charts, graphs, tables, data sufficiency, etc.) (Class X level)']]],
+'UPSC Mains':[
+ ['Essay (250 marks)',['Two essays, one from each section; candidates should keep close to the subject, arrange ideas in orderly fashion and write concisely']],
+ ['GS-1: Indian Heritage and Culture, History and Geography of the World and Society (250)',['Indian culture — salient aspects of art forms, literature and architecture from ancient to modern times','Modern Indian history from about the middle of the 18th century until the present — significant events, personalities, issues','The Freedom Struggle — its various stages and important contributors from different parts of the country','Post-independence consolidation and reorganisation within the country','History of the world from the 18th century — industrial revolution, world wars, redrawal of national boundaries, colonisation, decolonisation, political philosophies like communism, capitalism, socialism etc.','Salient features of Indian society, diversity of India','Role of women and women\'s organisations, population and associated issues, poverty and developmental issues, urbanisation, their problems and remedies','Effects of globalisation on Indian society','Social empowerment, communalism, regionalism and secularism','Salient features of the world\'s physical geography','Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary and tertiary sector industries in various parts of the world (including India)','Important geophysical phenomena such as earthquakes, tsunami, volcanic activity, cyclones etc.; geographical features and their location — changes in critical geographical features (including water bodies and ice-caps) and in flora and fauna, and the effects of such changes']],
+ ['GS-2: Governance, Constitution, Polity, Social Justice and International Relations (250)',['Indian Constitution — historical underpinnings, evolution, features, amendments, significant provisions and basic structure','Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels','Separation of powers between various organs, dispute redressal mechanisms and institutions','Comparison of the Indian constitutional scheme with that of other countries','Parliament and State legislatures — structure, functioning, conduct of business, powers and privileges','Structure, organisation and functioning of the Executive and the Judiciary; Ministries and Departments; pressure groups and formal/informal associations','Salient features of the Representation of People\'s Act','Appointment to various constitutional posts, powers, functions and responsibilities of constitutional bodies','Statutory, regulatory and various quasi-judicial bodies','Government policies and interventions for development in various sectors and issues arising out of their design and implementation','Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders','Welfare schemes for vulnerable sections by the Centre and States and their performance; mechanisms, laws, institutions and bodies for their protection','Issues relating to development and management of the social sector/services relating to health, education, human resources','Issues relating to poverty and hunger','Important aspects of governance, transparency and accountability, e-governance, citizens charters, transparency and accountability','Role of civil services in a democracy','India and its neighbourhood — relations','Bilateral, regional and global groupings and agreements involving India and/or affecting India\'s interests','Effect of policies and politics of developed and developing countries on India\'s interests; Indian diaspora','Important international institutions, agencies and fora — their structure, mandate']],
+ ['GS-3: Technology, Economic Development, Bio-diversity, Environment, Security and Disaster Management (250)',['Indian economy and issues relating to planning, mobilisation of resources, growth, development and employment','Inclusive growth and issues arising from it','Government budgeting','Major crops, cropping patterns, different types of irrigation and irrigation systems; storage, transport and marketing of agricultural produce; e-technology in the aid of farmers','Direct and indirect farm subsidies and minimum support prices; Public Distribution System; buffer stocks and food security; technology missions; economics of animal-rearing','Food processing and related industries in India — scope, significance, location, upstream and downstream requirements, supply chain management','Land reforms in India','Effects of liberalisation on the economy, changes in industrial policy and their effects on industrial growth','Infrastructure: energy, ports, roads, airports, railways etc.','Investment models','Science and technology — developments, applications and effects in everyday life; achievements of Indians; indigenisation of technology','Awareness in the fields of IT, space, computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights','Conservation, environmental pollution and degradation, environmental impact assessment','Disaster and disaster management','Linkages between development and spread of extremism','Role of external state and non-state actors in creating challenges to internal security','Challenges to internal security through communication networks, role of media and social networking sites, basics of cyber security; money-laundering and its prevention','Security challenges and their management in border areas; linkages of organised crime with terrorism','Various security forces and agencies and their mandate']],
+ ['GS-4: Ethics, Integrity and Aptitude (250)',['Ethics and Human Interface — essence, determinants and consequences of ethics in human actions; dimensions of ethics; ethics in private and public relationships','Human values — lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values','Attitude — content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion','Aptitude and foundational values for civil service — integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker sections','Emotional intelligence — concepts, and their utilities and application in administration and governance','Contributions of moral thinkers and philosophers from India and the world','Public/civil service values and ethics in public administration — status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; ethical issues in international relations and funding; corporate governance','Probity in governance — concept of public service; philosophical basis of governance and probity; information sharing and transparency in government, Right to Information, codes of ethics, codes of conduct, citizen\'s charters, work culture, quality of service delivery, utilisation of public funds, challenges of corruption','Case studies on the above issues']],
+ ['Optional: Geography — Paper-I (Principles of Geography, 250)',['Geomorphology — factors controlling landform development; origin and evolution of the earth\'s crust; geomagnetism; geosynclines, continental drift, isostasy, plate tectonics; mountain building, vulcanicity, earthquakes and tsunamis; geomorphic cycles and landscape development; slope development; applied geomorphology','Climatology — temperature and pressure belts; heat budget; atmospheric circulation; stability and instability; planetary and local winds; monsoons and jet streams; air masses and fronts; temperate and tropical cyclones; precipitation; climatic classification of Köppen, Thornthwaite and Trewartha; hydrological cycle; global climatic change','Oceanography — bottom topography of the Atlantic, Indian and Pacific Oceans; temperature and salinity; heat and salt budgets; ocean deposits; waves, currents and tides; marine resources; coral reefs, coral bleaching; sea-level changes; law of the sea and marine pollution','Biogeography — genesis, classification and distribution of soils; soil erosion, degradation and conservation; factors influencing world distribution of plants and animals; problems of deforestation; social forestry, agro-forestry; wildlife; major gene pool centres','Environmental Geography — principles of ecology; human ecological adaptations; influence of man on ecology and environment; bio-diversity and sustainable development; environmental education and legislation','Perspectives in Human Geography — areal differentiation, regional synthesis, dichotomy and dualism; environmentalism; quantitative revolution and locational analysis; radical, behavioural, human and welfare approaches; languages, religions and secularisation; cultural regions of the world; human development index','Economic Geography — world economic development: measurement and problems; world resources and their distribution; energy crisis; limits to growth; world agriculture: typology of agricultural regions; agricultural inputs and productivity; food and nutrition problems; food security; famine; world industries: locational patterns and problems; patterns of world trade','Population and Settlement Geography — growth and distribution of world population; demographic attributes; causes and consequences of migration; concepts of over-, under- and optimum population; population theories; nature of rural settlements; hierarchy of urban settlements; urban morphology; primate city; rank-size rule; functional classification of towns; sphere of urban influence; rural-urban fringe; satellite towns; problems and remedies of urbanisation; sustainable development of cities','Regional Planning — concept of a region; types of regions and methods of regionalisation; growth centres and growth poles; regional imbalances; regional development strategies; environmental issues in regional planning; planning for sustainable development','Models, Theories and Laws in Human Geography — systems analysis; Malthusian, Marxian and demographic transition models; central place theories of Christaller and Lösch; Perroux and Boudeville; von Thünen\'s model of agricultural location; Weber\'s model of industrial location; Rostow\'s model of stages of growth; heartland and rimland theories; laws of international boundaries and frontiers']],
+ ['Optional: Geography — Paper-II (Geography of India, 250)',['Physical Setting — space relationship of India with neighbouring countries; structure and relief; drainage system and watersheds; physiographic regions; mechanism of Indian monsoons; tropical cyclones and western disturbances; floods and droughts; climatic regions; natural vegetation; soil types and their distribution','Resources — land, surface and groundwater, energy, minerals, biotic and marine resources; forest and wildlife resources and their conservation; energy crisis','Agriculture — infrastructure (irrigation, seeds, fertilisers, power); institutional factors (land holdings, land tenure, land reforms); cropping pattern, agricultural productivity, agricultural intensity, crop combination; green, white and blue revolutions; aquaculture; sericulture, apiculture, poultry; agricultural regionalisation; agro-climatic zones; agro-ecological regions','Industry — evolution of industries; locational factors of cotton, jute, textile, iron and steel, aluminium, fertiliser, paper, chemical and pharmaceutical, automobile, cottage and agro-based industries; industrial houses and complexes including public sector undertakings; industrial regionalisation; new industrial policies; multinationals and liberalisation; Special Economic Zones; tourism including eco-tourism','Transport, Communication and Trade — road, railway, waterway, airway and pipeline networks; ports and international trade; trade balance; trade policy; export processing zones; developments in communication and information technology and their impact on the economy; Indian space programme','Cultural Setting — historical perspective of Indian society; racial, linguistic and ethnic diversities; religious minorities; major tribes, tribal areas and their problems; cultural regions; growth, distribution and density of population; demographic attributes; migration; population problems and policies; health indicators','Settlements — types, patterns and morphology of rural settlements; urban developments; morphology of Indian cities; functional classification of Indian cities; conurbations and metropolitan regions; urban sprawl; slums; town planning; problems of urbanisation and remedies','Regional Development and Planning — experience of regional planning in India; Five Year Plans; integrated rural development programmes; Panchayati Raj and decentralised planning; command area development; watershed management; planning for backward area, desert, drought-prone, hill and tribal area development; multi-level planning; development of island territories','Political Aspects — geographical basis of Indian federalism; state reorganisation; emergence of new states; regional consciousness and inter-state issues; international boundary of India and related issues; cross-border terrorism; India\'s role in world affairs; geopolitics of South Asia and the Indian Ocean realm','Contemporary Issues — ecological issues (environmental hazards, landslides, earthquakes, tsunamis, floods and droughts, epidemics); issues related to environmental pollution; changes in patterns of land use; environmental impact assessment and environmental management; population explosion and food security; environmental degradation; deforestation, desertification and soil erosion; agrarian and industrial unrest; regional disparities in economic development; sustainable growth and development; environmental awareness; linkage of rivers; globalisation and the Indian economy']]],
+'MPPSC Prelims':[
+ ['Paper-I General Studies (from 2026: 100 questions, 300 marks; +3 correct, −1 wrong)',['History of India — ancient, medieval, modern; major dynasties, socio-religious movements, freedom struggle, post-independence integration','History, Culture and Literature of Madhya Pradesh — major dynasties, MP\'s contribution to the freedom movement, art and architecture, folk dance and music, literary figures, religious and archaeological sites','Geography of India — physical divisions, climate, rivers, soils, vegetation, minerals, agriculture, industry, population, transport','Geography of Madhya Pradesh — physical divisions, rivers, climate, forests, minerals, agriculture, irrigation, industry, energy, population, transport, tourism','Constitutional system of India and MP — Constitution, Parliament, State Legislative Assembly, judiciary, Panchayati Raj and urban bodies, elections, constitutional bodies','Economy of India and MP — national income, agriculture, industry, budget, banking, tax system, economic policies and schemes of the state','Science, Environment and Health — everyday science, biodiversity, pollution, climate change, diseases and nutrition, health schemes','National and international current events — sports, awards, appointments, important events; current events of Madhya Pradesh','Information and Communication Technology — computers, internet, e-governance, cyber security, new technologies','Tribes of Madhya Pradesh — heritage, culture, dialects, folk literature, prominent tribal personalities, welfare schemes and constitutional provisions']],
+ ['Paper-II General Aptitude Test (100 questions, 300 marks; qualifying only)',['Comprehension','Interpersonal skills including communication skills','Logical reasoning and analytical ability','Decision making and problem solving','General mental ability','Basic numeracy and data interpretation (Class X level)','Hindi language comprehension skills (Class X level)']]],
+'MPPSC Mains':[
+ ['General Studies-I (300) — Part A: History, Part B: Geography',['Indian history, culture and freedom movement; history, culture and tribes of Madhya Pradesh','Geography of the world, India and Madhya Pradesh; disaster management; landforms, climate, resources']],
+ ['General Studies-II (300) — Part A: Polity, Part B: Sociology',['Indian Constitution, governance, public administration, international relations','Indian society, social issues, human resource development, welfare schemes']],
+ ['General Studies-III (300) — Part A: Economics, Part B: Science-Technology and Health',['Economy of India and MP, agriculture, industry, budget, schemes','Science and technology, energy, environment, health and nutrition']],
+ ['General Studies-IV (300) — Part A: Ethics, Part B: Management',['Philosophy, psychology, public administration, ethics, case studies','Principles of management, organisation, leadership']],
+ ['General Hindi and Grammar (200)',['Unseen passage, précis, expansion, letter writing, grammar, translation']],
+ ['Hindi Essay and Draft Writing (100)',['Essay, drafting']],
+ ['Interview (185) — final merit: Mains 1500 + Interview 185 = 1685',['Personality test; prelims marks are not added to the final merit']]]};
+const SYL_NOTE_EN={'MPPSC Prelims':'New pattern as per the 2026 notification: 3 marks per question, 1 mark deducted for a wrong answer; minimum 40% in both papers (30% for reserved categories). Always verify with the official notification at mppsc.mp.gov.in.','MPPSC Mains':'As per the 2026 notification; both parts of every GS paper are compulsory. Verify detailed units with the official syllabus PDF.','UPSC Prelims':'In Prelims, one-third of the marks of a question are deducted for a wrong answer.','UPSC Mains':'Mains: Essay + GS 1–4 + Optional (2) = 1750 marks; Indian language and English (300 each) are qualifying only; Interview 275; total 2025.'};
+const SUGGEST_DEF_EN=[
+ ['How should I start preparing?','**First 30 days:** Print the full syllabus of UPSC and your state PSC and put it on the wall; read the last 5 years\' question papers to see what is asked.\n**Foundation:** Read NCERT books of Classes 6–12 (history, geography, polity, economics, science) in order — read first, then make short notes.\n**Daily habit:** 1 hour of current affairs, 25 MCQs, and 3 answers a week from the very beginning.\n**Balance:** Do not collect too many books; one subject — one main source — many revisions.\n**Remember:** Preparation is long; keep time for sleep, exercise and family — fatigue lowers the quality of study.'],
+ ['How to prepare along with a job?','**Time:** 2 hours in the morning (new topics) + 1.5 hours in the evening (revision/MCQs) + 6–8 hours on holidays (tests and answer writing).\n**Priority:** Prelims syllabus first, along with the overlapping parts of GS Mains.\n**Travel time:** Use it for current affairs, podcasts or revision notes.\n**Be realistic:** Plan for 1.5–2 years with a job; do not quit your job in a hurry — financial security keeps the mind steady.'],
+ ['How to prepare for UPSC and MPPSC together?','**Common part (~70%):** History, geography, polity, economy, science — one preparation works for both.\n**MPPSC special:** History-culture, geography, tribes, economy and schemes of Madhya Pradesh — a separate hour daily.\n**Pattern difference:** MPPSC uses +3/−1 marking from 2026 — reduce guesswork; UPSC deducts 1/3.\n**By exam date:** In the last 2–3 months, take tests in the pattern of whichever exam is nearer.'],
+ ['How to read current affairs?','**Limit sources:** One newspaper/daily PDF (such as the SRK Sir Geography Telegram daily PDF) + PIB.\n**Link to syllabus:** Write the GS paper/subject next to each news item — note only what links to the syllabus.\n**Monthly revision:** At month-end revise that month\'s notes and solve 50 MCQs.\n**For Mains:** Make notes in four parts — cause, impact, government initiatives, way forward.'],
+ ['When and how to start answer-writing practice?','**When:** As soon as you finish the first chapter of a subject — do not wait.\n**How:** Introduction (1–2 lines) → body (points, examples, data, diagrams/maps) → conclusion (solution/way forward).\n**Time:** 7 minutes for 150 words, 11 minutes for 250 words.\n**Improve:** Get your copy checked with the portal\'s "Copy check", write your mistakes in a register and fix them in the next answer.\n**Geography advantage:** Draw a map of India (with the official boundary) or a diagram in every geography answer.'],
+ ['How to revise so that I remember?','**1-7-30 rule:** Revise the next day, after 7 days and after 30 days.\n**Active recall:** Close the book and write/say what you remember; then check.\n**Revise with MCQs:** 15 minutes daily on the portal\'s "Revision of wrong questions".\n**Notes:** 10–15 pages of summary notes per subject — only these before the exam.'],
+ ['Should I take Geography as my optional?','**Advantages:** Large overlap with GS-1 and Prelims; maps and diagrams add marks; good material is available in Hindi medium.\n**Challenges:** The syllabus is long; models and theories (Christaller, Weber etc.) must be understood in depth; marking is sometimes strict.\n**Decision:** A good choice if you studied geography in graduation or enjoy maps and diagrams; otherwise read the last 5 years\' questions of both papers before deciding.\n**Final advice:** Choose a subject you will enjoy reading daily for 1.5–2 years.'],
+ ['How to deal with failure or stress?','**It is normal:** Most successful candidates do not succeed in their first attempt — failure is not the end, it is information.\n**Analyse:** Where did you lose marks — accuracy in Prelims, answer writing in Mains, or the interview — work on that part.\n**Balance:** 7 hours of sleep daily, 30 minutes of walking/exercise, talk with family and friends.\n**Plan B:** Keep state PSC/other exams alongside — it reduces pressure.\n**Seek help:** If stress persists, or sleep and appetite are affected, talk to your family and see a doctor/counsellor.']];
+const SYL_EN={'GS-1: इतिहास, भूगोल, समाज':'GS-1: History, Geography, Society','GS-2: संविधान, शासन, IR':'GS-2: Constitution, Governance, IR','GS-3: अर्थव्यवस्था, पर्यावरण, S&T':'GS-3: Economy, Environment, S&T','GS-4: नीतिशास्त्र':'GS-4: Ethics'};
+const SYLT_EN=[['Ancient & medieval India, art and culture','Modern India & freedom struggle','World history','Physical geography','Resources & industrial location','Indian society'],['Constitution & federalism','Parliament & legislatures','Judiciary & constitutional bodies','Governance & welfare schemes','International relations'],['Economic development & budget','Agriculture & food security','Infrastructure','Science & technology','Environment & disaster management','Internal security'],['Ethics & values','Attitude & emotional intelligence','Probity in public administration','Case studies']];
+/* ====== भाषा: हिंदी / English ====== */
+const LANG=(()=>{try{return localStorage.getItem('srk_lang')==='"en"'?'en':'hi'}catch(e){return 'hi'}})();
+const EN=LANG==='en';const LOC=()=>EN?'en-IN':'hi-IN';
+const D={
+'SRK Sir सिविल सेवा पोर्टल':'SRK Sir Civil Services Portal','अभी ऑनलाइन':'online now','अभी पोर्टल पर':'On the portal now','लॉगिन':'Login','होम':'Home','NCERT व सामग्री':'NCERT & Resources','MCQ टेस्ट':'MCQ Test','आज के टॉपर':"Today's Toppers",'उत्तर लेखन':'Answer Writing','कॉपी जाँच':'Copy Check','SRK सहायक':'SRK Assistant','मेरी प्रगति':'My Progress','सिलेबस व पैटर्न':'Syllabus & Pattern','SRK Sir का सुझाव':"SRK Sir's Guidance",'करेंट अफेयर्स':'Current Affairs','समीक्षा':'Reviews','एडमिन':'Admin',
+'डेमो मोड: अभी लॉगिन, टॉपर, उत्तर और प्रश्न बैंक सिर्फ़ इसी फ़ोन में सेव हो रहे हैं। Firebase जुड़ते ही सबके लिए लाइव हो जाएँगे।':'Demo mode: login, toppers, answers and the question bank are saved only on this phone for now. They go live for everyone once Firebase is connected.',
+'UPSC व राज्य सेवा की तैयारी — एक जगह, जीवनभर निःशुल्क':'UPSC & State Services preparation — one place, free for life',
+'NCERT, पिछले वर्षों के प्रश्नपत्र, हर विषय का बढ़ता प्रश्न बैंक, SRK सहायक, हस्तलिखित कॉपी की जाँच, आज के टॉपर और सबसे अच्छे उत्तर — सब कुछ हिंदी में, बिना किसी शुल्क के।':"NCERT, previous years' papers, a growing question bank for every subject, SRK Assistant, handwritten copy checking, today's toppers and the best answers — all in Hindi and English, completely free.",
+'आज का टेस्ट दें':"Take today's test",'SRK सहायक से पूछें':'Ask SRK Assistant','आज का सर्वोच्च स्कोर (%)':"Today's top score (%)",'आज दिए गए टेस्ट':'Tests taken today','प्रश्न बैंक में प्रश्न':'Questions in the bank','सूचना — SRK Sir':'Notice — SRK Sir','नई सूचना (जैसे: MPPSC अधिसूचना जारी)':'New notice (e.g. MPPSC notification released)','लिंक (वैकल्पिक, https://)':'Link (optional, https://)','सूचना जोड़ें':'Add notice','देखें':'View','हटाएँ':'Delete',
+'NCERT व निःशुल्क अध्ययन सामग्री':'NCERT & Free Study Material','हर लिंक पोर्टल के अंदर ही खुलता है। NCERT पर कक्षा → विषय → पुस्तक चुनें; पूरी किताब या अध्याय मुफ़्त डाउनलोड करें।':'Every link opens inside the portal. On NCERT choose Class → Subject → Book; download the full book or chapters free.','NCERT की सभी पुस्तकें खोलें (हिंदी व अंग्रेज़ी)':'Open all NCERT books (Hindi & English)','ई-पाठशाला':'ePathshala',
+'भूगोल':'Geography','इतिहास':'History','कला-संस्कृति':'Art & Culture','राजव्यवस्था':'Polity','अर्थव्यवस्था':'Economy','पर्यावरण':'Environment','विज्ञान-प्रौद्योगिकी':'Science & Tech','MP विशेष':'MP Special','CSAT':'CSAT','अन्य':'Other','सभी':'All','विज्ञान व पर्यावरण':'Science & Environment','समाजशास्त्र':'Sociology','रिवीज़न':'Revision','PYQ':'PYQ',
+'पिछले वर्ष के प्रश्नपत्र':"Previous years' papers",'सरकारी रिपोर्ट व दस्तावेज़':'Government reports & documents','मानचित्र':'Maps','संसद, कानून व शासन':'Parliament, laws & governance','भूगोल व पर्यावरण डेटा':'Geography & environment data','पुस्तकालय व शोध':'Libraries & research','मुफ़्त पाठ्यक्रम व किताबें':'Free courses & books',
+'UPSC प्रारंभिक व मुख्य परीक्षा के प्रश्नपत्र':'UPSC Prelims & Mains papers','MPPSC प्रश्नपत्र व अधिसूचनाएँ':'MPPSC papers & notifications','भारत का संविधान (हिंदी/अंग्रेज़ी)':'Constitution of India (Hindi/English)','आर्थिक समीक्षा व केंद्रीय बजट':'Economic Survey & Union Budget','नीति आयोग रिपोर्ट':'NITI Aayog reports','भारतीय रिज़र्व बैंक प्रकाशन':'RBI publications','भारत वन स्थिति रिपोर्ट (FSI)':'India State of Forest Report (FSI)','जनगणना भारत':'Census of India','Survey of India — आधिकारिक मानचित्र':'Survey of India — official maps','भुवन (ISRO) उपग्रह मानचित्र':'Bhuvan (ISRO) satellite maps','संसद (लोकसभा व राज्यसभा)':'Parliament (Lok Sabha & Rajya Sabha)','PRS — विधेयक व बजट विश्लेषण':'PRS — bills & budget analysis','इंडिया कोड — सभी केंद्रीय कानून':'India Code — all central laws','PIB — सरकारी प्रेस विज्ञप्तियाँ':'PIB — government press releases','भारत का राजपत्र':'Gazette of India','मध्यप्रदेश शासन':'Government of Madhya Pradesh','भारतीय मौसम विज्ञान विभाग (IMD)':'India Meteorological Department (IMD)','NATMO — राष्ट्रीय एटलस':'NATMO — National Atlas','India-WRIS — जल संसाधन':'India-WRIS — water resources','केंद्रीय भूजल बोर्ड':'Central Ground Water Board','पर्यावरण मंत्रालय':'Ministry of Environment','राष्ट्रीय डिजिटल पुस्तकालय (NDLI)':'National Digital Library (NDLI)','शोधगंगा — भारतीय शोध-प्रबंध':'Shodhganga — Indian theses','विकासपीडिया (हिंदी)':'Vikaspedia','प्रकाशन विभाग (योजना, कुरुक्षेत्र)':'Publications Division (Yojana, Kurukshetra)','NIOS अध्ययन सामग्री (हिंदी/अंग्रेज़ी)':'NIOS study material (Hindi/English)','IGNOU eGyanKosh — स्नातक/परास्नातक सामग्री':'IGNOU eGyanKosh — UG/PG material','SWAYAM ऑनलाइन कोर्स':'SWAYAM online courses','ई-पाठशाला (NCERT ई-पुस्तकें)':'ePathshala (NCERT e-books)','PRS — संसद के विधेयक':'PRS — bills in Parliament','ऑल इंडिया रेडियो समाचार':'All India Radio News','संसद टीवी':'Sansad TV',
+'MCQ टेस्ट — प्रारंभिक परीक्षा':'MCQ Test — Prelims','सही +2, गलत −0.66 (UPSC जैसा)। प्रश्न बैंक हर दिन बढ़ता है — SRK Sir द्वारा स्वीकृत नए प्रश्न सबके लिए जुड़ते रहते हैं। हर टेस्ट कम से कम 25 प्रश्नों का।':'Choose UPSC or MPPSC marking. The question bank grows every day. Every test has at least 25 questions.','टेस्ट सेटिंग चुनें':'Choose test settings','अपना टेस्ट सेट करें':'Set up your test','विषय':'Subject','उपलब्ध प्रश्न गिने जा रहे हैं…':'Counting available questions…','अंकन पद्धति':'Marking scheme','टाइमर':'Timer','पूरे टेस्ट का समय':'Time for whole test','मिनट':'minutes','हर प्रश्न':'Per question','सेकंड':'seconds','बिना टाइमर':'No timer','हर बार अलग क्रम':'Shuffle every time','नए प्रश्न तुरंत बनवाएँ':'Get new questions instantly','खाली छोड़ें तो ऊपर चुना विषय':'Leave blank to use the subject above','बनते ही ये प्रश्न सबके प्रश्न बैंक में जुड़ जाएँगे।':'These questions are added to the common bank as soon as they are made.','ये प्रश्न SRK Sir की स्वीकृति के बाद सबके बैंक में जुड़ेंगे।':"These questions join the common bank after SRK Sir's approval.",'टेस्ट शुरू करें':'Start test','नए प्रश्न बनाकर टेस्ट दें':'Make new questions & take test','लॉगिन करें':'Login','लॉगिन नहीं है — अभ्यास होगा, पर नाम टॉपर सूची में नहीं आएगा।':'Not logged in — you can practise, but your name will not appear among the toppers.','स्वचालित रूप से बना प्रश्न':'Auto-generated question','छोड़ें':'Skip','अगला →':'Next →','प्रश्न में गलती? रिपोर्ट करें':'Error in question? Report','हटाएँ (एडमिन)':'Delete (admin)','सही!':'Correct!','गलत।':'Wrong.','टेस्ट पूरा':'Test complete','नया टेस्ट':'New test','सेटिंग बदलें':'Change settings','आपका स्कोर आज की टॉपर सूची में जुड़ गया।':"Your score has been added to today's toppers.",'लॉगिन करके टेस्ट देंगे तो आपका नाम टॉपर सूची में आएगा।':'Log in before the test to appear among the toppers.','रिवीज़न का स्कोर टॉपर सूची में नहीं जुड़ता।':'Revision scores are not added to the toppers list.','रिपोर्ट हो गया — धन्यवाद':'Reported — thank you','रिपोर्ट के लिए लॉगिन करें':'Log in to report','हटा दिया':'Deleted','प्रश्न तैयार हो रहे हैं…':'Preparing questions…','इस विषय में अभी प्रश्न नहीं हैं।':'No questions in this subject yet.','नए प्रश्न बनाने के लिए लॉगिन करें':'Log in to make new questions','प्रश्न कम हैं — नए प्रश्न बन रहे हैं… (30–60 सेकंड)':'Too few questions — making new ones… (30–60 seconds)',
+"आज अभी किसी ने टेस्ट नहीं दिया —":'Nobody has taken a test yet today —','पहले टॉपर बनिए!':'Be the first topper!','रैंक':'Rank','नाम':'Name','तैयारी':'Preparing for','स्कोर':'Score','सही/कुल':'Correct/Total','समय':'Time',
+'उत्तर लेखन (मुख्य परीक्षा)':'Answer Writing (Mains)','← पिछला':'← Previous','अगला प्रश्न →':'Next question →','आपका उत्तर':'Your answer','भूमिका → मुख्य भाग (बिंदु, उदाहरण, आरेख) → निष्कर्ष':'Introduction → body (points, examples, diagrams) → conclusion','स्वचालित जाँच':'Automatic check','सबके लिए जमा करें':'Submit for everyone','यह स्वचालित जाँच मार्गदर्शन के लिए है — अंतिम मानक SRK Sir का आदर्श उत्तर है।':"This automatic check is for guidance — the final standard is SRK Sir's model answer.",'आदर्श उत्तर':'Model answer','अभी आदर्श उत्तर नहीं जोड़ा गया।':'No model answer added yet.','यहाँ आदर्श उत्तर लिखें (केवल एडमिन)':'Write the model answer here (admin only)','आदर्श उत्तर सेव करें':'Save model answer','विद्यार्थियों के सबसे अच्छे उत्तर':"Students' best answers",'सबसे ज़्यादा पसंद किए गए ऊपर; ⭐ वाले SRK Sir द्वारा चुने गए।':'Most liked on top; ⭐ ones are picked by SRK Sir.','इस प्रश्न पर अभी कोई उत्तर नहीं — पहला उत्तर आप लिखिए।':'No answers to this question yet — write the first one.','आदर्श उत्तर देखने के लिए नीचे बटन दबाएँ — एक बार बना उत्तर सबके लिए स्थायी रूप से सहेजा जाता है।':'Press the button below to see the model answer — once made, it is saved permanently for everyone.','आदर्श उत्तर देखें':'See model answer','आदर्श उत्तर तैयार हो रहा है…':'Preparing model answer…','SRK Sir द्वारा स्वीकृत':'Approved by SRK Sir','स्वचालित आदर्श उत्तर — SRK Sir की जाँच बाकी':"Automatic model answer — SRK Sir's review pending",'⭐ SRK Sir की पसंद':"⭐ SRK Sir's pick",'सबसे पसंदीदा':'Most liked','⭐ सर की पसंद':"⭐ Sir's pick",'पसंद हटाएँ':'Remove pick','कम से कम 30 शब्द लिखें':'Write at least 30 words','जाँच के लिए कम से कम 30 शब्द लिखें':'Write at least 30 words for checking','उत्तर जमा हो गया — अब सब इसे देख सकते हैं।':'Answer submitted — everyone can see it now.','उत्तर जाँचा जा रहा है… (20–40 सेकंड)':'Checking the answer… (20–40 seconds)','जाँच के लिए लॉगिन करें':'Log in for checking','आदर्श उत्तर स्वीकृत व सेव हुआ':'Model answer approved and saved','समय पूरा':"Time's up",
+'हस्तलिखित कॉपी की जाँच':'Handwritten Copy Check','अपनी हाथ से लिखी उत्तर-पुस्तिका की PDF या फ़ोटो डालें। आपकी असली कॉपी पर ही लाल निशान, हाशिये में सुधार और अंत में अंक-पत्र के साथ जाँची हुई PDF मिलेगी। कॉपी कहीं सेव नहीं होती।':'Upload a PDF or photos of your handwritten answer sheet. You get a checked PDF with red marks on your own copy, corrections in the margin and a mark sheet at the end. Your copy is not stored anywhere.','प्रश्न':'Question','अपना प्रश्न लिखें…':'Write your own question…','प्रश्न कॉपी से स्वयं पहचानें':'Detect the question from the copy','अपना प्रश्न लिखें':'Write your question','शब्द सीमा':'Word limit','PDF या फ़ोटो (अधिकतम 35 पन्ने, 50 MB · प्रतिदिन 1 कॉपी)':'PDF or photos (max 35 pages, 50 MB · 1 copy a day)','आज की सीमा (1 कॉपी) पूरी हो गई — कल फिर जाँचें':"Today's limit (1 copy) is used — check again tomorrow",'जाँच की पुष्टि हो रही है… (हर सुधार दोबारा मिलाया जा रहा है)':'Verifying the check… (every correction is being re-checked)','कॉपी जाँचें':'Check copy','अंक-पत्र':'Mark sheet','जाँच के बाद यहाँ अंक और मुख्य सुझाव दिखेंगे।':'Marks and key suggestions will appear here after checking.','जाँची हुई PDF डाउनलोड करें':'Download checked PDF','पन्ने तैयार हो रहे हैं…':'Preparing pages…','जाँच पूरी हुई।':'Check complete.','पहले PDF या फ़ोटो चुनें':'Choose a PDF or photos first','फ़ाइल 50 MB से बड़ी है':'File is larger than 50 MB','32 से अधिक पन्ने हैं — केवल पहले 32 पन्ने जाँचे जाएँगे':'More than 32 pages — only the first 32 pages will be checked','कॉपी जाँच के लिए लॉगिन करें':'Log in to check a copy','आज की सीमा (3 कॉपी) पूरी हो गई — कल फिर जाँचें':"Today's limit (3 copies) is used — check again tomorrow",'कोई पन्ना नहीं मिला':'No pages found','जाँच पूरी नहीं हो सकी, दोबारा कोशिश करें':'Check could not be completed, try again','सुधार के सुझाव':'Suggestions for improvement','स्वचालित जाँच (दो बार मिलाई गई) — मार्गदर्शन के लिए; यह SRK Sir की व्यक्तिगत जाँच नहीं है। किसी सुधार पर संदेह हो तो NCERT/आधिकारिक स्रोत से मिलाएँ।':"Automatic check (verified twice) — for guidance; this is not SRK Sir's personal evaluation. If you doubt a correction, verify it with NCERT/official sources.",'जाँचा हुआ पन्ना':'Checked page',
+'SRK Sir सहायक':'SRK Sir Assistant','सिलेबस का कोई भी प्रश्न, अवधारणा, तुलना या उत्तर-ढाँचा पूछें — उत्तर यहीं मिलेगा। स्वचालित उत्तरों में गलती संभव है; ज़रूरी तथ्य NCERT/आधिकारिक स्रोत से मिला लें।':'Ask any syllabus question, concept, comparison or answer outline — you get the answer right here. Automatic answers can contain errors; verify key facts with NCERT/official sources.','जैसे: मानसून की उत्पत्ति के सिद्धांत समझाइए':'e.g. Explain the theories of the origin of the monsoon','पूछें':'Ask','नमस्ते! मैं SRK Sir पोर्टल का सहायक हूँ। सिविल सेवा से जुड़ा कोई भी प्रश्न पूछिए।':"Hello! I am the SRK Sir portal assistant. Ask anything about civil services.",'सोच रहा हूँ…':'Thinking…','प्रश्न पूछने के लिए लॉगिन करें':'Log in to ask','अभी टेस्ट दें':'Take the test now','भारत की मृदाओं पर 30 नए प्रश्न चाहिए':'I want 30 new questions on soils of India','मानसून की उत्पत्ति के सिद्धांत समझाइए':'Explain the theories of the origin of the monsoon','संघवाद पर 150 शब्द का उत्तर-ढाँचा बनाइए':'Make a 150-word answer outline on federalism','मध्यप्रदेश की प्रमुख जनजातियाँ':'Major tribes of Madhya Pradesh','GDP और GNP में अंतर':'Difference between GDP and GNP','प्लेट विवर्तनिकी आसान भाषा में':'Plate tectonics in simple words',
+'अपनी प्रगति देखने के लिए लॉगिन करें।':'Log in to see your progress.','अभी कोई टेस्ट नहीं दिया।':'No tests taken yet.','पहला टेस्ट दें':'Take your first test','कुल टेस्ट':'Total tests','औसत सटीकता':'Average accuracy','सबसे कमज़ोर विषय':'Weakest subject','इस विषय पर और अभ्यास करें — MCQ टेस्ट में इसे चुनें।':'Practise this subject more — choose it in the MCQ test.','आपकी खाता ID:':'Your account ID:','कॉपी':'Copy','ID कॉपी हो गई':'ID copied','GS सिलेबस ट्रैकर':'GS syllabus tracker',
+'पूरा सिलेबस व परीक्षा पैटर्न':'Full Syllabus & Exam Pattern','स्रोत: UPSC व MPPSC की आधिकारिक अधिसूचनाएँ (सार रूप)। परीक्षा से पहले हर वर्ष की नई अधिसूचना':"Source: official UPSC & MPPSC notifications (summarised). Before the exam always check each year's new notification at",'व':'and','से अवश्य मिलाएँ।':'.',
+'पिछले वर्षों के प्रश्न (PYQ)':"Previous Years' Questions (PYQ)",'केवल आधिकारिक प्रश्नपत्र — पोर्टल के अंदर ही खुलते हैं।':'Official papers only — they open inside the portal.','UPSC सिविल सेवा — प्रारंभिक व मुख्य (2021–2025)':'UPSC Civil Services — Prelims & Mains (2021–2025)','हर वर्ष के GS-I, CSAT, निबंध, GS 1–4 व वैकल्पिक प्रश्नपत्र':'GS-I, CSAT, Essay, GS 1–4 and optional papers of every year','UPSC — उत्तर कुंजी (प्रारंभिक)':'UPSC — answer keys (Prelims)','अंतिम परिणाम के बाद जारी आधिकारिक उत्तर कुंजी':'Official answer keys released after the final result','MPPSC — प्रश्नपत्र व उत्तर कुंजी':'MPPSC — papers & answer keys','राज्य सेवा परीक्षा के प्रश्नपत्र व मॉडल उत्तर':'State service exam papers & model answers','PCS प्रश्नपत्र':'PCS papers','CCE प्रश्नपत्र':'CCE papers','RAS प्रश्नपत्र':'RAS papers','राज्य सेवा प्रश्नपत्र':'State service papers','प्रश्न-दर-प्रश्न PYQ बैंक':'Question-wise PYQ bank','पिछले 5 वर्षों (2021–2025) के प्रारंभिक व मुख्य परीक्षा के प्रश्न आधिकारिक प्रश्नपत्रों से अक्षरशः जोड़े जा रहे हैं — कोई प्रश्न बदला या बनाया नहीं जाता। तब तक ऊपर के आधिकारिक प्रश्नपत्र पोर्टल के अंदर ही खोलें।':'Prelims and Mains questions of the last 5 years (2021–2025) are being added word-for-word from the official papers — no question is changed or invented. Until then, open the official papers above inside the portal.','विकल्प व उत्तर':'Options & answer',
+'करेंट अफेयर्स — SRK Sir Geography Telegram से':'Current Affairs — from SRK Sir Geography Telegram','Telegram चैनल पर डाली गई हर पोस्ट और PDF यहाँ अपने-आप आ जाती है (हर घंटे अपडेट)।':'Every post and PDF on the Telegram channel appears here automatically (updated hourly).','चैनल जॉइन करें':'Join channel','खोजें: तारीख, विषय, शब्द…':'Search: date, subject, word…','भरोसेमंद सरकारी स्रोत':'Trusted government sources','मेरा आज का नोट':"My note for today",'आज की 5 मुख्य खबरें और उनका सिलेबस से संबंध…':"Today's 5 key news items and their link to the syllabus…",'इसी फ़ोन में सेव होता है।':'Saved on this phone.','Telegram की पोस्ट अपने-आप यहाँ आएँगी — वेबसाइट GitHub पर डालने के बाद हर घंटे अपडेट होंगी।':'Telegram posts will appear here automatically — updated hourly once the website is on GitHub.','इस खोज से कुछ नहीं मिला।':'Nothing found for this search.','Telegram पर पूरा देखें / PDF':'See full post / PDF on Telegram',
+'तैयारी, रणनीति, समय-सारिणी, किताबें, वैकल्पिक विषय, मनोबल — कुछ भी पूछें। एक बार बना उत्तर स्थायी रूप से सहेजा जाता है और आगे वही प्रश्न पूछने वाले हर विद्यार्थी को वही संतुलित उत्तर मिलता है। SRK Sir द्वारा जाँचे उत्तरों पर "स्वीकृत" लिखा होता है।':'Ask anything — preparation, strategy, timetable, books, optional subject, motivation. Once made, an answer is saved permanently and every student asking the same question gets the same balanced answer. Answers checked by SRK Sir are marked "Approved".','जैसे: 6 महीने में MPPSC प्रारंभिक की तैयारी कैसे करूँ?':'e.g. How do I prepare for MPPSC Prelims in 6 months?','सुझाव लें':'Get guidance','अक्सर पूछे जाने वाले प्रश्न':'Frequently asked questions','संपादित करें व स्वीकृत करें (केवल SRK Sir)':'Edit & approve (SRK Sir only)','स्वीकृत करें व सहेजें':'Approve & save','संपादित/स्वीकृत करें':'Edit/approve','सुझाव तैयार हो रहा है…':'Preparing guidance…','यह प्रश्न पहले पूछा जा चुका है — सबको यही स्थायी उत्तर मिलता है।':'This question has been asked before — everyone gets this permanent answer.','यह उत्तर अब स्थायी रूप से सहेज लिया गया है — आगे यही प्रश्न पूछने वाले हर विद्यार्थी को यही मिलेगा। SRK Sir इसे जाँचकर स्वीकृत करेंगे।':'This answer is now saved permanently — every student asking this question will get it. SRK Sir will review and approve it.','नया प्रश्न पूछने के लिए लॉगिन करें':'Log in to ask a new question','स्वीकृत व सहेजा गया':'Approved and saved','सुझाव अभी उपलब्ध नहीं — कृपया बाद में कोशिश करें':'Guidance is not available right now — please try later','सुझाव नहीं बन सका, दोबारा पूछें':'Could not prepare guidance, ask again',
+'अपना अनुभव बताइए':'Share your experience','रेटिंग':'Rating','★★★★★ बहुत अच्छा':'★★★★★ Excellent','★★★★ अच्छा':'★★★★ Good','★★★ ठीक':'★★★ Okay','★★ सुधार चाहिए':'★★ Needs improvement','★ खराब':'★ Poor','आपकी राय / सुझाव':'Your opinion / suggestion','समीक्षा भेजें':'Send review','विद्यार्थियों की समीक्षाएँ':'Student reviews','अभी कोई समीक्षा नहीं — पहली समीक्षा आप लिखिए।':'No reviews yet — write the first one.','धन्यवाद! आपकी समीक्षा जुड़ गई।':'Thank you! Your review has been added.','थोड़ा लिखें':'Write a little',
+'एडमिन — विद्यार्थी डेटाबेस':'Admin — Student Database','यह पेज केवल SRK Sir के खाते से खुलता है।':"This page opens only from SRK Sir's account.",'डेटा लोड हो रहा है…':'Loading data…','कुल पंजीकृत विद्यार्थी':'Total registered students','आज जुड़े':'Joined today','प्रश्न बैंक':'Question bank','स्वीकृति हेतु प्रश्न':'Questions awaiting approval','विद्यार्थी':'Students','Excel (CSV) डाउनलोड':'Download Excel (CSV)','सूची कॉपी करें':'Copy list','नाम / मोबाइल / शहर से खोजें':'Search by name / mobile / city','मोबाइल':'Mobile','ईमेल':'Email','शहर':'City','तिथि':'Date','स्थिति':'Status','रोकें':'Block','रोक हटाएँ':'Unblock','कोई विद्यार्थी नहीं':'No students','ये प्रश्न आपकी स्वीकृति के बाद ही सबके प्रश्न बैंक में जुड़ते हैं।':'These questions join the common bank only after your approval.','सभी स्वीकारें':'Approve all','सभी हटाएँ':'Delete all','स्वीकारें':'Approve','प्रश्न बैंक बढ़ाएँ':'Grow the question bank','सभी समीक्षाएँ':'All reviews','अभी नहीं':'None yet','सूचना जोड़ने के लिए होम पेज पर जाएँ। संदिग्ध स्कोर "आज के टॉपर" में "हटाएँ" से हटाएँ।':'Go to the Home page to add notices. Remove suspicious scores with "Delete" in "Today\'s Toppers".','कॉपी हो गया ✓':'Copied ✓','कॉपी नहीं हो सका':'Could not copy',
+'लॉगिन करें':'Login','नया खाता बनाएँ':'Create account','आपका नाम (टॉपर सूची में दिखेगा)':'Your name (shown among toppers)','मोबाइल नंबर':'Mobile number','10 अंक':'10 digits','ज़िला / शहर':'District / city','आप किसकी तैयारी कर रहे हैं?':'Which exam are you preparing for?','मैं सहमत हूँ कि SRK Sir पढ़ाई से जुड़ी सूचना के लिए मेरा मोबाइल नंबर देख सकते हैं। यह किसी और को नहीं दिया जाएगा।':'I agree that SRK Sir may see my mobile number for study-related information. It will not be shared with anyone else.','पासवर्ड (कम से कम 6 अक्षर)':'Password (at least 6 characters)','पासवर्ड भूल गए?':'Forgot password?','बंद करें':'Close','खाता बनाएँ':'Create account','पहले से खाता है? लॉगिन':'Already have an account? Login','कृपया प्रतीक्षा करें…':'Please wait…','नाम लिखें':'Enter your name','सही 10 अंकों का मोबाइल नंबर लिखें':'Enter a valid 10-digit mobile number','सहमति पर टिक करें':'Tick the consent box','पासवर्ड कम से कम 6 अक्षर':'Password must be at least 6 characters','यह ईमेल पहले से पंजीकृत है — लॉगिन करें':'This email is already registered — please log in','ईमेल या पासवर्ड गलत है':'Email or password is wrong','पासवर्ड कमज़ोर है':'Password is weak','पहले ईमेल लिखें':'Enter your email first','पासवर्ड बदलने का लिंक ईमेल पर भेजा गया':'Password reset link sent to your email','डेमो में यह खाता नहीं मिला — पहले नया खाता बनाएँ':'Account not found in demo — create one first','डेमो मोड में पासवर्ड रीसेट उपलब्ध नहीं':'Password reset is not available in demo mode','आपका खाता रोक दिया गया है। संपर्क: SRK Sir Geography Telegram':'Your account has been blocked. Contact: SRK Sir Geography Telegram',
+'UPSC सिविल सेवा':'UPSC Civil Services','अन्य राज्य PSC':'Other state PSC','UPSC प्रारंभिक':'UPSC Prelims','UPSC मुख्य':'UPSC Mains','MPPSC प्रारंभिक':'MPPSC Prelims','MPPSC मुख्य':'MPPSC Mains',
+'रोज़ की PDF व क्लास अपडेट:':'Daily PDFs & class updates:','यह पोर्टल विद्यार्थियों के लिए जीवनभर निःशुल्क है। आपका मोबाइल नंबर केवल SRK Sir देख सकते हैं, किसी और को नहीं दिया जाता।':'This portal is free for students for life. Only SRK Sir can see your mobile number; it is never shared.','पोर्टल के अंदर पेज':'Page inside the portal','नए टैब में':'New tab','✕ बंद करें':'✕ Close','पेज खाली दिखे तो वह सरकारी साइट अपने पेज दूसरी वेबसाइट के अंदर खुलने नहीं देती — "नए टैब में" दबाएँ।':'If the page looks blank, that government site does not allow its pages inside other websites — press "New tab".','पेज':'Page','SRK Sir Geography लोगो':'SRK Sir Geography logo',
+'सहायक अभी जुड़ा नहीं है — कृपया बाद में कोशिश करें':'The assistant is not connected yet — please try later','उत्तर नहीं मिला, दोबारा कोशिश करें':'No answer received, try again','प्रश्न ठीक से नहीं बने, दोबारा कोशिश करें':'Questions were not formed properly, try again','प्रश्न नहीं बन सके, दोबारा कोशिश करें':'Questions could not be made, try again','आज के नए प्रश्नों की सीमा (300) पूरी — कल फिर बनाएँ':"Today's limit of 300 new questions is used — make more tomorrow",'नए प्रश्न बन रहे हैं…':'Making new questions…','डाउनलोड नहीं हुआ — "सूची कॉपी करें" दबाएँ':'Download failed — press "Copy list"','एडमिन':'Admin','सक्रिय':'Active','रोका गया':'Blocked','प्रारंभिक':'Prelims','मुख्य':'Mains'};
+const RULES=[
+ [/^(\d+) \/ (\d+) शब्द$/,(m,a,b)=>`${a} / ${b} words`],[/^(\d+) शब्द$/,(m,a)=>`${a} words`],[/^(\d+)\/(\d+) पूरा$/,(m,a,b)=>`${a}/${b} done`],
+ [/^प्रश्न (\d+)\/(\d+) · (.+)$/,(m,a,b,t)=>`Question ${a}/${b} · ${tx(t)}`],
+ [/^इस विषय में उपलब्ध प्रश्न: (\d+)(.*)$/,(m,a,r)=>`Questions available in this subject: ${a}`+(r?` — new questions will be made automatically to reach 25`:'')],
+ [/^कितने प्रश्न\? \(कम से कम (\d+)\)$/,(m,a)=>`How many questions? (at least ${a})`],[/^कितने प्रश्न\? \((\d+)–(\d+)\)$/,(m,a,b)=>`How many questions? (${a}–${b})`],
+ [/^किसी भी टॉपिक पर .*$/,()=>'On any topic (e.g. "Soils of India", "73rd Amendment", "Narmada valley")'],
+ [/^(\S+) सही · (\d+) गलत · (\d+) छोड़े · समय ([\d:]+) \(अधिकतम (\d+) · (.+)\)$/,(m,a,b,c,t,mx,s)=>`${a} correct · ${b} wrong · ${c} skipped · time ${t} (max ${mx} · ${s})`],
+ [/^आप (.+) के रूप में टेस्ट दे रहे हैं — स्कोर टॉपर सूची में जाएगा।$/,(m,n)=>`You are taking the test as ${n} — your score will go to the toppers list.`],
+ [/^"(.+)" के (\d+) नए प्रश्न बन रहे हैं… .*$/,(m,t,n)=>`Making ${n} new questions on "${tx(t)}"… (30–60 seconds per 25)`],[/^नए प्रश्न बन रहे हैं… (\d+)\/(\d+)$/,(m,a,b)=>`Making new questions… ${a}/${b}`],
+ [/^"(.+)" पर (\d+) नए प्रश्न बन रहे हैं…$/,(m,t,n)=>`Making ${n} new questions on "${t}"…`],[/^(\d+) नए प्रश्न तैयार हैं(.*)।$/,(m,n,r)=>`${n} new questions are ready${r?' and added to the common bank':''}.`],
+ [/^गलत प्रश्नों का रिवीज़न \((\d+)\)$/,(m,n)=>`Revision of wrong questions (${n})`],[/^टॉपर सूची के लिए कम से कम (\d+) प्रश्न का टेस्ट ज़रूरी है।$/,(m,n)=>`A test of at least ${n} questions is needed for the toppers list.`],
+ [/^तारीख: (.+) · हर दिन रात 12 बजे नई सूची$/,(m,d)=>`Date: ${d} · new list every midnight`],[/^लॉगआउट \((.*)\)$/,(m,n)=>`Logout (${n})`],[/^कक्षा (.+)$/,(m,c)=>`Class ${c}`],
+ [/^औसत रेटिंग: (.+) \/ 5 · (\d+) समीक्षाएँ$/,(m,a,n)=>`Average rating: ${a} / 5 · ${n} reviews`],[/^औसत रेटिंग \((\d+)\)$/,(m,n)=>`Average rating (${n})`],
+ [/^(\d+) पन्ने जाँचे जा रहे हैं… .*$/,(m,n)=>`Checking ${n} pages… (30–90 seconds)`],[/^इन (\d+) प्रारंभिक प्रश्नों का टेस्ट दें$/,(m,n)=>`Take a test of these ${n} prelims questions`],
+ [/^तैयारी के अनुसार: (.*)$/,(m,r)=>`By exam: ${r}`],[/^विद्यार्थियों द्वारा बनाए प्रश्न — स्वीकृति हेतु \((\d+)\)$/,(m,n)=>`Questions made by students — awaiting approval (${n})`],
+ [/^"(.+)" में (\d+) नए प्रश्न जुड़े।$/,(m,t,n)=>`${n} new questions added to "${tx(t)}".`],[/^"(.+)" के प्रश्न बन रहे हैं…$/,(m,t)=>`Making questions for "${tx(t)}"…`],
+ [/^किसी भी विषय के (\d+) नए प्रश्न .*$/,(m,n)=>`Make ${n} new questions on any subject and add them straight to the bank (one subject at a time).`],
+ [/^(\d+(?:\.\d+)?)% सही · (\d+) टेस्ट$/,(m,p,n)=>`${p}% correct · ${n} tests`],[/^GS-(\d) · (\d+) शब्द$/,(m,g,w)=>`GS-${g} · ${w} words`],
+ [/^सही: (.*)$/,(m,r)=>`Answer: ${r}`],[/^PDF: (.*)$/,(m,r)=>`PDF: ${r}`],[/^(.+) अंक$/,(m,a)=>`${a} marks`],
+ [/^(स्कोर सेव नहीं हो सका|जमा नहीं हो सका|नहीं हो सका|PDF नहीं बन सकी): (.*)$/,(m,a,r)=>({'स्कोर सेव नहीं हो सका':'Score could not be saved','जमा नहीं हो सका':'Could not submit','नहीं हो सका':'Failed','PDF नहीं बन सकी':'PDF could not be made'}[a])+': '+r],
+ [/^(.+) \/ (.+)$/,(m,h,e)=>/[ऀ-ॿ]/.test(e)?null:e]];
+function tx(t){if(!EN)return t;const k=t.trim();if(D[k])return D[k];for(const[re,f]of RULES){const m=k.match(re);if(m){const r=f(...m);if(r!=null)return r}}return t}
+function trNode(n){const v=n.nodeValue;if(!v||!/[ऀ-ॿ]/.test(v))return;const k=v.trim(),r=tx(k);if(r!==k)n.nodeValue=v.replace(k,r)}
+function trEl(root){if(!EN||!root)return;if(root.nodeType===3)return trNode(root);if(root.nodeType!==1||root.closest('[data-nt]'))return;
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&n.parentElement.closest('[data-nt],script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let n;while(n=w.nextNode())trNode(n);
+ root.querySelectorAll('[placeholder],[title],[alt],[aria-label]').forEach(e=>['placeholder','title','alt','aria-label'].forEach(a=>{const v=e.getAttribute(a);if(v&&/[ऀ-ॿ]/.test(v)){const r=tx(v);if(r!==v)e.setAttribute(a,r)}}))}
+const T=s=>EN?tx(s):s;
+const bi=s=>{s=String(s);if(!EN||!s.includes(' / '))return s;const p=s.split(' / ');const e=p.slice(1).join(' / ');return /[ऀ-ॿ]/.test(e)?s:e};
+
+
+const TOPICS=['भूगोल','इतिहास','कला-संस्कृति','राजव्यवस्था','अर्थव्यवस्था','पर्यावरण','विज्ञान-प्रौद्योगिकी','MP विशेष','करेंट अफेयर्स','CSAT','अन्य'];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={get(k,d){try{const v=localStorage.getItem('srk_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('srk_'+k,JSON.stringify(v))}catch(e){}}};
+const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'});
+const fmt=s=>{s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const md=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#{1,4}\s*(.+)$/gm,'<b>$1</b>').replace(/^\s*[\*\-]\s+/gm,'• ').replace(/\n/g,'<br>');
+const isAdmin=()=>!!(USER&&window.ADMIN_UID&&USER.uid===window.ADMIN_UID);
+
+/* ====== Gemini सेवा — उत्तर पोर्टल के अंदर, SRK Sir सहायक के नाम से ====== */
+const SYS='आप "SRK Sir सहायक" हैं — UPSC और राज्य लोक सेवा आयोग (विशेषकर MPPSC) की तैयारी कर रहे विद्यार्थियों के मार्गदर्शक। उत्तर हिंदी में दें (विद्यार्थी अंग्रेज़ी में पूछे तो अंग्रेज़ी में)। उत्तर परीक्षा-उपयोगी, सरल, संरचित (शीर्षक व बिंदु) और तथ्यात्मक रूप से सही हों। अनिश्चित हों तो साफ़ कहें; ताज़ा घटनाओं के लिए PIB या आधिकारिक स्रोत देखने की सलाह दें। भारत के मानचित्र व सीमाओं पर केवल भारत सरकार की आधिकारिक स्थिति (संपूर्ण जम्मू-कश्मीर, लद्दाख, अरुणाचल प्रदेश भारत के अंग)। अपने परिचय में कहें कि आप SRK Sir पोर्टल के सहायक हैं।';
+async function gem(contents,json,extra){extra=Object.assign({},extra||{});const MODEL=extra.__model||window.GEMINI_MODEL;delete extra.__model;
+ if(!window.GEMINI_KEY)throw new Error('सहायक अभी जुड़ा नहीं है — कृपया बाद में कोशिश करें');
+ const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent?key=${encodeURIComponent(window.GEMINI_KEY)}`,{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({systemInstruction:{parts:[{text:SYS+(EN?' The student has chosen English: always respond in clear English.':'')}]},contents,generationConfig:Object.assign(json?{responseMimeType:'application/json',temperature:.7}:{temperature:.5},extra)})});
+ const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error?.message||('त्रुटि '+r.status));
+ const t=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
+async function genMCQ(topic,n){
+ const p=`विषय / माँग: "${String(topic).slice(0,300)}"। UPSC/राज्य PSC प्रारंभिक परीक्षा स्तर के ${n} नए बहुविकल्पीय प्रश्न बनाइए — अलग-अलग उप-विषयों से, आसान-मध्यम-कठिन मिश्रण। केवल पक्के, स्थिर तथ्य; हर साल बदलने वाले आँकड़े व विवादित दावे नहीं। हर प्रश्न एक JSON वस्तु: {"h":"हिंदी प्रश्न","e":"English question","o":["विकल्प1 (हिंदी / English)","विकल्प2","विकल्प3","विकल्प4"],"a":सही विकल्प का index 0-3,"x":"हिंदी में 1–2 वाक्य व्याख्या","xe":"same explanation in English","t":"इनमें से सबसे उपयुक्त विषय: ${TOPICS.join(', ')}"}। केवल JSON array लौटाइए।`;
+ const raw=await gem([{role:'user',parts:[{text:p}]}],true);let arr;try{arr=JSON.parse(raw.replace(/^```json|```$/g,''))}catch(e){throw new Error('प्रश्न ठीक से नहीं बने, दोबारा कोशिश करें')}
+ return (Array.isArray(arr)?arr:[]).filter(q=>q&&typeof q.h==='string'&&Array.isArray(q.o)&&q.o.length===4&&Number.isInteger(q.a)&&q.a>=0&&q.a<4).map(q=>({t:TOPICS.includes(q.t)?q.t:(TOPICS.includes(topic)?topic:'अन्य'),h:q.h.slice(0,600),e:String(q.e||'').slice(0,600),o:q.o.map(o=>String(o).slice(0,200)),a:q.a,x:String(q.x||'').slice(0,600),xe:String(q.xe||'').slice(0,600),src:'ai'}))}
+
+/* ====== बैकएंड: Firebase (असली) या डेमो (इसी फ़ोन में) ====== */
+const loadJS=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+let B=null,USER=null;
+function demoBackend(){
+ const L=(k,d)=>st.get('demo_'+k,d),S=(k,v)=>st.set('demo_'+k,v);let cb=()=>{};const add=(k,o)=>{const a=L(k,[]);a.push({id:'d'+Date.now()+Math.random().toString(36).slice(2,6),...o});S(k,a)};
+ return {live:false,
+  onAuth(f){cb=f;f(L('user',null))},
+  async signUp(email,pw,p){const u={uid:'u_'+email,email,name:p.name,exam:p.exam};S('user',u);const pr=L('priv',[]).filter(x=>x.id!==u.uid);pr.push({id:u.uid,email,...p,joined:today()});S('priv',pr);cb(u)},
+  async signIn(email){const u=L('user',null);if(!u||u.email!==email)throw new Error('डेमो में यह खाता नहीं मिला — पहले नया खाता बनाएँ');cb(u)},
+  async signOut(){S('user',null);cb(null)},async reset(){throw new Error('डेमो मोड में पासवर्ड रीसेट उपलब्ध नहीं')},
+  async saveResult(r){add('res',r)},async todayResults(){return L('res',[]).filter(r=>r.date===today())},async myResults(uid){return L('res',[]).filter(r=>r.uid===uid)},
+  async answers(qid){return L('ans',[]).filter(a=>a.qid===qid)},async addAnswer(a){add('ans',a)},
+  async like(id,uid){const x=L('ans',[]);const a=x.find(y=>y.id===id);if(a&&!a.likedBy.includes(uid)){a.likedBy.push(uid);a.likes++}S('ans',x)},
+  async pick(id){const x=L('ans',[]);const a=x.find(y=>y.id===id);if(a)a.pick=!a.pick;S('ans',x)},
+  async qbank(t){return L('qb',[]).filter(q=>t==='सभी'||q.t===t)},async addQs(qs){qs.forEach(q=>add('qb',{...q,rep:0}))},
+  async addPending(qs){qs.forEach(q=>add('qp',{...q,rep:0}))},async pending(){return L('qp',[])},
+  async approve(list){const ids=list.map(q=>q.id);list.forEach(q=>add('qb',{...q,rep:0}));S('qp',L('qp',[]).filter(q=>!ids.includes(q.id)))},
+  async reject(list){const ids=list.map(q=>q.id);S('qp',L('qp',[]).filter(q=>!ids.includes(q.id)))},
+  async block(uid){S('bl',[...L('bl',[]),{id:uid}])},async unblock(uid){S('bl',L('bl',[]).filter(b=>b.id!==uid))},async blockedList(){return L('bl',[])},
+  async delResult(id){S('res',L('res',[]).filter(r=>r.id!==id))},
+  async copyCount(){return L('cu_'+today(),0)},async useCopy(){S('cu_'+today(),L('cu_'+today(),0)+1)},
+  async notices(){return L('nt',[]).slice().reverse()},async addNotice(d){add('nt',d)},async delNotice(id){S('nt',L('nt',[]).filter(n=>n.id!==id))},
+  async report(id){const x=L('qb',[]);const q=x.find(y=>y.id===id);if(q)q.rep++;S('qb',x)},async delQ(id){S('qb',L('qb',[]).filter(q=>q.id!==id))},
+  async stats(){return{qbank:L('qb',[]).length}},
+  async getModel(qid){return L('model',{})[qid]||null},async setModel(qid,t,by){const m=L('model',{});m[qid]={text:t,by:by||'admin'};S('model',m)},
+  async suggestions(){return L('sug',[])},async addSuggestion(s){add('sug',s)},async setSuggestion(id,d){const x=L('sug',[]);const s=x.find(y=>y.id===id);if(s)Object.assign(s,d);S('sug',x)},async delSuggestion(id){S('sug',L('sug',[]).filter(s=>s.id!==id))},
+  async reviews(){return L('rev',[])},async saveReview(uid,d){S('rev',[...L('rev',[]).filter(r=>r.uid!==uid),{id:uid,uid,...d}])},
+  async allPrivate(){return L('priv',[])},
+  online(f){f(1)}};
+}
+async function fireBackend(c){
+ const V='https://www.gstatic.com/firebasejs/10.12.2/';
+ await loadJS(V+'firebase-app-compat.js');await Promise.all(['auth','firestore','database'].concat(window.RECAPTCHA_KEY?['app-check']:[]).map(m=>loadJS(V+'firebase-'+m+'-compat.js')));
+ firebase.initializeApp(c);if(window.RECAPTCHA_KEY){try{firebase.appCheck().activate(window.RECAPTCHA_KEY,true)}catch(e){}}const auth=firebase.auth(),fs=firebase.firestore(),rt=firebase.database(),FV=firebase.firestore.FieldValue;
+ const snap=q=>q.get().then(s=>s.docs.map(d=>({id:d.id,...d.data()})));
+ return {live:true,
+  onAuth(f){auth.onAuthStateChanged(async u=>{if(!u)return f(null);let p={};try{const d=await fs.doc('users/'+u.uid).get();p=d.data()||{}}catch(e){}let bl=false;try{bl=(await fs.doc('blocked/'+u.uid).get()).exists}catch(e){}if(bl){await auth.signOut();alertMsg('आपका खाता रोक दिया गया है। संपर्क: SRK Sir Geography Telegram');return f(null)}f({uid:u.uid,email:u.email,name:p.name||u.email.split('@')[0],exam:p.exam||''})})},
+  async signUp(email,pw,p){const r=await auth.createUserWithEmailAndPassword(email,pw);const uid=r.user.uid;
+   await fs.doc('users/'+uid).set({name:p.name,exam:p.exam});await fs.doc('private/'+uid).set({...p,email,joined:today(),ts:FV.serverTimestamp()})},
+  signIn:(e,p)=>auth.signInWithEmailAndPassword(e,p),signOut:()=>auth.signOut(),reset:e=>auth.sendPasswordResetEmail(e),
+  saveResult:r=>fs.collection('results').add({...r,ts:FV.serverTimestamp()}),
+  todayResults:()=>snap(fs.collection('results').where('date','==',today()).limit(500)),
+  myResults:uid=>snap(fs.collection('results').where('uid','==',uid).limit(500)),
+  answers:qid=>snap(fs.collection('answers').where('qid','==',qid).limit(200)),
+  addAnswer:a=>fs.collection('answers').add({...a,ts:FV.serverTimestamp()}),
+  like:(id,uid)=>fs.doc('answers/'+id).update({likes:FV.increment(1),likedBy:FV.arrayUnion(uid)}),
+  async pick(id){const r=fs.doc('answers/'+id);const d=await r.get();await r.update({pick:!d.data().pick})},
+  qbank:t=>snap(t==='सभी'?fs.collection('qbank').limit(600):fs.collection('qbank').where('t','==',t).limit(600)),
+  async addQs(qs){const b=fs.batch();qs.forEach(q=>b.set(fs.collection('qbank').doc(),{...q,rep:0,by:USER?USER.uid:'',ts:FV.serverTimestamp()}));b.set(fs.doc('meta/stats'),{qbank:FV.increment(qs.length)},{merge:true});await b.commit()},
+  async addPending(qs){const b=fs.batch();qs.forEach(q=>b.set(fs.collection('qpending').doc(),{...q,rep:0,by:USER?USER.uid:'',ts:FV.serverTimestamp()}));await b.commit()},
+  pending:()=>snap(fs.collection('qpending').limit(400)),
+  async approve(list){const b=fs.batch();list.forEach(q=>{const{id,by,ts,...rest}=q;b.set(fs.collection('qbank').doc(),{...rest,rep:0,ts:FV.serverTimestamp()});b.delete(fs.doc('qpending/'+id))});b.set(fs.doc('meta/stats'),{qbank:FV.increment(list.length)},{merge:true});await b.commit()},
+  async reject(list){const b=fs.batch();list.forEach(q=>b.delete(fs.doc('qpending/'+q.id)));await b.commit()},
+  block:uid=>fs.doc('blocked/'+uid).set({ts:FV.serverTimestamp()}),unblock:uid=>fs.doc('blocked/'+uid).delete(),
+  blockedList:()=>snap(fs.collection('blocked').limit(2000)),
+  delResult:id=>fs.doc('results/'+id).delete(),
+  copyCount:uid=>fs.doc('usage/'+uid+'_'+today()).get().then(d=>d.exists?(d.data().n||0):0),
+  async useCopy(uid){const r=fs.doc('usage/'+uid+'_'+today());const d=await r.get();if(d.exists)await r.update({n:(d.data().n||0)+1});else await r.set({uid,date:today(),n:1})},
+  notices:()=>snap(fs.collection('notices').orderBy('ts','desc').limit(10)),addNotice:d=>fs.collection('notices').add({...d,ts:FV.serverTimestamp()}),delNotice:id=>fs.doc('notices/'+id).delete(),
+  report:id=>fs.doc('qbank/'+id).update({rep:FV.increment(1)}),
+  async delQ(id){await fs.doc('qbank/'+id).delete();await fs.doc('meta/stats').set({qbank:FV.increment(-1)},{merge:true})},
+  stats:()=>fs.doc('meta/stats').get().then(d=>d.data()||{}),
+  getModel:qid=>fs.doc('model/'+qid).get().then(d=>d.exists?d.data():null),setModel:(qid,text,by)=>fs.doc('model/'+qid).set({text,by:by||'admin'}),
+  suggestions:()=>snap(fs.collection('suggest').limit(500)),addSuggestion:s=>fs.collection('suggest').add({...s,ts:FV.serverTimestamp()}),setSuggestion:(id,d)=>fs.doc('suggest/'+id).update(d),delSuggestion:id=>fs.doc('suggest/'+id).delete(),
+  reviews:()=>snap(fs.collection('reviews').limit(300)),saveReview:(uid,d)=>fs.doc('reviews/'+uid).set({...d,uid,ts:FV.serverTimestamp()}),
+  allPrivate:()=>snap(fs.collection('private').limit(10000)),
+  online(f){const me=rt.ref('online').push();rt.ref('.info/connected').on('value',s=>{if(s.val()){me.onDisconnect().remove();me.set(true)}});rt.ref('online').on('value',s=>f(s.numChildren()))}};
+}
+
+/* ====== पोर्टल के अंदर पेज खोलना ====== */
+function openIn(url,title){if(!/^https:\/\//.test(url))return;const u=/\.pdf($|\?)/i.test(url)?'https://docs.google.com/viewer?embedded=true&url='+encodeURIComponent(url):url;
+ $('vTitle').textContent=title||url.replace('https://','');$('vOut').href=url;$('vFrame').src=u;$('viewer').classList.add('on')}
+$('vClose').addEventListener('click',()=>{$('viewer').classList.remove('on');$('vFrame').src='about:blank'});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="https://"]');if(!a||a.id==='vOut'||/t\.me|wa\.me|whatsapp/.test(a.href))return;e.preventDefault();openIn(a.href,a.dataset.title||a.textContent.trim().slice(0,80))});
+
+/* ====== नेविगेशन ====== */
+const VIEWS=[['home','होम'],['library','NCERT व सामग्री'],['mcq','MCQ टेस्ट'],['toppers','आज के टॉपर'],['answer','उत्तर लेखन'],['copy','कॉपी जाँच'],['sahayak','SRK सहायक'],['progress','मेरी प्रगति'],['syllabus','सिलेबस व पैटर्न'],['pyq','PYQ'],['suggest','SRK Sir का सुझाव'],['current','करेंट अफेयर्स'],['reviews','समीक्षा']];
+function navR(){$('nav').innerHTML=VIEWS.concat(isAdmin()?[['admin','एडमिन']]:[]).map(([k,l])=>`<a href="#${k}" data-v="${k}">${l}</a>`).join('');markNav()}
+function markNav(){const v=location.hash.slice(1)||'home';document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v))}
+let mBegun=false;
+function route(){let v=location.hash.slice(1)||'home';if(!$('v-'+v))v='home';document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));markNav();window.scrollTo(0,0);if(!B)return;
+ if(v==='mcq'&&!mBegun){mBegun=true;mSetup()}if(v==='toppers'||v==='home')loadToppers();if(v==='home'){loadStats();loadNotices()}if(v==='current')loadCA();if(v==='pyq')loadPYQ();if(v==='suggest')loadSuggest();if(v==='answer')aRender();
+ if(v==='progress')loadProgress();if(v==='reviews')loadReviews();if(v==='admin')loadAdmin()}
+addEventListener('hashchange',route);
+
+/* ====== लॉगिन ====== */
+$('dExam').innerHTML=EXAMS.map(e=>`<option value="${esc(e)}">${esc(e)}</option>`).join('');
+let signup=false;
+function dMode(s){signup=s;$('dNameWrap').hidden=!s;$('dTitle').textContent=s?'नया खाता बनाएँ':'लॉगिन करें';$('dGo').textContent=s?'खाता बनाएँ':'लॉगिन';$('dSwitch').textContent=s?'पहले से खाता है? लॉगिन':'नया खाता बनाएँ';$('dMsg').textContent=''}
+function openAuth(s){dMode(!!s);try{$('dlg').showModal()}catch(e){$('dlg').setAttribute('open','')}}
+$('authBtn').addEventListener('click',async()=>{if(USER){await B.signOut()}else openAuth(false)});
+$('dSwitch').addEventListener('click',()=>dMode(!signup));$('dClose').addEventListener('click',()=>$('dlg').close());
+$('dReset').addEventListener('click',async()=>{const e=$('dEmail').value.trim();if(!e){$('dMsg').textContent='पहले ईमेल लिखें';return}try{await B.reset(e);$('dMsg').textContent='पासवर्ड बदलने का लिंक ईमेल पर भेजा गया'}catch(x){$('dMsg').textContent=x.message}});
+$('authForm').addEventListener('submit',async e=>{e.preventDefault();const em=$('dEmail').value.trim(),pw=$('dPass').value,M=s=>$('dMsg').textContent=s;
+ let p=null;if(signup){p={name:$('dName').value.trim().slice(0,40),mobile:$('dMobile').value.trim(),city:$('dCity').value.trim().slice(0,40),exam:$('dExam').value};
+  if(!p.name)return M('नाम लिखें');if(!/^[6-9]\d{9}$/.test(p.mobile))return M('सही 10 अंकों का मोबाइल नंबर लिखें');if(!$('dOk').checked)return M('सहमति पर टिक करें')}
+ if(pw.length<6)return M('पासवर्ड कम से कम 6 अक्षर');M('कृपया प्रतीक्षा करें…');
+ try{if(signup)await B.signUp(em,pw,p);else await B.signIn(em,pw);$('dlg').close()}
+ catch(x){const m=String(x.code||x.message);M(m.includes('email-already')?'यह ईमेल पहले से पंजीकृत है — लॉगिन करें':m.includes('invalid')||m.includes('wrong')?'ईमेल या पासवर्ड गलत है':m.includes('weak')?'पासवर्ड कमज़ोर है':x.message)}});
+function onUser(u){USER=u;$('authBtn').textContent=u?('लॉगआउट ('+(u.name||'').split(' ')[0]+')'):'लॉगिन';navR();if(location.hash==='#mcq'&&!mt)mSetup();if(location.hash==='#answer')aRender()}
+
+/* ====== सामग्री ====== */
+const LT=['NCERT',...FREE.map(f=>f[0])];let lt='NCERT';
+function lib(){$('libTabs').innerHTML=LT.map(t=>`<button class="btn ${t===lt?'gold':'alt'}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+ if(lt==='NCERT')$('libBody').innerHTML=`<p><a class="btn" href="${NC}" data-title="NCERT पुस्तकें">NCERT की सभी पुस्तकें खोलें (हिंदी व अंग्रेज़ी)</a> <a class="btn alt" href="https://epathshala.nic.in" data-title="ई-पाठशाला">ई-पाठशाला</a></p><div class="grid">`+NCERT.map(([s,bs])=>`<div class="card"><h3>${esc(s)}</h3>${bs.map(([c,b])=>`<p style="margin:.35em 0"><span class="tag g">कक्षा ${esc(c)}</span><a href="${NC}" data-title="NCERT — ${esc(bi(b))}">${esc(bi(b))}</a></p>`).join('')}</div>`).join('')+'</div>';
+ else{const f=FREE.find(x=>x[0]===lt);$('libBody').innerHTML='<div class="grid">'+f[1].map(([t,u])=>`<a class="card" href="${esc(u)}" data-title="${esc(t)}" style="text-decoration:none;color:inherit"><h3>${esc(t)}</h3><small>${esc(u.replace('https://',''))}</small></a>`).join('')+'</div>'}}
+$('libTabs').addEventListener('click',e=>{const t=e.target.dataset.t;if(t){lt=t;lib()}});
+
+/* ====== MCQ ====== */
+const MINQ=25;
+const MARK={'UPSC (+2, −0.66)':[2,2/3],'MPPSC 2026 (+3, −1)':[3,1]};
+const cfg=Object.assign({mode:'total',min:30,sec:72,n:MINQ,shuf:true,topic:'सभी',mark:'UPSC (+2, −0.66)'},st.get('mcfg',{}));if(!MARK[cfg.mark])cfg.mark='UPSC (+2, −0.66)';if(cfg.n<MINQ)cfg.n=MINQ;
+let curT='सभी',Q=[],mi=0,score=0,right=0,wrong=0,left=0,mt=null,answered=false,t0=0,REV=false;
+const WR=()=>st.get('wrong',[]);
+const pool=async t=>{let bank=[];try{bank=await B.qbank(t)}catch(e){}return MCQ.filter(m=>t==='सभी'||m.t===t).concat(bank.filter(q=>(q.rep||0)<3))};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+async function mSetup(){clearInterval(mt);mt=null;$('mTimer').textContent='--:--';$('mProg').textContent='टेस्ट सेटिंग चुनें';const wn=WR().length;
+ $('mBox').innerHTML=`<h3>अपना टेस्ट सेट करें</h3>
+ <label class="f" for="mT">विषय</label><select id="mT">${['सभी',...TOPICS].map(t=>`<option value="${esc(t)}" ${t===cfg.topic?'selected':''}>${esc(t)}</option>`).join('')}</select>
+ <p class="note" id="mAvail">उपलब्ध प्रश्न गिने जा रहे हैं…</p>
+ <label class="f" for="mK">अंकन पद्धति</label><select id="mK">${Object.keys(MARK).map(k=>`<option value="${k}" ${k===cfg.mark?'selected':''}>${k}</option>`).join('')}</select>
+ <label class="f" for="mN">कितने प्रश्न? (कम से कम ${MINQ})</label><input type="text" inputmode="numeric" id="mN" value="${cfg.n}">
+ <p class="f">टाइमर</p>
+ <label class="pick"><input type="radio" name="mm" value="total" ${cfg.mode==='total'?'checked':''}><span>पूरे टेस्ट का समय <input type="text" inputmode="numeric" id="mMin" value="${cfg.min}" style="width:76px;display:inline-block;padding:5px"> मिनट</span></label>
+ <label class="pick"><input type="radio" name="mm" value="per" ${cfg.mode==='per'?'checked':''}><span>हर प्रश्न <input type="text" inputmode="numeric" id="mSec" value="${cfg.sec}" style="width:76px;display:inline-block;padding:5px"> सेकंड <small>(UPSC ≈ 72)</small></span></label>
+ <label class="pick"><input type="radio" name="mm" value="none" ${cfg.mode==='none'?'checked':''}><span>बिना टाइमर</span></label>
+ <label class="pick"><input type="checkbox" id="mShuf" ${cfg.shuf?'checked':''}><span>हर बार अलग क्रम</span></label>
+ <p class="note">${USER?'आप '+esc(USER.name)+' के रूप में टेस्ट दे रहे हैं — स्कोर टॉपर सूची में जाएगा।':'लॉगिन नहीं है — अभ्यास होगा, पर नाम टॉपर सूची में नहीं आएगा।'}</p>
+ <div class="card" style="margin:12px 0;border-color:#c9a24a"><b>नए प्रश्न तुरंत बनवाएँ</b>
+ <label class="f" for="gT">किसी भी टॉपिक पर (जैसे: "भारत की मृदाएँ", "73वाँ संशोधन", "नर्मदा घाटी")</label><input type="text" id="gT" maxlength="200" placeholder="खाली छोड़ें तो ऊपर चुना विषय">
+ <label class="f" for="gN">कितने प्रश्न? (${MINQ}–${window.MAX_GEN||100})</label><input type="text" inputmode="numeric" id="gN" value="${MINQ}">
+ <p class="note">${window.AUTO_ADD||isAdmin()?'बनते ही ये प्रश्न सबके प्रश्न बैंक में जुड़ जाएँगे।':'ये प्रश्न SRK Sir की स्वीकृति के बाद सबके बैंक में जुड़ेंगे।'}</p></div>
+ <div class="row"><button class="btn gold" id="mGo">टेस्ट शुरू करें</button><button class="btn alt" id="mGen">नए प्रश्न बनाकर टेस्ट दें</button>${wn?`<button class="btn alt" id="mRev">गलत प्रश्नों का रिवीज़न (${wn})</button>`:''}${USER?'':'<button class="btn alt" id="mLogin">लॉगिन करें</button>'}</div><p class="note" id="mMsg"></p>`;
+ const upd=async()=>{const p=await pool($('mT').value);$('mAvail').textContent=`इस विषय में उपलब्ध प्रश्न: ${p.length}`+(p.length<MINQ?` — ${MINQ} पूरे करने के लिए नए प्रश्न अपने-आप बन जाएँगे`:'')};$('mT').addEventListener('change',upd);upd()}
+const num=(id,d,lo,hi)=>{const v=parseInt($(id).value,10);return isNaN(v)?d:Math.min(hi,Math.max(lo,v))};
+function readCfg(){cfg.topic=$('mT').value;cfg.mark=$('mK').value;cfg.n=num('mN',MINQ,MINQ,200);cfg.min=num('mMin',30,1,300);cfg.sec=num('mSec',72,10,600);cfg.mode=(document.querySelector('input[name=mm]:checked')||{}).value||'total';cfg.shuf=$('mShuf').checked;st.set('mcfg',cfg)}
+function tick(){left--;$('mTimer').textContent=fmt(left);if(left<=0){if(cfg.mode==='per'){if(!answered)mi++;mRender()}else mEnd()}}
+async function makeNew(t,n,prog){n=Math.min(Math.max(n||MINQ,1),window.MAX_GEN||100);
+ const day='gen_'+today(),used=st.get(day,0);if(!isAdmin()&&used+n>300)throw new Error('आज के नए प्रश्नों की सीमा (300) पूरी — कल फिर बनाएँ');
+ let all=[];for(let k=0;k<n;k+=25){const m=Math.min(25,n-k);prog&&prog(`नए प्रश्न बन रहे हैं… ${all.length}/${n}`);try{all=all.concat(await genMCQ(t,m))}catch(x){if(!all.length)throw x;break}}
+ if(!all.length)throw new Error('प्रश्न नहीं बन सके, दोबारा कोशिश करें');st.set(day,used+all.length);
+ try{if(isAdmin()||window.AUTO_ADD)await B.addQs(all);else await B.addPending(all)}catch(x){}return all}
+async function mStart(given,rev){REV=!!rev;$('mProg').textContent='प्रश्न तैयार हो रहे हैं…';
+ if(given){Q=given.slice();curT=rev?'रिवीज़न':(given[0]&&given[0].t)||cfg.topic}
+ else{curT=cfg.topic;let p=await pool(cfg.topic);
+  if(p.length<MINQ&&window.GEMINI_KEY){$('mMsg')&&($('mMsg').textContent='प्रश्न कम हैं — नए प्रश्न बन रहे हैं… (30–60 सेकंड)');try{const t=cfg.topic==='सभी'?TOPICS[Math.floor(Math.random()*TOPICS.length)]:cfg.topic;p=p.concat(await makeNew(t))}catch(x){}}
+  Q=(cfg.shuf?shuffle(p.slice()):p).slice(0,cfg.n)}
+ if(!Q.length){$('mMsg').textContent='इस विषय में अभी प्रश्न नहीं हैं।';$('mProg').textContent='';return}
+ mi=0;score=0;right=0;wrong=0;t0=Date.now();clearInterval(mt);mt=null;
+ if(cfg.mode==='total'){left=given?Q.length*72:cfg.min*60;$('mTimer').textContent=fmt(left);mt=setInterval(tick,1000)}else if(cfg.mode==='none')$('mTimer').textContent='∞';mRender()}
+function mRender(){if(mi>=Q.length)return mEnd();const m=Q[mi];answered=false;$('mProg').textContent=`प्रश्न ${mi+1}/${Q.length} · ${m.t}`;
+ if(cfg.mode==='per'){clearInterval(mt);left=cfg.sec;$('mTimer').textContent=fmt(left);mt=setInterval(tick,1000)}
+ const bx=MCQ.indexOf(m),me=EN&&bx>=0?MCQ_EN[bx]:null;const qa=EN&&m.e?m.e:m.h,qb=EN&&m.e?m.h:m.e;
+ $('mBox').innerHTML=`${m.src==='ai'?'<span class="tag">स्वचालित रूप से बना प्रश्न</span>':''}<h3 data-nt>${esc(qa)}</h3><p class="note" data-nt>${esc(qb)}</p>${m.o.map((o,i)=>`<button class="opt" data-i="${i}" data-nt>${'ABCD'[i]}. ${esc(me?me[0][i]:bi(o))}</button>`).join('')}<div id="mExp"></div><div class="row" style="margin-top:10px"><button class="btn alt" id="mSkip">छोड़ें</button>${m.id?'<button class="btn alt" id="mRep" style="font-size:14px">प्रश्न में गलती? रिपोर्ट करें</button>':''}${m.id&&isAdmin()?'<button class="btn alt" id="mDel" style="font-size:14px">हटाएँ (एडमिन)</button>':''}</div>`}
+async function mEnd(){clearInterval(mt);mt=null;const s=Math.round(score*100)/100,secs=Math.round((Date.now()-t0)/1000);$('mProg').textContent='टेस्ट पूरा';
+ $('mBox').innerHTML=`<p class="big">${s}</p><p>${right} सही · ${wrong} गलत · ${Q.length-right-wrong} छोड़े · समय ${fmt(secs)} (अधिकतम ${Q.length*MARK[cfg.mark][0]} · ${esc(cfg.mark)})</p><p class="note" id="mSave"></p><div class="row"><button class="btn gold" id="mAgain">नया टेस्ट</button><button class="btn alt" id="mSet">सेटिंग बदलें</button><a class="btn alt" href="#toppers">आज के टॉपर</a></div>`;
+ if(REV){$('mSave').textContent='रिवीज़न का स्कोर टॉपर सूची में नहीं जुड़ता।';return}
+ if(USER&&Q.length>=MINQ){try{await B.saveResult({uid:USER.uid,name:USER.name,exam:USER.exam,topic:curT,score:s,max:Q.length*MARK[cfg.mark][0],total:Q.length,correct:right,secs,date:today()});$('mSave').textContent='आपका स्कोर आज की टॉपर सूची में जुड़ गया।'}catch(e){$('mSave').textContent='स्कोर सेव नहीं हो सका: '+e.message}}
+ else $('mSave').textContent=USER?`टॉपर सूची के लिए कम से कम ${MINQ} प्रश्न का टेस्ट ज़रूरी है।`:'लॉगिन करके टेस्ट देंगे तो आपका नाम टॉपर सूची में आएगा।'}
+function keepWrong(m,ok){let w=WR();const k=m.h;w=w.filter(x=>x.h!==k);if(!ok)w.unshift({t:m.t,h:m.h,e:m.e,o:m.o,a:m.a,x:m.x});st.set('wrong',w.slice(0,300))}
+$('mBox').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='mGo'){readCfg();return mStart()}if(b.id==='mLogin')return openAuth(false);if(b.id==='mSet')return mSetup();if(b.id==='mAgain')return mStart();
+ if(b.id==='mRev'){readCfg();return mStart(shuffle(WR().slice()).slice(0,100),true)}
+ if(b.id==='mGen'){readCfg();if(!USER){$('mMsg').textContent='नए प्रश्न बनाने के लिए लॉगिन करें';return openAuth(false)}const t=$('gT').value.trim()||(cfg.topic==='सभी'?TOPICS[Math.floor(Math.random()*(TOPICS.length-1))]:cfg.topic);const n=num('gN',MINQ,MINQ,window.MAX_GEN||100);b.disabled=true;$('mMsg').textContent=`"${t}" के ${n} नए प्रश्न बन रहे हैं… (हर 25 प्रश्न पर 30–60 सेकंड)`;
+  try{return mStart(await makeNew(t,n,s=>$('mMsg').textContent=s))}catch(x){$('mMsg').textContent=x.message;b.disabled=false}return}
+ if(b.id==='mRep'){try{await B.report(Q[mi].id);b.textContent='रिपोर्ट हो गया — धन्यवाद';b.disabled=true}catch(x){b.textContent='रिपोर्ट के लिए लॉगिन करें'}return}
+ if(b.id==='mDel'){try{await B.delQ(Q[mi].id);b.textContent='हटा दिया'}catch(x){b.textContent=x.message}return}
+ if(b.id==='mSkip'||b.id==='mNext'){mi++;return mRender()}
+ if(b.dataset.i!==undefined&&!answered){answered=true;if(cfg.mode==='per'){clearInterval(mt);mt=null}const m=Q[mi],i=+b.dataset.i,ok=i===m.a;keepWrong(m,ok);
+  const[P,N]=MARK[cfg.mark];if(ok){score+=P;right++}else{score-=N;wrong++;b.classList.add('bad')}
+  $('mBox').querySelectorAll('.opt')[m.a].classList.add('ok');const bx=MCQ.indexOf(m);$('mExp').innerHTML=`<p><b>${ok?'सही!':'गलत।'}</b> <span data-nt>${esc(EN?(bx>=0?MCQ_EN[bx][1]:(m.xe||m.x)):m.x)}</span></p>`;$('mSkip').outerHTML='<button class="btn" id="mNext">अगला →</button>'}});
+
+/* ====== आज के टॉपर व आँकड़े ====== */
+let tTopic='सभी',RES=[];const pct=r=>Math.round(r.score/(r.max||r.total*2)*1000)/10;
+async function loadStats(){try{const s=await B.stats();$('sBank').textContent=(MCQ.length+(s.qbank||0)).toLocaleString('hi-IN')}catch(e){$('sBank').textContent=MCQ.length}}
+async function loadToppers(){$('tDate').textContent='तारीख: '+new Date().toLocaleDateString(LOC(),{timeZone:'Asia/Kolkata',day:'numeric',month:'long',year:'numeric'})+' · हर दिन रात 12 बजे नई सूची';
+ try{RES=await B.todayResults()}catch(e){RES=[]}const best=RES.reduce((m,r)=>Math.max(m,pct(r)),-Infinity);$('sTop').textContent=RES.length?best+'%':'–';$('sCount').textContent=RES.length;renderTop()}
+function renderTop(){const tops=['सभी',...new Set(RES.map(r=>r.topic))];$('tTabs').innerHTML=tops.map(t=>`<button class="btn ${t===tTopic?'gold':'alt'}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+ const by={};RES.filter(r=>tTopic==='सभी'||r.topic===tTopic).forEach(r=>{const b=by[r.uid];if(!b||pct(r)>pct(b)||(pct(r)===pct(b)&&r.secs<b.secs))by[r.uid]=r});
+ const list=Object.values(by).sort((a,b)=>pct(b)-pct(a)||a.secs-b.secs).slice(0,20);
+ $('tBody').innerHTML=list.length?list.map((r,i)=>`<tr><td class="rank">${i+1}</td><td><b>${esc(r.name)}</b></td><td>${esc(r.exam)}</td><td class="n"><b>${pct(r)}%</b><br><small>${esc(r.score)}/${esc(r.max||r.total*2)}</small></td><td class="n">${esc(r.correct)}/${esc(r.total)}</td><td class="n">${fmt(r.secs)}${isAdmin()?` <button class="btn alt" style="font-size:13px;min-height:32px;padding:2px 8px" data-dr="${esc(r.id)}">हटाएँ</button>`:''}</td></tr>`).join(''):'<tr><td colspan="6">आज अभी किसी ने टेस्ट नहीं दिया — <a href="#mcq">पहले टॉपर बनिए!</a></td></tr>'}
+$('tTabs').addEventListener('click',e=>{const t=e.target.dataset.t;if(t){tTopic=t;renderTop()}});
+$('tBody').addEventListener('click',async e=>{const id=e.target.dataset&&e.target.dataset.dr;if(id&&isAdmin()){try{await B.delResult(id);loadToppers()}catch(x){alertMsg(x.message)}}});
+
+/* ====== उत्तर लेखन ====== */
+let ai=0,at=null,aleft=0;
+const lim=()=>ANS[ai][1].includes('250')?250:150;
+async function aRender(){const[id0,tg,q0]=ANS[ai];const id=EN?id0+'_en':id0,q=EN?(ANS_EN[id0]||q0):q0;$('aTag').textContent=T(tg);$('aQ').textContent=q;aleft=lim()===250?660:420;$('aTimer').textContent=fmt(aleft);clearInterval(at);at=null;$('aText').value=st.get('ans_'+id0,'');$('aMsg').textContent='';$('aEvalBox').hidden=true;count();
+ $('aModelEdit').hidden=!isAdmin();let m=null;try{m=await B.getModel(id)}catch(e){}
+ if(m&&m.text){$('aModel').innerHTML=(m.by==='admin'?'<span class="tag g">SRK Sir द्वारा स्वीकृत</span>':'<span class="tag">स्वचालित आदर्श उत्तर — SRK Sir की जाँच बाकी</span>')+md(m.text);$('aModelText').value=m.text}
+ else{$('aModel').innerHTML='<p class="note">आदर्श उत्तर देखने के लिए नीचे बटन दबाएँ — एक बार बना उत्तर सबके लिए स्थायी रूप से सहेजा जाता है।</p><button class="btn alt" id="aModelGen">आदर्श उत्तर देखें</button>';$('aModelText').value='';const g=$('aModelGen');g.onclick=()=>genModel(id,q)}
+ loadAnswers()}
+async function genModel(id,q){if(!USER){alertMsg('लॉगिन करें');return openAuth(false)}$('aModel').innerHTML='<p class="note">आदर्श उत्तर तैयार हो रहा है…</p>';
+ try{const t=await gem([{role:'user',parts:[{text:(EN?'Write the answer entirely in English. ':'')+`UPSC/MPPSC मुख्य परीक्षा का प्रश्न: "${q}" (शब्द सीमा ${lim()})। एक संतुलित आदर्श उत्तर हिंदी में लिखिए: 2 पंक्ति की भूमिका, उपशीर्षकों सहित मुख्य भाग (आयाम, उदाहरण, तथ्य/आँकड़े जहाँ पक्के हों, दोनों पक्ष), जहाँ उपयुक्त हो आरेख/मानचित्र का सुझाव (भारत के मानचित्र में आधिकारिक सीमा), और समाधानमुखी निष्कर्ष। शब्द सीमा का पालन करें।`}]}]);
+  try{await B.setModel(id,t,'auto')}catch(x){}aRender()}catch(x){$('aModel').innerHTML='<p class="note">'+esc(x.message)+'</p>'}}
+function count(){const n=$('aText').value.trim().split(/\s+/).filter(Boolean).length;$('aCount').textContent=`${n} / ${lim()} शब्द`;$('aCount').style.color=n>lim()?'var(--bad)':''}
+async function loadAnswers(){const qid=ANS[ai][0];let L=[];try{L=await B.answers(qid)}catch(e){}
+ L.sort((a,b)=>(b.pick?1:0)-(a.pick?1:0)||b.likes-a.likes);const adm=isAdmin();
+ $('aList').innerHTML=L.length?L.slice(0,30).map((a,i)=>`<div class="card ans ${a.pick?'best':''}" style="margin-bottom:12px">${a.pick?'<span class="tag g">⭐ SRK Sir की पसंद</span>':''}${i===0&&!a.pick&&a.likes>0?'<span class="tag g">सबसे पसंदीदा</span>':''}<b>${esc(a.name)}</b> <small>· ${esc(a.exam)}</small><p>${esc(a.text)}</p><div class="row"><button class="btn alt" data-like="${esc(a.id)}" ${USER&&(a.likedBy||[]).includes(USER.uid)?'disabled':''}>👍 ${esc(a.likes)}</button>${adm?`<button class="btn alt" data-pick="${esc(a.id)}">${a.pick?'पसंद हटाएँ':'⭐ सर की पसंद'}</button>`:''}</div></div>`).join(''):'<p class="note">इस प्रश्न पर अभी कोई उत्तर नहीं — पहला उत्तर आप लिखिए।</p>'}
+$('aList').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(!USER)return openAuth(false);
+ try{if(b.dataset.like){b.disabled=true;await B.like(b.dataset.like,USER.uid)}else if(b.dataset.pick)await B.pick(b.dataset.pick);loadAnswers()}catch(x){$('aMsg').textContent='नहीं हो सका: '+x.message}});
+$('aText').addEventListener('input',()=>{st.set('ans_'+ANS[ai][0],$('aText').value);count()});
+$('aNext').addEventListener('click',()=>{ai=(ai+1)%ANS.length;aRender()});$('aPrev').addEventListener('click',()=>{ai=(ai+ANS.length-1)%ANS.length;aRender()});
+$('aTimeBtn').addEventListener('click',()=>{if(at){clearInterval(at);at=null;return}at=setInterval(()=>{aleft--;$('aTimer').textContent=aleft>0?fmt(aleft):'समय पूरा';if(aleft<=0){clearInterval(at);at=null}},1000)});
+$('aSubmit').addEventListener('click',async()=>{if(!USER)return openAuth(false);const t=$('aText').value.trim();if(t.split(/\s+/).length<30){$('aMsg').textContent='कम से कम 30 शब्द लिखें';return}
+ try{await B.addAnswer({qid:ANS[ai][0],uid:USER.uid,name:USER.name,exam:USER.exam,text:t.slice(0,5000),likes:0,likedBy:[],pick:false});$('aMsg').textContent='उत्तर जमा हो गया — अब सब इसे देख सकते हैं।';loadAnswers()}catch(x){$('aMsg').textContent='जमा नहीं हो सका: '+x.message}});
+$('aEval').addEventListener('click',async()=>{if(!USER){alertMsg('जाँच के लिए लॉगिन करें');return openAuth(false)}const t=$('aText').value.trim();if(t.split(/\s+/).length<30){$('aMsg').textContent='जाँच के लिए कम से कम 30 शब्द लिखें';return}
+ $('aEvalBox').hidden=false;$('aEvalOut').innerHTML='<p class="note">उत्तर जाँचा जा रहा है… (20–40 सेकंड)</p>';
+ const p=`प्रश्न: ${ANS[ai][2]}\nशब्द सीमा: ${lim()}\n\nविद्यार्थी का उत्तर:\n${t.slice(0,5000)}\n\nUPSC/MPPSC मुख्य परीक्षा के अनुभवी परीक्षक की तरह जाँचिए और हिंदी में संक्षेप में लिखिए:\n1. अंक (10 में से) व एक पंक्ति में कारण\n2. भूमिका — क्या ठीक, क्या सुधारें\n3. मुख्य भाग — कौन-से ज़रूरी बिंदु/आयाम/उदाहरण छूटे\n4. निष्कर्ष\n5. भाषा व प्रस्तुति (शब्द सीमा, आरेख/मानचित्र की संभावना)\n6. सुधार के 3 ठोस सुझाव\n7. आदर्श उत्तर का ढाँचा (केवल बिंदुओं में)`;
+ try{$('aEvalOut').innerHTML=md(await gem([{role:'user',parts:[{text:p}]}]))}catch(x){$('aEvalOut').innerHTML='<p class="note">'+esc(x.message)+'</p>'}});
+$('aModelSave').addEventListener('click',async()=>{try{await B.setModel(ANS[ai][0],$('aModelText').value.trim(),'admin');$('aMsg').textContent='आदर्श उत्तर स्वीकृत व सेव हुआ';aRender()}catch(x){$('aMsg').textContent=x.message}});
+
+/* ====== SRK सहायक ====== */
+const HIST=[];let GENQ=null;
+$('chat').addEventListener('click',e=>{if(e.target.id==='chatTest'&&GENQ){location.hash='#mcq';mBegun=true;setTimeout(()=>mStart(GENQ),50)}});const SUG=['भारत की मृदाओं पर 30 नए प्रश्न चाहिए','मानसून की उत्पत्ति के सिद्धांत समझाइए','संघवाद पर 150 शब्द का उत्तर-ढाँचा बनाइए','मध्यप्रदेश की प्रमुख जनजातियाँ','GDP और GNP में अंतर','प्लेट विवर्तनिकी आसान भाषा में'];
+function chatAdd(role,html){const d=document.createElement('div');d.className='msg '+(role==='user'?'u':'b');d.innerHTML=(role==='user'?'':'<div class="who"><img src="logo.jpg" alt="">SRK Sir सहायक</div>')+html;$('chat').appendChild(d);$('chat').scrollTop=1e9;return d}
+$('chatSug').innerHTML=SUG.map(s=>`<button class="btn alt" style="font-size:14px" data-s="${esc(s)}">${esc(s)}</button>`).join('');
+$('chatSug').addEventListener('click',e=>{const s=e.target.dataset.s;if(s){$('chatIn').value=s;$('chatForm').requestSubmit()}});
+chatAdd('model','नमस्ते! मैं SRK Sir पोर्टल का सहायक हूँ। सिविल सेवा से जुड़ा कोई भी प्रश्न पूछिए।');
+$('chatForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('chatIn').value.trim();if(!q)return;if(!USER){alertMsg('प्रश्न पूछने के लिए लॉगिन करें');return openAuth(false)}$('chatIn').value='';chatAdd('user',esc(q));HIST.push({role:'user',parts:[{text:q}]});
+ const want=/(प्रश्न|सवाल|mcq|questions?|क्विज़|quiz|टेस्ट|test)/i.test(q)&&/(चाहिए|बनाओ|बना दो|बनाइए|दो|दीजिए|दें|करवाओ|generate|make|want|give|need)/i.test(q);
+ if(want){const nm=q.match(/(\d{1,3})/);const n=Math.min(Math.max(nm?+nm[1]:MINQ,MINQ),window.MAX_GEN||100);HIST.pop();
+  const w2=chatAdd('model',`<span class="note">"${esc(q)}" पर ${n} नए प्रश्न बन रहे हैं…</span>`);
+  try{const qs=await makeNew(q,n,s=>{w2.querySelector('.note')&&(w2.querySelector('.note').textContent=s)});GENQ=qs;
+   w2.innerHTML='<div class="who"><img src="logo.jpg" alt="">SRK Sir सहायक</div>'+`<p>${qs.length} नए प्रश्न तैयार हैं${window.AUTO_ADD||isAdmin()?' और सबके प्रश्न बैंक में जुड़ गए':''}।</p><button class="btn gold" id="chatTest">अभी टेस्ट दें</button>`}
+  catch(x){w2.innerHTML='<div class="who"><img src="logo.jpg" alt="">SRK Sir सहायक</div><span class="note">'+esc(x.message)+'</span>'}return}
+ const w=chatAdd('model','<span class="note">सोच रहा हूँ…</span>');
+ try{const a=await gem(HIST.slice(-12));HIST.push({role:'model',parts:[{text:a}]});w.innerHTML='<div class="who"><img src="logo.jpg" alt="">SRK Sir सहायक</div><div class="ai-out">'+md(a)+'</div>'}
+ catch(x){HIST.pop();w.innerHTML='<div class="who"><img src="logo.jpg" alt="">SRK Sir सहायक</div><span class="note">'+esc(x.message)+'</span>'}});
+
+/* ====== मेरी प्रगति ====== */
+async function loadProgress(){if(USER){$('pId').innerHTML=`<p class="note">आपकी खाता ID: <code>${esc(USER.uid)}</code> <button class="btn alt" style="font-size:13px;min-height:32px;padding:2px 10px" id="pIdCopy">कॉपी</button></p>`;$('pIdCopy').onclick=async()=>{try{await navigator.clipboard.writeText(USER.uid);alertMsg('ID कॉपी हो गई')}catch(e){}}}else $('pId').innerHTML='';if(!USER){$('pBody').innerHTML='<div class="card"><p>अपनी प्रगति देखने के लिए लॉगिन करें।</p><button class="btn gold" id="pLogin">लॉगिन</button></div>';$('pLogin').onclick=()=>openAuth(false);return}
+ let R=[];try{R=await B.myResults(USER.uid)}catch(e){}if(!R.length){$('pBody').innerHTML='<p class="note">अभी कोई टेस्ट नहीं दिया। <a href="#mcq">पहला टेस्ट दें</a></p>';return}
+ const by={};R.forEach(r=>{const b=by[r.topic]||(by[r.topic]={c:0,t:0,n:0});b.c+=r.correct;b.t+=r.total;b.n++});
+ const rows=Object.entries(by).map(([t,b])=>({t,p:Math.round(b.c/b.t*100),n:b.n})).sort((a,b)=>a.p-b.p);
+ $('pBody').innerHTML=`<div class="kpi"><div class="card stat"><b>${R.length}</b><small>कुल टेस्ट</small></div><div class="card stat"><b>${Math.round(R.reduce((a,r)=>a+r.correct,0)/R.reduce((a,r)=>a+r.total,0)*100)}%</b><small>औसत सटीकता</small></div><div class="card stat"><b>${esc(rows[0].t)}</b><small>सबसे कमज़ोर विषय</small></div></div>`+
+ rows.map(r=>`<div class="card" style="margin-bottom:10px"><div class="row" style="justify-content:space-between"><b>${esc(r.t)}</b><span>${r.p}% सही · ${r.n} टेस्ट</span></div><div class="bar" style="margin-top:6px"><i style="width:${r.p}%"></i></div>${r.p<60?'<p class="note">इस विषय पर और अभ्यास करें — MCQ टेस्ट में इसे चुनें।</p>':''}</div>`).join('')}
+
+/* ====== सिलेबस, परीक्षा, करेंट अफेयर्स ====== */
+const done=st.get('syl',{});
+function syl(){$('sylGrid').innerHTML=Object.entries(SYL).map(([g,ts],gi)=>{if(EN){g=SYL_EN[g]||g;ts=SYLT_EN[gi]||ts}const n=ts.filter((_,i)=>done[gi+'-'+i]).length;return `<div class="card"><h3>${esc(g)}</h3><div class="bar"><i style="width:${n/ts.length*100}%"></i></div><small>${n}/${ts.length} पूरा</small>${ts.map((t,i)=>`<label class="pick"><input type="checkbox" data-k="${gi}-${i}" ${done[gi+'-'+i]?'checked':''}><span>${esc(t)}</span></label>`).join('')}</div>`}).join('')}
+$('sylGrid').addEventListener('change',e=>{const k=e.target.dataset.k;if(k){done[k]=e.target.checked;st.set('syl',done);syl()}});
+$('caSrc').innerHTML=CASRC.map(([t,u])=>`<p style="margin:.3em 0"><a href="${u}">${esc(t)}</a></p>`).join('');
+$('caNote').value=st.get('ca','');$('caNote').addEventListener('input',e=>st.set('ca',e.target.value));
+
+/* ====== समीक्षा ====== */
+const stars=n=>'★'.repeat(n)+'☆'.repeat(5-n);
+async function loadReviews(){let R=[];try{R=await B.reviews()}catch(e){}R.sort((a,b)=>(b.ts?.seconds||0)-(a.ts?.seconds||0));
+ $('rList').innerHTML=R.length?`<p class="note">औसत रेटिंग: <b>${(R.reduce((a,r)=>a+(+r.star||0),0)/R.length).toFixed(1)}</b> / 5 · ${R.length} समीक्षाएँ</p>`+R.slice(0,30).map(r=>`<div class="card" style="margin-bottom:10px"><span class="stars">${stars(+r.star||0)}</span> <b>${esc(r.name)}</b> <small>· ${esc(r.exam)}</small><p style="margin:.3em 0">${esc(r.text)}</p></div>`).join(''):'<p class="note">अभी कोई समीक्षा नहीं — पहली समीक्षा आप लिखिए।</p>'}
+$('rForm').addEventListener('submit',async e=>{e.preventDefault();if(!USER)return openAuth(false);const t=$('rText').value.trim();if(t.length<5){$('rMsg').textContent='थोड़ा लिखें';return}
+ try{await B.saveReview(USER.uid,{name:USER.name,exam:USER.exam,star:+$('rStar').value,text:t.slice(0,1000)});$('rMsg').textContent='धन्यवाद! आपकी समीक्षा जुड़ गई।';$('rText').value='';loadReviews()}catch(x){$('rMsg').textContent=x.message}});
+
+/* ====== एडमिन (केवल SRK Sir) ====== */
+let CSV='';
+async function loadAdmin(){if(!isAdmin()){$('adBody').innerHTML='<p class="note">यह पेज केवल SRK Sir के खाते से खुलता है।</p>';return}
+ $('adBody').innerHTML='<p class="note">डेटा लोड हो रहा है…</p>';let U=[],R=[],S={},PQ=[],BL=[];
+ try{[U,R,S,PQ,BL]=await Promise.all([B.allPrivate(),B.reviews(),B.stats(),B.pending(),B.blockedList()])}catch(x){$('adBody').innerHTML='<p class="note">'+esc(x.message)+'</p>';return}
+ const blk=new Set(BL.map(b=>b.id));
+ U.sort((a,b)=>String(b.joined).localeCompare(String(a.joined)));const td=U.filter(u=>u.joined===today()).length;const byEx={};U.forEach(u=>byEx[u.exam]=(byEx[u.exam]||0)+1);
+ const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';CSV='﻿'+['नाम,मोबाइल,ईमेल,तैयारी,शहर,जुड़ने की तिथि,स्थिति',...U.map(u=>[u.name,u.mobile,u.email,u.exam,u.city,u.joined,blk.has(u.id)?'रोका गया':'सक्रिय'].map(q).join(','))].join('\n');
+ $('adBody').innerHTML=`<div class="kpi"><div class="card stat"><b>${U.length}</b><small>कुल पंजीकृत विद्यार्थी</small></div><div class="card stat"><b>${td}</b><small>आज जुड़े</small></div><div class="card stat"><b>${R.length?(R.reduce((a,r)=>a+(+r.star||0),0)/R.length).toFixed(1):'–'}</b><small>औसत रेटिंग (${R.length})</small></div><div class="card stat"><b>${MCQ.length+(S.qbank||0)}</b><small>प्रश्न बैंक</small></div><div class="card stat"><b>${PQ.length}</b><small>स्वीकृति हेतु प्रश्न</small></div></div>
+ <p class="note">तैयारी के अनुसार: ${Object.entries(byEx).map(([k,v])=>esc(T(k))+' '+v).join(' · ')}</p>
+ <h3>विद्यार्थी</h3>
+ <div class="row" style="margin:10px 0"><button class="btn gold" id="adCsv">Excel (CSV) डाउनलोड</button><button class="btn alt" id="adCopy">सूची कॉपी करें</button><input type="text" id="adQ" placeholder="नाम / मोबाइल / शहर से खोजें" style="flex:1;min-width:200px"></div>
+ <div class="scroll"><table class="stack"><thead><tr><th>नाम</th><th>मोबाइल</th><th>ईमेल</th><th>तैयारी</th><th>शहर</th><th>तिथि</th><th>स्थिति</th></tr></thead><tbody id="adT"></tbody></table></div>
+ <h3 style="margin-top:24px">विद्यार्थियों द्वारा बनाए प्रश्न — स्वीकृति हेतु (${PQ.length})</h3>
+ <p class="note">ये प्रश्न आपकी स्वीकृति के बाद ही सबके प्रश्न बैंक में जुड़ते हैं।</p>
+ <div class="row" style="margin:8px 0"><button class="btn gold" id="adApp" ${PQ.length?'':'disabled'}>सभी स्वीकारें</button><button class="btn alt" id="adRej" ${PQ.length?'':'disabled'}>सभी हटाएँ</button></div>
+ <div id="adPQ">${PQ.slice(0,40).map(x=>`<div class="card" style="margin-bottom:8px"><span class="tag">${esc(x.t)}</span><b>${esc(x.h)}</b><p class="note" style="margin:.3em 0">सही: ${esc(x.o[x.a])} — ${esc(x.x)}</p><div class="row"><button class="btn alt" style="font-size:13px;min-height:34px" data-ap="${esc(x.id)}">स्वीकारें</button><button class="btn alt" style="font-size:13px;min-height:34px" data-rj="${esc(x.id)}">हटाएँ</button></div></div>`).join('')}</div>
+ <h3 style="margin-top:24px">प्रश्न बैंक बढ़ाएँ</h3><p class="note">किसी भी विषय के ${MINQ} नए प्रश्न बनाकर सीधे बैंक में जोड़ें (एक बार में एक विषय)।</p><div class="row" id="adGen">${TOPICS.map(t=>`<button class="btn alt" data-g="${esc(t)}">${esc(t)}</button>`).join('')}</div><p class="note" id="adMsg"></p>
+ <h3 style="margin-top:24px">सभी समीक्षाएँ</h3><div class="scroll"><table class="stack"><thead><tr><th>नाम</th><th>रेटिंग</th><th>समीक्षा</th></tr></thead><tbody>${R.map(r=>`<tr><td>${esc(r.name)}</td><td class="stars">${stars(+r.star||0)}</td><td>${esc(r.text)}</td></tr>`).join('')||'<tr><td colspan="3">अभी नहीं</td></tr>'}</tbody></table></div>
+ <p class="note" style="margin-top:18px">सूचना जोड़ने के लिए होम पेज पर जाएँ। संदिग्ध स्कोर "आज के टॉपर" में "हटाएँ" से हटाएँ।</p>`;
+ const draw=f=>{$('adT').innerHTML=U.filter(u=>!f||[u.name,u.mobile,u.city,u.email].join(' ').toLowerCase().includes(f)).slice(0,500).map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.mobile)}</td><td>${esc(u.email)}</td><td>${esc(T(u.exam))}</td><td>${esc(u.city)}</td><td>${esc(u.joined)}</td><td>${u.id===USER.uid?'एडमिन':`<button class="btn alt" style="font-size:13px;min-height:34px" data-bl="${esc(u.id)}" data-on="${blk.has(u.id)?1:0}">${blk.has(u.id)?'रोक हटाएँ':'रोकें'}</button>`}</td></tr>`).join('')||'<tr><td colspan="7">कोई विद्यार्थी नहीं</td></tr>'};draw('');
+ $('adQ').oninput=e=>draw(e.target.value.trim().toLowerCase());
+ $('adT').onclick=async e=>{const b=e.target.closest('button');if(!b||!b.dataset.bl)return;try{if(b.dataset.on==='1')await B.unblock(b.dataset.bl);else await B.block(b.dataset.bl);loadAdmin()}catch(x){alertMsg(x.message)}};
+ $('adCsv').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([CSV],{type:'text/csv'}));a.download='srk-students-'+today()+'.csv';document.body.appendChild(a);a.click();a.remove()}catch(e){alertMsg('डाउनलोड नहीं हुआ — "सूची कॉपी करें" दबाएँ')}};
+ $('adCopy').onclick=async()=>{try{await navigator.clipboard.writeText(CSV);$('adCopy').textContent='कॉपी हो गया ✓'}catch(e){$('adCopy').textContent='कॉपी नहीं हो सका'}};
+ const run=async(fn,list)=>{try{for(let i=0;i<list.length;i+=200)await fn(list.slice(i,i+200));loadAdmin()}catch(x){alertMsg(x.message)}};
+ $('adApp').onclick=()=>run(B.approve,PQ);$('adRej').onclick=()=>run(B.reject,PQ);
+ $('adPQ').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=PQ.find(p=>p.id===(b.dataset.ap||b.dataset.rj));if(x)run(b.dataset.ap?B.approve:B.reject,[x])};
+ $('adGen').onclick=async e=>{const t=e.target.dataset.g;if(!t)return;e.target.disabled=true;$('adMsg').textContent=`"${t}" के प्रश्न बन रहे हैं…`;try{const qs=await genMCQ(t,MINQ);await B.addQs(qs);$('adMsg').textContent=`"${t}" में ${qs.length} नए प्रश्न जुड़े।`}catch(x){$('adMsg').textContent=x.message}e.target.disabled=false}}
+
+/* ====== सिलेबस व पैटर्न ====== */
+let ex='UPSC प्रारंभिक';
+const SKEY={'UPSC प्रारंभिक':'UPSC Prelims','UPSC मुख्य':'UPSC Mains','MPPSC प्रारंभिक':'MPPSC Prelims','MPPSC मुख्य':'MPPSC Mains'};
+function exRender(){$('exTabs').innerHTML=Object.keys(SYLLABI).map(k=>`<button class="btn ${k===ex?'gold':'alt'}" data-x="${esc(k)}">${esc(EN?SKEY[k]:k)}</button>`).join('');const SD=EN?SYLLABI_EN[SKEY[ex]]:SYLLABI[ex],SN=EN?SYL_NOTE_EN[SKEY[ex]]:SYL_NOTE[ex];
+ $('exBody').innerHTML=(SN?`<p class="note" style="margin-bottom:12px">${esc(SN)}</p>`:'')+SD.map(([t,items])=>`<div class="card" style="margin-bottom:14px"><h3>${esc(t)}</h3><ol style="margin:0;padding-inline-start:1.4em">${items.map(i=>`<li style="margin:.35em 0">${esc(i)}</li>`).join('')}</ol></div>`).join('')}
+$('exTabs').addEventListener('click',e=>{const x=e.target.dataset.x;if(x){ex=x;exRender()}});
+
+/* ====== PYQ — पिछले वर्षों के प्रश्न ====== */
+let PYQ=null,pyF={exam:'सभी',year:'सभी'};
+async function loadPYQ(){$('pySrc').innerHTML=PYQ_SRC.map(([t,u,d])=>`<a class="card" href="${u}" data-title="${esc(t)}" style="text-decoration:none;color:inherit"><h3>${esc(t)}</h3><small>${esc(d)}</small></a>`).join('');
+ if(PYQ===null){try{const r=await fetch('pyq.json?'+Date.now());PYQ=r.ok?await r.json():[]}catch(e){PYQ=[]}if(!Array.isArray(PYQ))PYQ=[]}renderPYQ()}
+function renderPYQ(){const ex=['सभी',...new Set(PYQ.map(q=>q.exam+' '+q.stage))],yr=['सभी',...[...new Set(PYQ.map(q=>q.year))].sort((a,b)=>b-a)];
+ $('pyF').innerHTML=PYQ.length?`<select id="pyE" style="max-width:260px">${ex.map(x=>`<option value="${esc(x)}" ${x===pyF.exam?'selected':''}>${esc(x)}</option>`).join('')}</select><select id="pyY" style="max-width:160px">${yr.map(x=>`<option value="${esc(x)}" ${String(x)===String(pyF.year)?'selected':''}>${esc(x)}</option>`).join('')}</select>`:'';
+ const L=PYQ.filter(q=>(pyF.exam==='सभी'||q.exam+' '+q.stage===pyF.exam)&&(pyF.year==='सभी'||String(q.year)===String(pyF.year)));
+ const mcq=L.filter(q=>Array.isArray(q.o)&&q.o.length===4);
+ $('pyAct').innerHTML=mcq.length?`<button class="btn gold" id="pyTest">इन ${mcq.length} प्रारंभिक प्रश्नों का टेस्ट दें</button>`:'';
+ $('pyList').innerHTML=PYQ.length?L.slice(0,200).map(q=>`<div class="card" style="margin-bottom:10px"><span class="tag g">${esc(q.exam)} ${esc(q.stage)} ${esc(q.year)}</span>${q.paper?`<span class="tag">${esc(q.paper)}</span>`:''}${q.marks?`<span class="tag">${esc(q.marks)} अंक</span>`:''}<p style="margin:.4em 0"><b>${esc(q.h)}</b></p>${q.e?`<p class="note">${esc(q.e)}</p>`:''}${Array.isArray(q.o)?`<details><summary>विकल्प व उत्तर</summary>${q.o.map((o,i)=>`<p style="margin:.2em 0">${'ABCD'[i]}. ${esc(o)}${i===q.a?' ✔':''}</p>`).join('')}${q.x?`<p class="note">${esc(q.x)}</p>`:''}</details>`:''}</div>`).join('')
+ :`<div class="card"><h3>प्रश्न-दर-प्रश्न PYQ बैंक</h3><p>पिछले 5 वर्षों (2021–2025) के प्रारंभिक व मुख्य परीक्षा के प्रश्न आधिकारिक प्रश्नपत्रों से अक्षरशः जोड़े जा रहे हैं — कोई प्रश्न बदला या बनाया नहीं जाता। तब तक ऊपर के आधिकारिक प्रश्नपत्र पोर्टल के अंदर ही खोलें।</p></div>`;
+ const e=$('pyE'),y=$('pyY');if(e)e.onchange=()=>{pyF.exam=e.value;renderPYQ()};if(y)y.onchange=()=>{pyF.year=y.value;renderPYQ()};
+ const t=$('pyTest');if(t)t.onclick=()=>{const qs=mcq.map(q=>({t:q.t||'PYQ',h:`[${q.exam} ${q.year}] ${q.h}`,e:q.e||'',o:q.o,a:q.a,x:q.x||''}));location.hash='#mcq';mBegun=true;setTimeout(()=>mStart(qs),50)}}
+
+/* ====== SRK Sir का सुझाव — एक बार बना उत्तर स्थायी, सबको वही ====== */
+const SSYS='आप SRK Sir Geography पोर्टल के मार्गदर्शक हैं। सिविल सेवा (UPSC व राज्य PSC, विशेषकर MPPSC) अभ्यर्थियों को तैयारी, रणनीति, समय-सारिणी, पुस्तक-चयन, उत्तर-लेखन, वैकल्पिक विषय, मनोबल से जुड़े प्रश्नों पर संतुलित सुझाव दें: दोनों पक्ष (लाभ व सीमाएँ), व्यावहारिक कदम, यथार्थवादी समय, कोई झूठा वादा या गारंटी नहीं। मुफ़्त सरकारी स्रोतों (NCERT, PIB आदि) को प्राथमिकता। हिंदी में, बोल्ड उपशीर्षकों के साथ, 180–300 शब्द। स्वास्थ्य/तनाव के गंभीर संकेत पर परिवार व डॉक्टर/परामर्शदाता से मदद की सलाह दें।';
+const norm=s=>String(s).toLowerCase().replace(/[?？।,.!"'()]/g,' ').split(/\s+/).filter(w=>w.length>1);
+const sim=(a,b)=>{const A=new Set(norm(a)),Bs=new Set(norm(b));if(!A.size||!Bs.size)return 0;let n=0;A.forEach(w=>{if(Bs.has(w))n++});return n/Math.max(A.size,Bs.size)};
+let SUG_ALL=[];
+async function loadSuggest(){let S=[];try{S=await B.suggestions()}catch(e){}
+ SUG_ALL=(EN?SUGGEST_DEF_EN:SUGGEST_DEF).map(([q,a],i)=>({id:(EN?'defen':'def')+i,q,a,by:'def'})).concat(S.filter(s=>(s.lang||'hi')===LANG).map(s=>({...s})));
+ const ov={};S.forEach(s=>{if(s.of)ov[s.of]=s});SUG_ALL=SUG_ALL.filter(s=>!(s.by==='def'&&ov[s.id]));
+ $('sgList').innerHTML=SUG_ALL.slice().sort((a,b)=>(b.by==='srk')-(a.by==='srk')).map(s=>`<details class="card" style="margin-bottom:10px"><summary style="cursor:pointer;font-weight:600">${esc(s.q)} ${s.by==='srk'?'<span class="tag g">SRK Sir द्वारा स्वीकृत</span>':''}</summary><div class="ai-out" style="margin-top:8px">${md(s.a)}</div>${isAdmin()?`<div class="row" style="margin-top:8px"><button class="btn alt" style="font-size:13px;min-height:34px" data-sedit="${esc(s.id)}">संपादित/स्वीकृत करें</button>${s.by!=='def'?`<button class="btn alt" style="font-size:13px;min-height:34px" data-sdel="${esc(s.id)}">हटाएँ</button>`:''}</div>`:''}</details>`).join('')}
+function showSug(s,note){$('sgOut').innerHTML=`<div class="card" style="border-color:#c9a24a"><div class="who" style="display:flex;gap:8px;align-items:center;font-weight:700;color:var(--gold)"><img src="logo.jpg" alt="" style="width:28px;height:28px;border-radius:50%">SRK Sir का सुझाव ${s.by==='srk'?'<span class="tag g">SRK Sir द्वारा स्वीकृत</span>':''}</div><p class="note">${esc(note||'')}</p><h3>${esc(s.q)}</h3><div class="ai-out">${md(s.a)}</div></div>`}
+$('sgForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('sgIn').value.trim();if(q.length<5)return;
+ let best=null,bs=0;SUG_ALL.forEach(s=>{const v=sim(q,s.q);if(v>bs){bs=v;best=s}});
+ if(best&&bs>=0.55)return showSug(best,'यह प्रश्न पहले पूछा जा चुका है — सबको यही स्थायी उत्तर मिलता है।');
+ if(!USER){alertMsg('नया प्रश्न पूछने के लिए लॉगिन करें');return openAuth(false)}
+ $('sgOut').innerHTML='<p class="note">सुझाव तैयार हो रहा है…</p>';
+ try{const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(window.GEMINI_MODEL)}:generateContent?key=${encodeURIComponent(window.GEMINI_KEY||'')}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({systemInstruction:{parts:[{text:SSYS+(EN?' Respond in English.':'')}]},contents:[{role:'user',parts:[{text:q}]}],generationConfig:{temperature:.3}})});
+  const d=await r.json().catch(()=>({}));if(!r.ok||!window.GEMINI_KEY)throw new Error('सुझाव अभी उपलब्ध नहीं — कृपया बाद में कोशिश करें');
+  const a=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('').trim();if(!a)throw new Error('सुझाव नहीं बन सका, दोबारा पूछें');
+  const s={q:q.slice(0,300),a:a.slice(0,6000),by:'auto',uid:USER.uid,lang:LANG};try{await B.addSuggestion(s)}catch(x){}showSug(s,'यह उत्तर अब स्थायी रूप से सहेज लिया गया है — आगे यही प्रश्न पूछने वाले हर विद्यार्थी को यही मिलेगा। SRK Sir इसे जाँचकर स्वीकृत करेंगे।');loadSuggest()}
+ catch(x){$('sgOut').innerHTML='<p class="note">'+esc(x.message)+'</p>'}});
+$('sgList').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!isAdmin())return;
+ if(b.dataset.sdel){try{await B.delSuggestion(b.dataset.sdel);loadSuggest()}catch(x){alertMsg(x.message)}return}
+ const s=SUG_ALL.find(x=>x.id===b.dataset.sedit);if(!s)return;$('sgEdit').hidden=false;$('sgEq').value=s.q;$('sgEa').value=s.a;$('sgEdit').dataset.id=s.id;$('sgEdit').scrollIntoView({behavior:'smooth'})});
+$('sgSave').addEventListener('click',async()=>{const id=$('sgEdit').dataset.id,d={q:$('sgEq').value.trim(),a:$('sgEa').value.trim(),by:'srk'};
+ try{if(id.startsWith('def'))await B.addSuggestion({...d,of:id,lang:LANG});else await B.setSuggestion(id,d);$('sgEdit').hidden=true;alertMsg('स्वीकृत व सहेजा गया');loadSuggest()}catch(x){alertMsg(x.message)}});
+
+/* ====== सूचना (toast) ====== */
+let toastT=null;function alertMsg(s){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>t.style.display='none',5000)}
+
+/* ====== सूचनाएँ (होम पर, केवल एडमिन लिखते हैं) ====== */
+async function loadNotices(){let N=[];try{N=await B.notices()}catch(e){}
+ $('notices').innerHTML=(N.length?`<div class="card" style="margin-bottom:18px;border-color:#c9a24a"><h3>सूचना — SRK Sir</h3>${N.slice(0,5).map(n=>`<p style="margin:.4em 0">• ${esc(n.text)}${n.link&&/^https:\/\//.test(n.link)?` <a href="${esc(n.link)}">देखें</a>`:''}${isAdmin()?` <button class="btn alt" style="font-size:13px;min-height:32px;padding:2px 10px" data-dn="${esc(n.id)}">हटाएँ</button>`:''}</p>`).join('')}</div>`:'')+
+ (isAdmin()?`<form id="nForm" class="row" style="margin-bottom:18px"><input type="text" id="nText" placeholder="नई सूचना (जैसे: MPPSC अधिसूचना जारी)" style="flex:2" maxlength="300"><input type="text" id="nLink" placeholder="लिंक (वैकल्पिक, https://)" style="flex:1"><button class="btn gold">सूचना जोड़ें</button></form>`:'');
+ const f=$('nForm');if(f)f.onsubmit=async e=>{e.preventDefault();const t=$('nText').value.trim();if(!t)return;try{await B.addNotice({text:t,link:$('nLink').value.trim()});loadNotices()}catch(x){alertMsg(x.message)}}}
+$('notices').addEventListener('click',async e=>{const id=e.target.dataset&&e.target.dataset.dn;if(id){try{await B.delNotice(id);loadNotices()}catch(x){alertMsg(x.message)}}});
+
+/* ====== करेंट अफेयर्स — Telegram से (ca.json, GitHub हर घंटे अपडेट करता है) ====== */
+let CA=null;
+async function loadCA(){if(CA===null){try{const r=await fetch('ca.json?'+Date.now());CA=r.ok?await r.json():[]}catch(e){CA=[]}if(!Array.isArray(CA))CA=[]}renderCA()}
+function renderCA(){const q=($('caQ').value||'').trim().toLowerCase();
+ const L=CA.filter(p=>!q||(p.text+' '+(p.docs||[]).join(' ')+' '+p.date).toLowerCase().includes(q)).slice(0,60);
+ $('caList').innerHTML=L.length?L.map(p=>{const d=p.date?new Date(p.date).toLocaleDateString(LOC(),{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'}):'';const t=String(p.text||'');
+  return `<div class="card"><span class="tag g">${esc(d)}</span>${(p.docs||[]).map(x=>`<span class="tag">PDF: ${esc(x)}</span>`).join('')}${/^https:\/\//.test(p.photo||'')?`<img src="${esc(p.photo)}" alt="" loading="lazy" style="width:100%;border-radius:10px;margin:6px 0" onerror="this.remove()">`:''}<p style="white-space:pre-wrap;margin:.4em 0">${esc(t.length>420?t.slice(0,420)+'…':t)}</p>${/^https:\/\/t\.me\//.test(p.url||'')?`<a class="btn alt" href="${esc(p.url)}" target="_blank" rel="noopener">Telegram पर पूरा देखें / PDF</a>`:''}</div>`}).join('')
+ :`<div class="card"><p>${CA.length?'इस खोज से कुछ नहीं मिला।':'Telegram की पोस्ट अपने-आप यहाँ आएँगी — वेबसाइट GitHub पर डालने के बाद हर घंटे अपडेट होंगी।'}</p></div>`}
+$('caQ').addEventListener('input',()=>{if(CA)renderCA()});
+
+/* ====== हस्तलिखित कॉपी जाँच ====== */
+const LIBS={pdf:'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',worker:'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js',jspdf:'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'};
+$('cQsel').innerHTML=ANS.map((a,i)=>{const t=EN?(ANS_EN[a[0]]||a[2]):a[2];return `<option value="${i}">${esc(t.slice(0,70))}${t.length>70?'…':''}</option>`}).join('')+'<option value="own">अपना प्रश्न लिखें…</option><option value="auto">प्रश्न कॉपी से स्वयं पहचानें</option>';
+$('cQsel').addEventListener('change',e=>{$('cOwnWrap').hidden=e.target.value!=='own';if(/^\d+$/.test(e.target.value))$('cLim').value=ANS[+e.target.value][1].includes('250')?'250':'150'});
+let CPAGES=[];
+const imgFrom=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});
+const MAXP=35;
+async function filePages(files){const out=[];const W=1000;
+ for(const f of files){if(out.length>=MAXP)break;
+  if(f.type==='application/pdf'){if(!window.pdfjsLib){await loadJS(LIBS.pdf);pdfjsLib.GlobalWorkerOptions.workerSrc=LIBS.worker}
+   const doc=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;
+   for(let n=1;n<=doc.numPages&&out.length<MAXP;n++){const pg=await doc.getPage(n);const v0=pg.getViewport({scale:1});const v=pg.getViewport({scale:W/v0.width});const c=document.createElement('canvas');c.width=v.width;c.height=v.height;await pg.render({canvasContext:c.getContext('2d'),viewport:v}).promise;out.push(c)}}
+  else if(f.type.startsWith('image/')){const u=URL.createObjectURL(f);const im=await imgFrom(u);const s=W/im.width;const c=document.createElement('canvas');c.width=W;c.height=Math.round(im.height*s);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);out.push(c)}}
+ return out}
+function wrap(g,text,x,y,maxW,lh){const words=String(text).split(/\s+/);let line='';for(const w of words){const t=line?line+' '+w:w;if(g.measureText(t).width>maxW&&line){g.fillText(line,x,y);y+=lh;line=w}else line=t}if(line){g.fillText(line,x,y);y+=lh}return y}
+function annotate(c,marks){const M=Math.round(c.width*0.42),o=document.createElement('canvas');o.width=c.width+M;o.height=c.height;const g=o.getContext('2d');
+ g.fillStyle='#fff';g.fillRect(0,0,o.width,o.height);g.drawImage(c,0,0);g.fillStyle='#fff7f7';g.fillRect(c.width,0,M,o.height);g.strokeStyle='#d0021b';g.lineWidth=3;g.beginPath();g.moveTo(c.width+2,0);g.lineTo(c.width+2,o.height);g.stroke();
+ const col={error:'#d0021b',good:'#1e8e3e',add:'#1a5fb4'};let fs=Math.round(c.width*0.024),ny=fs*1.8;
+ marks.forEach((m,i)=>{const b=(m.box_2d||[]).map(Number);const k=col[m.type]||col.error;g.strokeStyle=k;g.fillStyle=k;g.lineWidth=4;
+  if(b.length===4&&b.every(v=>v>=0&&v<=1000)){const[y0,x0,y1,x1]=b;const X=x0/1000*c.width,Y=y0/1000*c.height,X2=x1/1000*c.width,Y2=y1/1000*c.height;
+   if(m.type==='good'){g.beginPath();g.moveTo(X2+6,Y+(Y2-Y)/2);g.lineTo(X2+16,Y2);g.lineTo(X2+36,Y-6);g.stroke()}
+   else if(m.type==='add'){g.beginPath();g.moveTo(X-4,Y2+4);g.lineTo(X+8,Y2-14);g.lineTo(X+20,Y2+4);g.stroke()}
+   else{g.beginPath();g.ellipse((X+X2)/2,(Y+Y2)/2,Math.max(20,(X2-X)/2+8),Math.max(14,(Y2-Y)/2+6),0,0,Math.PI*2);g.stroke()}
+   g.beginPath();g.arc(Math.max(16,X-14),Math.max(16,Y),14,0,Math.PI*2);g.fill();g.fillStyle='#fff';g.font=`bold 16px Mukta,sans-serif`;g.textAlign='center';g.fillText(String(i+1),Math.max(16,X-14),Math.max(16,Y)+6);g.textAlign='left'}
+  g.fillStyle=k;g.font=`600 ${fs}px Mukta,sans-serif`;ny=wrap(g,(i+1)+'. '+(m.note||''),c.width+16,ny,M-28,fs*1.3)+fs*0.5});
+ return o}
+function summaryPages(r,meta,logo){const W=1240,H=1754,P=[];let c,g,y;const fresh=()=>{c=document.createElement('canvas');c.width=W;c.height=H;g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);g.fillStyle='#0d1422';g.fillRect(0,0,W,150);if(logo)g.drawImage(logo,40,20,110,110);g.fillStyle='#d8b25a';g.font='bold 44px Mukta,sans-serif';g.fillText(EN?'SRK Sir Geography — Answer Check':'SRK Sir Geography — उत्तर जाँच',170,75);g.fillStyle='#f3ead2';g.font='26px Mukta,sans-serif';g.fillText(meta,170,118);y=210;P.push(c)};fresh();
+ const need=h=>{if(y+h>H-80)fresh()};
+ const head=t=>{need(70);g.fillStyle='#9a7424';g.font='bold 32px Mukta,sans-serif';g.fillText(t,60,y);y+=46};
+ const para=t=>{g.fillStyle='#141a26';g.font='26px Mukta,sans-serif';const words=String(t||'').split(/\s+/);let line='';for(const w of words){const tt=line?line+' '+w:w;if(g.measureText(tt).width>W-140&&line){need(38);g.fillText(line,70,y);y+=38;line=w}else line=tt}if(line){need(38);g.fillText(line,70,y);y+=38}y+=10};
+ g.fillStyle='#d0021b';g.font='bold 90px Overpass,sans-serif';g.fillText(`${r.marks??'–'} / ${r.outOf||10}`,60,y+70);y+=130;
+ if(r.question){head(EN?'Question':'प्रश्न');para(r.question)}head(EN?'Overall comment':'समग्र टिप्पणी');para(r.summary);head(EN?'Introduction':'भूमिका');para(r.intro);head(EN?'Body':'मुख्य भाग');para(r.body);head(EN?'Conclusion':'निष्कर्ष');para(r.conclusion);
+ if((r.missing||[]).length){head(EN?'Points missed':'छूटे हुए बिंदु');r.missing.forEach(x=>para('• '+x))}if((r.tips||[]).length){head(EN?'Suggestions for improvement':'सुधार के सुझाव');r.tips.forEach(x=>para('• '+x))}if((r.structure||[]).length){head(EN?'Model answer outline':'आदर्श उत्तर का ढाँचा');r.structure.forEach(x=>para('• '+x))}
+ P.forEach(p=>{const q=p.getContext('2d');q.fillStyle='#545a66';q.font='22px Mukta,sans-serif';q.fillText(EN?'Automatic check (verified twice) — for guidance, not SRK Sir\'s personal evaluation · t.me/Srksirgeography':'स्वचालित जाँच (दो बार मिलाई गई) — मार्गदर्शन हेतु, SRK Sir की व्यक्तिगत जाँच नहीं · t.me/Srksirgeography',60,H-36)});return P}
+$('cGo').addEventListener('click',async()=>{if(!USER){alertMsg('कॉपी जाँच के लिए लॉगिन करें');return openAuth(false)}
+ const files=[...$('cFile').files];if(!files.length){$('cMsg').textContent='पहले PDF या फ़ोटो चुनें';return}
+ if(files.reduce((a,f)=>a+f.size,0)>50*1024*1024){$('cMsg').textContent='फ़ाइल 50 MB से बड़ी है';return}
+ const day='copy_'+today();let used=st.get(day,0);try{used=Math.max(used,await B.copyCount(USER.uid))}catch(e){}if(used>=(window.COPY_PER_DAY||1)&&!isAdmin()){$('cMsg').textContent='आज की सीमा (1 कॉपी) पूरी हो गई — कल फिर जाँचें';return}
+ const sel=$('cQsel').value;const q=sel==='own'?$('cOwn').value.trim():sel==='auto'?'':(EN?(ANS_EN[ANS[+sel][0]]||ANS[+sel][2]):ANS[+sel][2]);const lim=$('cLim').value;
+ $('cGo').disabled=true;$('cMsg').textContent='पन्ने तैयार हो रहे हैं…';$('cPages').innerHTML='';$('cDlRow').hidden=true;
+ try{const pages=await filePages(files);if(!pages.length)throw new Error('कोई पन्ना नहीं मिला');
+  $('cMsg').textContent=`${pages.length} पन्ने जाँचे जा रहे हैं… (${pages.length>12?'1–3 मिनट':'30–90 सेकंड'})`;
+  const prompt=`ये किसी विद्यार्थी की हस्तलिखित उत्तर-पुस्तिका के ${pages.length} पन्ने हैं (क्रम से, पहला चित्र = पन्ना 1)। प्रश्न: ${q||'उत्तर पढ़कर प्रश्न स्वयं पहचानिए'}। शब्द सीमा: ${lim}।
+UPSC/MPPSC मुख्य परीक्षा के अनुभवी परीक्षक की तरह जाँचिए। केवल यह JSON लौटाइए:
+{"question":"प्रश्न","marks":अंक (0.5 के गुणज),"outOf":${lim>=1000?100:lim>=250?15:10},"summary":"2–3 वाक्य","intro":"भूमिका पर टिप्पणी","body":"मुख्य भाग पर टिप्पणी","conclusion":"निष्कर्ष पर टिप्पणी","missing":["छूटे बिंदु"],"tips":["3 ठोस सुझाव"],"structure":["आदर्श उत्तर के 5–8 बिंदु"],"marks_on_page":[{"page":पन्ना संख्या,"box_2d":[ymin,xmin,ymax,xmax],"type":"error"|"good"|"add","note":"12 शब्द तक सुधार"}]}
+box_2d उस पन्ने पर संबंधित शब्द/पंक्ति का स्थान है, 0–1000 के पैमाने पर। error = गलत तथ्य/भाषा/वर्तनी (note में सही रूप लिखें), good = अच्छा बिंदु, add = यहाँ कुछ जोड़ना चाहिए। हर पन्ने पर ${pages.length>12?'2–4':'2–8'} निशान (कुल निशान ${Math.min(160,pages.length*6)} से अधिक नहीं)। अपठनीय हिस्से पर "पढ़ने में कठिन — साफ़ लिखें"। केवल वही गलती चिह्नित करें जिसके बारे में आप पूरी तरह निश्चित हों; संदेह हो तो उसे गलती न कहें। पक्के, स्थिर तथ्य ही सुधार में लिखें; लिखावट साफ़ न पढ़ी जाए तो अनुमान न लगाएँ, "पढ़ने में कठिन" लिखें। अंक संयमित व न्यायसंगत हों। टिप्पणी उत्तर की भाषा (हिंदी/अंग्रेज़ी) में।`+(EN?' All comments and notes in English.':'');
+  const parts=[{text:prompt}].concat(pages.map(c=>({inline_data:{mime_type:'image/jpeg',data:c.toDataURL('image/jpeg',pages.length>12?0.6:0.72).split(',')[1]}})));
+  const CM=window.COPY_MODEL||window.GEMINI_MODEL;$('cMsg').textContent=$('cMsg').textContent;const call=async(ps,cfgx)=>{try{return await gem([{role:'user',parts:ps}],true,{...cfgx,__model:CM})}catch(x){if(CM!==window.GEMINI_MODEL)return await gem([{role:'user',parts:ps}],true,{...cfgx,__model:window.GEMINI_MODEL});throw x}};
+  const J=t=>JSON.parse(String(t).replace(/^```json|```$/g,''));let r;
+  try{r=J(await call(parts,{maxOutputTokens:32768,temperature:0.1}))}catch(e){throw new Error('जाँच पूरी नहीं हो सकी, दोबारा कोशिश करें')}
+  $('cMsg').textContent='जाँच की पुष्टि हो रही है… (हर सुधार दोबारा मिलाया जा रहा है)';
+  try{const vp=[{text:`नीचे इसी उत्तर-पुस्तिका की एक प्रारंभिक जाँच (JSON) है। हर टिप्पणी को पन्नों से दोबारा मिलाइए: (1) जो "error" सुधार तथ्यात्मक रूप से पक्का सही न हो, या जिसमें विद्यार्थी की लिखी बात गलत पढ़ी गई हो, उसे हटा दें या "पढ़ने में कठिन" कर दें; (2) कोई सही तथ्य गलत न कहा गया हो; (3) अंक न्यायसंगत हों — बढ़ा-चढ़ाकर या बहुत कठोर नहीं; (4) box_2d सही स्थान पर हो। उसी संरचना का सुधरा हुआ पूरा JSON ही लौटाइए।\n\n`+JSON.stringify(r).slice(0,60000)}].concat(parts.slice(1));
+   const v=J(await call(vp,{maxOutputTokens:32768,temperature:0}));if(v&&typeof v==='object'&&v.marks!=null)r=v}catch(e){}
+  st.set(day,used+1);try{await B.useCopy(USER.uid)}catch(e){}
+  const byP={};(r.marks_on_page||[]).forEach(m=>{const p=+m.page;if(p>=1&&p<=pages.length)(byP[p]=byP[p]||[]).push(m)});
+  let logo=null;try{logo=await imgFrom('logo.jpg')}catch(e){}
+  CPAGES=pages.map((c,i)=>annotate(c,byP[i+1]||[])).concat(summaryPages(r,`${USER.name} · ${USER.exam} · ${new Date().toLocaleDateString(LOC(),{timeZone:'Asia/Kolkata'})}`,logo));
+  $('cSum').innerHTML=`<h3>अंक-पत्र</h3><p class="big">${esc(r.marks)} / ${esc(r.outOf||10)}</p><p>${esc(r.summary)}</p>${(r.tips||[]).length?'<p><b>सुधार के सुझाव</b></p>'+r.tips.map(t=>`<p style="margin:.2em 0">• ${esc(t)}</p>`).join(''):''}<p class="note">स्वचालित जाँच (दो बार मिलाई गई) — मार्गदर्शन के लिए; यह SRK Sir की व्यक्तिगत जाँच नहीं है। किसी सुधार पर संदेह हो तो NCERT/आधिकारिक स्रोत से मिलाएँ।</p>`;
+  $('cPages').innerHTML='';CPAGES.forEach(c=>{const im=document.createElement('img');im.src=c.toDataURL('image/jpeg',0.8);im.alt='जाँचा हुआ पन्ना';im.style.cssText='width:100%;border:1.5px solid var(--line);border-radius:10px;background:#fff';$('cPages').appendChild(im)});
+  $('cDlRow').hidden=false;$('cMsg').textContent='जाँच पूरी हुई।'}
+ catch(x){$('cMsg').textContent=x.message}$('cGo').disabled=false});
+$('cDl').addEventListener('click',async()=>{try{if(!window.jspdf)await loadJS(LIBS.jspdf);const{jsPDF}=window.jspdf;let d=null;
+ CPAGES.forEach(c=>{const o=c.width>c.height?'l':'p';if(!d)d=new jsPDF({orientation:o,unit:'px',format:[c.width,c.height],compress:true});else d.addPage([c.width,c.height],o);d.addImage(c.toDataURL('image/jpeg',0.82),'JPEG',0,0,c.width,c.height)});
+ d.save((EN?'checked-copy-':'जाँची-हुई-कॉपी-')+today()+'.pdf')}catch(x){alertMsg('PDF नहीं बन सकी: '+x.message)}});
+
+/* ====== शुरुआत ====== */
+document.documentElement.lang=EN?'en':'hi';$('langBtn').textContent=EN?'हिंदी':'English';
+$('langBtn').addEventListener('click',()=>{try{localStorage.setItem('srk_lang',JSON.stringify(EN?'hi':'en'))}catch(e){}location.reload()});
+if(EN){document.title='SRK Sir Civil Services Portal';new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')trNode(m.target);else m.addedNodes.forEach(trEl)}}).observe(document.body,{childList:true,subtree:true,characterData:true})}
+navR();lib();exRender();syl();route();trEl(document.body);
+try{if('serviceWorker'in navigator&&location.protocol==='https:'&&window.top===window)navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+(async()=>{const c=window.FB_CONFIG||{};
+ if(c.apiKey){try{B=await fireBackend(c)}catch(e){B=demoBackend()}}else B=demoBackend();
+ $('demoBar').hidden=B.live;B.onAuth(onUser);B.online(n=>{$('liveN').textContent=n});route()})();
+}
+</script>
+</body>
+</html>

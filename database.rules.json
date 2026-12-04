@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "online": {
+      ".read": true,
+      "$k": { ".write": true, ".validate": "newData.isBoolean() || !newData.exists()" }
+    }
+  }
+}
