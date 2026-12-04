@@ -1,0 +1,8 @@
+.env
+.env.*
+config.js
+secrets.js
+firebase-config.js
+serviceAccountKey.json
+.DS_Store
+Thumbs.db
