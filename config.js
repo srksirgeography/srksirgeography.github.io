@@ -1,8 +1,8 @@
 // SRK Sir सिविल सेवा पोर्टल — सारी सेटिंग इसी एक फ़ाइल में
-// ⚠ यह फ़ाइल वेबसाइट के साथ सार्वजनिक होती है। इसलिए Gemini key को Google Cloud में
-//   "Websites: https://srksirgeography.github.io/*" और "Generative Language API" तक सीमित ज़रूर रखें।
+// ⚠ यह फ़ाइल सार्वजनिक है — इसमें कभी कोई गुप्त key न डालें।
+//   Gemini अब Firebase AI Logic से चलता है (key Google के सर्वर पर), इसलिए GEMINI_API_KEY खाली ही रखें।
 const PORTAL_CONFIG = {
-  GEMINI_API_KEY: "AQ.Ab8RN6JWjrdujhiNlHqfgLIWKtJD5AO3qLSF9RV_jAC4BXinTA",
+  GEMINI_API_KEY: "",
   FIREBASE_CONFIG: {
     apiKey: "AIzaSyDPq4353eixSGeyIU594j-tCEOXkcRhWcU",
     authDomain: "srk-portal.firebaseapp.com",

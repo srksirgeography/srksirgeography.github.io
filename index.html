@@ -573,15 +573,29 @@ const isAdmin=()=>!!(USER&&window.ADMIN_UID&&USER.uid===window.ADMIN_UID);
 
 /* ====== Gemini सेवा — उत्तर पोर्टल के अंदर, SRK Sir सहायक के नाम से ====== */
 const SYS='आप "SRK Sir सहायक" हैं — UPSC और राज्य लोक सेवा आयोग (विशेषकर MPPSC) की तैयारी कर रहे विद्यार्थियों के मार्गदर्शक। उत्तर हिंदी में दें (विद्यार्थी अंग्रेज़ी में पूछे तो अंग्रेज़ी में)। उत्तर परीक्षा-उपयोगी, सरल, संरचित (शीर्षक व बिंदु) और तथ्यात्मक रूप से सही हों। अनिश्चित हों तो साफ़ कहें; ताज़ा घटनाओं के लिए PIB या आधिकारिक स्रोत देखने की सलाह दें। भारत के मानचित्र व सीमाओं पर केवल भारत सरकार की आधिकारिक स्थिति (संपूर्ण जम्मू-कश्मीर, लद्दाख, अरुणाचल प्रदेश भारत के अंग)। अपने परिचय में कहें कि आप SRK Sir पोर्टल के सहायक हैं।';
+/* Gemini तक पहुँच: Firebase AI Logic (key Google के सर्वर पर, वेबसाइट में नहीं)। config.js में GEMINI_API_KEY हो तो सीधा तरीका। */
+const FBV='13.5.1';let AIL=null;
+const ERR_OFF='सहायक अभी उपलब्ध नहीं है — SRK Sir इसे जल्द ठीक कर रहे हैं। कृपया बाद में कोशिश करें।',ERR_QUOTA='आज की मुफ़्त सीमा पूरी हो गई — कृपया कुछ देर बाद या कल कोशिश करें।';
+function aiErr(m,status){m=String(m||'');if(status===429||/quota|RESOURCE_EXHAUSTED|429/i.test(m))return new Error(ERR_QUOTA);
+ if(/API key|API_KEY|PERMISSION_DENIED|referer|referrer|api-not-enabled|not been used|disabled|AI Logic|403|401/i.test(m))return new Error(ERR_OFF);return new Error('सहायक से उत्तर नहीं मिला, दोबारा कोशिश करें')}
+async function ailogic(){if(AIL)return AIL;const c=window.FB_CONFIG||{};if(!c.apiKey)throw new Error(ERR_OFF);
+ const A=await import(`https://www.gstatic.com/firebasejs/${FBV}/firebase-app.js`),M=await import(`https://www.gstatic.com/firebasejs/${FBV}/firebase-ai.js`);
+ let app;try{app=A.getApp('srk-ai')}catch(e){app=A.initializeApp(c,'srk-ai')}
+ if(window.RECAPTCHA_KEY){try{const C=await import(`https://www.gstatic.com/firebasejs/${FBV}/firebase-app-check.js`);C.initializeAppCheck(app,{provider:new C.ReCaptchaV3Provider(window.RECAPTCHA_KEY),isTokenAutoRefreshEnabled:true})}catch(e){}}
+ AIL={M,ai:M.getAI(app,{backend:new M.GoogleAIBackend()})};return AIL}
 async function gem(contents,json,extra){extra=Object.assign({},extra||{});const MODEL=extra.__model||window.GEMINI_MODEL;delete extra.__model;
- if(!window.GEMINI_KEY)throw new Error('सहायक अभी जुड़ा नहीं है — कृपया बाद में कोशिश करें');
- const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':window.GEMINI_KEY},
-  body:JSON.stringify({systemInstruction:{parts:[{text:SYS+(EN?' The student has chosen English: always respond in clear English.':'')}]},contents,generationConfig:Object.assign(json?{responseMimeType:'application/json',temperature:.7}:{temperature:.5},extra)})});
- const d=await r.json().catch(()=>({}));if(!r.ok){const m=String(d.error?.message||'')+' '+(d.error?.status||'');
-  if(/API key|API_KEY|PERMISSION_DENIED|referer|referrer/i.test(m))throw new Error('सहायक अभी उपलब्ध नहीं है — SRK Sir इसे जल्द ठीक कर रहे हैं। कृपया बाद में कोशिश करें।');
-  if(r.status===429||/quota|RESOURCE_EXHAUSTED/i.test(m))throw new Error('आज की मुफ़्त सीमा पूरी हो गई — कृपया कुछ देर बाद या कल कोशिश करें।');
-  throw new Error('सहायक से उत्तर नहीं मिला, दोबारा कोशिश करें')}
- const t=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
+ const sys=(extra.__sys||SYS)+(EN?' The student has chosen English: always respond in clear English.':'');delete extra.__sys;
+ const cfg=Object.assign(json?{responseMimeType:'application/json',temperature:.7}:{temperature:.5},extra);
+ if(window.GEMINI_KEY){
+  const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':window.GEMINI_KEY},
+   body:JSON.stringify({systemInstruction:{parts:[{text:sys}]},contents,generationConfig:cfg})});
+  const d=await r.json().catch(()=>({}));if(!r.ok)throw aiErr((d.error?.message||'')+' '+(d.error?.status||''),r.status);
+  const t=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
+ let L;try{L=await ailogic()}catch(e){throw new Error(ERR_OFF)}
+ const cs=contents.map(c=>({role:c.role,parts:c.parts.map(p=>p.inline_data?{inlineData:{mimeType:p.inline_data.mime_type,data:p.inline_data.data}}:p)}));
+ try{const m=L.M.getGenerativeModel(L.ai,{model:MODEL,systemInstruction:sys,generationConfig:cfg});const res=await m.generateContent({contents:cs});
+  const t=res.response.text();if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
+ catch(e){if(/उत्तर नहीं मिला/.test(e.message))throw e;console.warn('AI',e);throw aiErr((e.code||'')+' '+(e.message||''),e.customErrorData&&e.customErrorData.status)}}
 async function genMCQ(topic,n){
  const p=`विषय / माँग: "${String(topic).slice(0,300)}"। UPSC/राज्य PSC प्रारंभिक परीक्षा स्तर के ${n} नए बहुविकल्पीय प्रश्न बनाइए — अलग-अलग उप-विषयों से, आसान-मध्यम-कठिन मिश्रण। केवल पक्के, स्थिर तथ्य; हर साल बदलने वाले आँकड़े व विवादित दावे नहीं। हर प्रश्न एक JSON वस्तु: {"h":"हिंदी प्रश्न","e":"English question","o":["विकल्प1 (हिंदी / English)","विकल्प2","विकल्प3","विकल्प4"],"a":सही विकल्प का index 0-3,"x":"हिंदी में 1–2 वाक्य व्याख्या","xe":"same explanation in English","t":"इनमें से सबसे उपयुक्त विषय: ${TOPICS.join(', ')}"}। केवल JSON array लौटाइए।`;
  const raw=await gem([{role:'user',parts:[{text:p}]}],true);let arr;try{arr=JSON.parse(raw.replace(/^```json|```$/g,''))}catch(e){throw new Error('प्रश्न ठीक से नहीं बने, दोबारा कोशिश करें')}
@@ -930,9 +944,7 @@ $('sgForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('sg
  if(best&&bs>=0.55)return showSug(best,'यह प्रश्न पहले पूछा जा चुका है — सबको यही स्थायी उत्तर मिलता है।');
  if(!USER){alertMsg('नया प्रश्न पूछने के लिए लॉगिन करें');return openAuth(false)}
  $('sgOut').innerHTML='<p class="note">सुझाव तैयार हो रहा है…</p>';
- try{const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(window.GEMINI_MODEL)}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':window.GEMINI_KEY||''},body:JSON.stringify({systemInstruction:{parts:[{text:SSYS+(EN?' Respond in English.':'')}]},contents:[{role:'user',parts:[{text:q}]}],generationConfig:{temperature:.3}})});
-  const d=await r.json().catch(()=>({}));if(!r.ok||!window.GEMINI_KEY)throw new Error('सुझाव अभी उपलब्ध नहीं — कृपया बाद में कोशिश करें');
-  const a=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('').trim();if(!a)throw new Error('सुझाव नहीं बन सका, दोबारा पूछें');
+ try{const a=(await gem([{role:'user',parts:[{text:q}]}],false,{temperature:.3,__sys:SSYS})).trim();if(!a)throw new Error('सुझाव नहीं बन सका, दोबारा पूछें');
   const s={q:q.slice(0,300),a:a.slice(0,6000),by:'auto',uid:USER.uid,lang:LANG};try{await B.addSuggestion(s)}catch(x){}showSug(s,'यह उत्तर अब स्थायी रूप से सहेज लिया गया है — आगे यही प्रश्न पूछने वाले हर विद्यार्थी को यही मिलेगा। SRK Sir इसे जाँचकर स्वीकृत करेंगे।');loadSuggest()}
  catch(x){$('sgOut').innerHTML='<p class="note">'+esc(x.message)+'</p>'}});
 $('sgList').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!isAdmin())return;
