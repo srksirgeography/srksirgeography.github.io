@@ -122,7 +122,7 @@ service cloud.firestore {
       allow read, delete: if admin();
     }
     match /usage/{id} {                  // कॉपी जाँच की गिनती — प्रति विद्यार्थी प्रतिदिन 1 कॉपी
-      allow read: if admin() || (signed() && resource.data.uid == request.auth.uid);
+      allow read: if admin() || (signed() && id.matches(request.auth.uid + '_.*'));
       allow create: if ok() && id == request.auth.uid + '_' + request.resource.data.date
         && request.resource.data.uid == request.auth.uid && request.resource.data.n == 1;
       allow update: if ok() && resource.data.uid == request.auth.uid

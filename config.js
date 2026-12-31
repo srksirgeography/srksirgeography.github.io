@@ -12,7 +12,7 @@ const PORTAL_CONFIG = {
     messagingSenderId: "208367791019",
     appId: "1:208367791019:web:74b14d56ef7839a7a880ee"
   },
-  ADMIN_UID: "",            // SRK Sir का खाता बनने के बाद "मेरी प्रगति" पेज वाली ID यहाँ
+  ADMIN_UID: "iXubVM0gOOeF9ceKs66mitbLTCs2",            // SRK Sir का खाता बनने के बाद "मेरी प्रगति" पेज वाली ID यहाँ
   RECAPTCHA_KEY: "",        // App Check (वैकल्पिक)
   GEMINI_MODEL: "gemini-2.5-flash",
   COPY_MODEL: "gemini-2.5-pro",

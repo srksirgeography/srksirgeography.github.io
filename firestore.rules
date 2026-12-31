@@ -2,7 +2,7 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{db}/documents {
     function signed() { return request.auth != null; }
-    function admin() { return signed() && request.auth.uid == 'ADMIN_UID_YAHAN'; }
+    function admin() { return signed() && request.auth.uid == 'iXubVM0gOOeF9ceKs66mitbLTCs2'; }
     function ok() { return signed() && !exists(/databases/$(db)/documents/blocked/$(request.auth.uid)); }
 
     match /users/{uid} {
@@ -53,7 +53,7 @@ service cloud.firestore {
       allow read, delete: if admin();
     }
     match /usage/{id} {                  // कॉपी जाँच की गिनती — प्रति विद्यार्थी प्रतिदिन 1 कॉपी
-      allow read: if admin() || (signed() && resource.data.uid == request.auth.uid);
+      allow read: if admin() || (signed() && id.matches(request.auth.uid + '_.*'));
       allow create: if ok() && id == request.auth.uid + '_' + request.resource.data.date
         && request.resource.data.uid == request.auth.uid && request.resource.data.n == 1;
       allow update: if ok() && resource.data.uid == request.auth.uid
