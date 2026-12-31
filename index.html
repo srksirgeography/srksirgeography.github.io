@@ -93,11 +93,17 @@ footer{background:var(--deep);color:#f3ead2}footer a{color:#d8b25a}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script src="config.js"></script>
 <script>
-  // Initialize Firebase from config.js
-  firebase.initializeApp(PORTAL_CONFIG.FIREBASE_CONFIG);
-
-  // Use GEMINI_API_KEY in your Gemini fetch() URL
-  const GEMINI_API_KEY = PORTAL_CONFIG.GEMINI_API_KEY;
+/* ====== सेटअप: सारी keys व सेटिंग config.js फ़ाइल में हैं — यहाँ कुछ न बदलें ====== */
+(function(){var P=(typeof PORTAL_CONFIG!=='undefined'&&PORTAL_CONFIG)?PORTAL_CONFIG:{},F=P.FIREBASE_CONFIG||{},ok=function(v){return typeof v==='string'&&v&&v.indexOf('PASTE')<0?v:''};
+ window.FB_CONFIG={apiKey:ok(F.apiKey),authDomain:ok(F.authDomain),databaseURL:ok(F.databaseURL),projectId:ok(F.projectId),appId:ok(F.appId)};
+ window.ADMIN_UID=ok(P.ADMIN_UID);            /* SRK Sir के खाते की ID */
+ window.RECAPTCHA_KEY=ok(P.RECAPTCHA_KEY);    /* App Check (वैकल्पिक) */
+ window.GEMINI_KEY=ok(P.GEMINI_API_KEY);
+ window.GEMINI_MODEL=ok(P.GEMINI_MODEL)||"gemini-2.5-flash";
+ window.COPY_MODEL=ok(P.COPY_MODEL)||"gemini-2.5-pro";
+ window.COPY_PER_DAY=P.COPY_PER_DAY||1;
+ window.AUTO_ADD=P.AUTO_ADD!==false;
+ window.MAX_GEN=P.MAX_GEN||100;})();
 </script>
 </head>
 <body>
@@ -565,7 +571,7 @@ const isAdmin=()=>!!(USER&&window.ADMIN_UID&&USER.uid===window.ADMIN_UID);
 const SYS='आप "SRK Sir सहायक" हैं — UPSC और राज्य लोक सेवा आयोग (विशेषकर MPPSC) की तैयारी कर रहे विद्यार्थियों के मार्गदर्शक। उत्तर हिंदी में दें (विद्यार्थी अंग्रेज़ी में पूछे तो अंग्रेज़ी में)। उत्तर परीक्षा-उपयोगी, सरल, संरचित (शीर्षक व बिंदु) और तथ्यात्मक रूप से सही हों। अनिश्चित हों तो साफ़ कहें; ताज़ा घटनाओं के लिए PIB या आधिकारिक स्रोत देखने की सलाह दें। भारत के मानचित्र व सीमाओं पर केवल भारत सरकार की आधिकारिक स्थिति (संपूर्ण जम्मू-कश्मीर, लद्दाख, अरुणाचल प्रदेश भारत के अंग)। अपने परिचय में कहें कि आप SRK Sir पोर्टल के सहायक हैं।';
 async function gem(contents,json,extra){extra=Object.assign({},extra||{});const MODEL=extra.__model||window.GEMINI_MODEL;delete extra.__model;
  if(!window.GEMINI_KEY)throw new Error('सहायक अभी जुड़ा नहीं है — कृपया बाद में कोशिश करें');
- const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent?key=${encodeURIComponent(window.GEMINI_KEY)}`,{method:'POST',headers:{'Content-Type':'application/json'},
+ const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':window.GEMINI_KEY},
   body:JSON.stringify({systemInstruction:{parts:[{text:SYS+(EN?' The student has chosen English: always respond in clear English.':'')}]},contents,generationConfig:Object.assign(json?{responseMimeType:'application/json',temperature:.7}:{temperature:.5},extra)})});
  const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error?.message||('त्रुटि '+r.status));
  const t=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
@@ -892,7 +898,7 @@ $('sgForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('sg
  if(best&&bs>=0.55)return showSug(best,'यह प्रश्न पहले पूछा जा चुका है — सबको यही स्थायी उत्तर मिलता है।');
  if(!USER){alertMsg('नया प्रश्न पूछने के लिए लॉगिन करें');return openAuth(false)}
  $('sgOut').innerHTML='<p class="note">सुझाव तैयार हो रहा है…</p>';
- try{const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(window.GEMINI_MODEL)}:generateContent?key=${encodeURIComponent(window.GEMINI_KEY||'')}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({systemInstruction:{parts:[{text:SSYS+(EN?' Respond in English.':'')}]},contents:[{role:'user',parts:[{text:q}]}],generationConfig:{temperature:.3}})});
+ try{const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(window.GEMINI_MODEL)}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':window.GEMINI_KEY||''},body:JSON.stringify({systemInstruction:{parts:[{text:SSYS+(EN?' Respond in English.':'')}]},contents:[{role:'user',parts:[{text:q}]}],generationConfig:{temperature:.3}})});
   const d=await r.json().catch(()=>({}));if(!r.ok||!window.GEMINI_KEY)throw new Error('सुझाव अभी उपलब्ध नहीं — कृपया बाद में कोशिश करें');
   const a=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('').trim();if(!a)throw new Error('सुझाव नहीं बन सका, दोबारा पूछें');
   const s={q:q.slice(0,300),a:a.slice(0,6000),by:'auto',uid:USER.uid,lang:LANG};try{await B.addSuggestion(s)}catch(x){}showSug(s,'यह उत्तर अब स्थायी रूप से सहेज लिया गया है — आगे यही प्रश्न पूछने वाले हर विद्यार्थी को यही मिलेगा। SRK Sir इसे जाँचकर स्वीकृत करेंगे।');loadSuggest()}
