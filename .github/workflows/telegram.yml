@@ -16,11 +16,14 @@ jobs:
           git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
       - name: Telegram पोस्ट पढ़ें
         working-directory: repo
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
         run: python3 scripts/telegram_sync.py
       - name: बदलाव सहेजें
         working-directory: repo
         run: |
           git config user.name "srk-portal-bot"
           git config user.email "srk-portal-bot@users.noreply.github.com"
-          git add ca.json
+          git add ca.json tg_state.json ca_img 2>/dev/null || git add ca.json
+          git add -A ca_img 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "करेंट अफेयर्स अपडेट" && git push)
