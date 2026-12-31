@@ -14,8 +14,8 @@ const PORTAL_CONFIG = {
   },
   ADMIN_UID: "iXubVM0gOOeF9ceKs66mitbLTCs2",            // SRK Sir का खाता बनने के बाद "मेरी प्रगति" पेज वाली ID यहाँ
   RECAPTCHA_KEY: "",        // App Check (वैकल्पिक)
-  GEMINI_MODEL: "gemini-2.5-flash",
-  COPY_MODEL: "gemini-2.5-pro",
+  GEMINI_MODEL: "gemini-3.5-flash-lite",
+  COPY_MODEL: "gemini-3.8-flash",
   COPY_PER_DAY: 1,          // प्रति विद्यार्थी प्रतिदिन कॉपी जाँच
   AUTO_ADD: true,           // नए प्रश्न तुरंत सबके बैंक में
   MAX_GEN: 100

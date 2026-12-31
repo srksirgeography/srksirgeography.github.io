@@ -102,8 +102,8 @@ footer{background:var(--deep);color:#f3ead2}footer a{color:#d8b25a}
  window.ADMIN_UID=ok(P.ADMIN_UID);            /* SRK Sir के खाते की ID */
  window.RECAPTCHA_KEY=ok(P.RECAPTCHA_KEY);    /* App Check (वैकल्पिक) */
  window.GEMINI_KEY=ok(P.GEMINI_API_KEY);
- window.GEMINI_MODEL=ok(P.GEMINI_MODEL)||"gemini-2.5-flash";
- window.COPY_MODEL=ok(P.COPY_MODEL)||"gemini-2.5-pro";
+ window.GEMINI_MODEL=ok(P.GEMINI_MODEL)||"gemini-3.5-flash-lite";
+ window.COPY_MODEL=ok(P.COPY_MODEL)||"gemini-3.8-flash";
  window.COPY_PER_DAY=P.COPY_PER_DAY||1;
  window.AUTO_ADD=P.AUTO_ADD!==false;
  window.MAX_GEN=P.MAX_GEN||100;})();
@@ -576,8 +576,8 @@ const SYS='आप "SRK Sir सहायक" हैं — UPSC और राज�
 /* Gemini तक पहुँच: Firebase AI Logic (key Google के सर्वर पर, वेबसाइट में नहीं)। config.js में GEMINI_API_KEY हो तो सीधा तरीका। */
 const FBV='13.5.1';let AIL=null;
 const ERR_OFF='सहायक अभी उपलब्ध नहीं है — SRK Sir इसे जल्द ठीक कर रहे हैं। कृपया बाद में कोशिश करें।',ERR_QUOTA='आज की मुफ़्त सीमा पूरी हो गई — कृपया कुछ देर बाद या कल कोशिश करें।';
-function aiErr(m,status){m=String(m||'');if(status===429||/quota|RESOURCE_EXHAUSTED|429/i.test(m))return new Error(ERR_QUOTA);
- if(/API key|API_KEY|PERMISSION_DENIED|referer|referrer|api-not-enabled|not been used|disabled|AI Logic|403|401/i.test(m))return new Error(ERR_OFF);return new Error('सहायक से उत्तर नहीं मिला, दोबारा कोशिश करें')}
+function aiErr(m,status){m=String(m||'');window.__aiRaw=m;const tech=isAdmin()?' [केवल एडमिन को दिखता है — तकनीकी कारण: '+m.slice(0,300)+']':'';if(status===429||/quota|RESOURCE_EXHAUSTED|429/i.test(m))return new Error(ERR_QUOTA+tech);
+ if(/API key|API_KEY|PERMISSION_DENIED|referer|referrer|api-not-enabled|not been used|disabled|AI Logic|403|401/i.test(m))return new Error(ERR_OFF+tech);return new Error('सहायक से उत्तर नहीं मिला, दोबारा कोशिश करें'+tech)}
 async function ailogic(){if(AIL)return AIL;const c=window.FB_CONFIG||{};if(!c.apiKey)throw new Error(ERR_OFF);
  const A=await import(`https://www.gstatic.com/firebasejs/${FBV}/firebase-app.js`),M=await import(`https://www.gstatic.com/firebasejs/${FBV}/firebase-ai.js`);
  let app;try{app=A.getApp('srk-ai')}catch(e){app=A.initializeApp(c,'srk-ai')}
@@ -591,7 +591,7 @@ async function gem(contents,json,extra){extra=Object.assign({},extra||{});const 
    body:JSON.stringify({systemInstruction:{parts:[{text:sys}]},contents,generationConfig:cfg})});
   const d=await r.json().catch(()=>({}));if(!r.ok)throw aiErr((d.error?.message||'')+' '+(d.error?.status||''),r.status);
   const t=(d.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
- let L;try{L=await ailogic()}catch(e){throw new Error(ERR_OFF)}
+ let L;try{L=await ailogic()}catch(e){throw aiErr('SDK लोड नहीं हुआ: '+(e.message||e))}
  const cs=contents.map(c=>({role:c.role,parts:c.parts.map(p=>p.inline_data?{inlineData:{mimeType:p.inline_data.mime_type,data:p.inline_data.data}}:p)}));
  try{const m=L.M.getGenerativeModel(L.ai,{model:MODEL,systemInstruction:sys,generationConfig:cfg});const res=await m.generateContent({contents:cs});
   const t=res.response.text();if(!t)throw new Error('उत्तर नहीं मिला, दोबारा कोशिश करें');return t}
