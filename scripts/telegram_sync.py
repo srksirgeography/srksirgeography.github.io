@@ -9,9 +9,12 @@ KEEP = 1500      # अधिकतम कितनी पुरानी पो�
 PAGES = 5        # हर बार नवीनतम ~100 पोस्ट जाँचें
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (SRK portal sync)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+        body = r.read().decode("utf-8", "replace")
+        print("जाँच:", url, "→", r.geturl(), "| आकार", len(body), "| पोस्ट-ब्लॉक", body.count("tgme_widget_message_wrap"),
+              "| शीर्षक", (re.search(r"<title>(.*?)</title>", body, re.S) or [None, ""])[1][:80])
+        return body
 
 def clean(s):
     s = re.sub(r"<br\s*/?>", "\n", s)
