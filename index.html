@@ -94,7 +94,7 @@ footer{background:var(--deep);color:#f3ead2}footer a{color:#d8b25a}
 .scroll{overflow-x:auto}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-<script src="config.js"></script>
+<script>document.write('<script src="config.js?v='+Date.now()+'"><\/script>')</script>
 <script>
 /* ====== सेटअप: सारी keys व सेटिंग config.js फ़ाइल में हैं — यहाँ कुछ न बदलें ====== */
 (function(){var P=(typeof PORTAL_CONFIG!=='undefined'&&PORTAL_CONFIG)?PORTAL_CONFIG:{},F=P.FIREBASE_CONFIG||{},ok=function(v){return typeof v==='string'&&v&&v.indexOf('PASTE')<0?v:''};
@@ -102,8 +102,9 @@ footer{background:var(--deep);color:#f3ead2}footer a{color:#d8b25a}
  window.ADMIN_UID=ok(P.ADMIN_UID);            /* SRK Sir के खाते की ID */
  window.RECAPTCHA_KEY=ok(P.RECAPTCHA_KEY);    /* App Check (वैकल्पिक) */
  window.GEMINI_KEY=ok(P.GEMINI_API_KEY);
- window.GEMINI_MODEL=ok(P.GEMINI_MODEL)||"gemini-3.5-flash-lite";
- window.COPY_MODEL=ok(P.COPY_MODEL)||"gemini-3.8-flash";
+ var NEWM={"gemini-2.5-flash":"gemini-3.5-flash-lite","gemini-2.5-flash-lite":"gemini-3.5-flash-lite","gemini-2.5-pro":"gemini-3.8-flash","gemini-2.0-flash":"gemini-3.5-flash-lite"};
+ window.GEMINI_MODEL=ok(P.GEMINI_MODEL)||"gemini-3.5-flash-lite";window.GEMINI_MODEL=NEWM[window.GEMINI_MODEL]||window.GEMINI_MODEL;
+ window.COPY_MODEL=ok(P.COPY_MODEL)||"gemini-3.8-flash";window.COPY_MODEL=NEWM[window.COPY_MODEL]||window.COPY_MODEL;
  window.COPY_PER_DAY=P.COPY_PER_DAY||1;
  window.AUTO_ADD=P.AUTO_ADD!==false;
  window.MAX_GEN=P.MAX_GEN||100;})();
@@ -263,7 +264,7 @@ footer{background:var(--deep);color:#f3ead2}footer a{color:#d8b25a}
 
 <footer class="band"><div class="wrap fl">
   <img src="logo.jpg" alt="" style="width:72px;height:72px;border-radius:50%;flex:none">
-  <div><b>SRK Sir Geography</b><br>रोज़ की PDF व क्लास अपडेट: <a href="https://t.me/Srksirgeography">Telegram — Srksirgeography</a><br><a href="#admin" style="font-size:13px;opacity:.7">एडमिन</a> · <small style="opacity:.6" data-nt>संस्करण 2027.01.01-c</small> · <small style="opacity:.75">यह पोर्टल विद्यार्थियों के लिए जीवनभर निःशुल्क है। आपका मोबाइल नंबर केवल SRK Sir देख सकते हैं, किसी और को नहीं दिया जाता।</small></div>
+  <div><b>SRK Sir Geography</b><br>रोज़ की PDF व क्लास अपडेट: <a href="https://t.me/Srksirgeography">Telegram — Srksirgeography</a><br><a href="#admin" style="font-size:13px;opacity:.7">एडमिन</a> · <small style="opacity:.6" data-nt>संस्करण 2027.01.01-d</small> · <small style="opacity:.75">यह पोर्टल विद्यार्थियों के लिए जीवनभर निःशुल्क है। आपका मोबाइल नंबर केवल SRK Sir देख सकते हैं, किसी और को नहीं दिया जाता।</small></div>
 </div></footer>
 
 <div id="toast" role="status" style="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0d1422;color:#f3ead2;border:2px solid #c9a24a;padding:10px 16px;border-radius:12px;z-index:60;display:none;max-width:90vw"></div>
@@ -583,7 +584,9 @@ async function ailogic(){if(AIL)return AIL;const c=window.FB_CONFIG||{};if(!c.ap
  let app;try{app=A.getApp('srk-ai')}catch(e){app=A.initializeApp(c,'srk-ai')}
  if(window.RECAPTCHA_KEY){try{const C=await import(`https://www.gstatic.com/firebasejs/${FBV}/firebase-app-check.js`);C.initializeAppCheck(app,{provider:new C.ReCaptchaV3Provider(window.RECAPTCHA_KEY),isTokenAutoRefreshEnabled:true})}catch(e){}}
  AIL={M,ai:M.getAI(app,{backend:new M.GoogleAIBackend()})};return AIL}
-async function gem(contents,json,extra){extra=Object.assign({},extra||{});const MODEL=extra.__model||window.GEMINI_MODEL;delete extra.__model;
+async function gem(contents,json,extra){try{return await gem0(contents,json,extra)}catch(e){const raw=String(window.__aiRaw||'');const m=(extra&&extra.__model)||window.GEMINI_MODEL;
+ if(/404|no longer available|not found/i.test(raw)&&m!=='gemini-3.5-flash-lite'){return await gem0(contents,json,Object.assign({},extra||{},{__model:'gemini-3.5-flash-lite'}))}throw e}}
+async function gem0(contents,json,extra){extra=Object.assign({},extra||{});const MODEL=extra.__model||window.GEMINI_MODEL;delete extra.__model;
  const sys=(extra.__sys||SYS)+(EN?' The student has chosen English: always respond in clear English.':'');delete extra.__sys;
  const cfg=Object.assign(json?{responseMimeType:'application/json',temperature:.7}:{temperature:.5},extra);
  if(window.GEMINI_KEY){
